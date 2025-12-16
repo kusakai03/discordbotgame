@@ -1,0 +1,606 @@
+[
+  {
+    "name": "Thần Hủy Diệt",
+    "xp": 40000,
+    "gold": 12000,
+    "str": 2200,
+    "dex": 1300,
+    "int": 110,
+    "vit": 820,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "darkblade",
+        "chance": 0.03
+      },
+      {
+        "item_id": "gauntlet_of_wrath",
+        "chance": 0.035
+      },
+      {
+        "item_id": "ring_of_revenge",
+        "chance": 0.05
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "magic_pen",
+        "amount": 2000,
+        "duration": 2
+      },
+      {
+        "stat": "lifesteal_percent",
+        "amount": 20,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss001"
+  },
+  {
+    "name": "Hắc Long Vĩnh Hằng",
+    "xp": 20000,
+    "gold": 30000,
+    "str": 1780,
+    "dex": 1140,
+    "int": 90,
+    "vit": 940,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "phantom_boots",
+        "chance": 0.05
+      },
+      {
+        "item_id": "blood_ring",
+        "chance": 0.03
+      },
+      {
+        "item_id": "wand",
+        "chance": 0.03
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "weaken",
+        "amount": 1,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss002"
+  },
+  {
+    "name": "Đế Vương Hư Không",
+    "xp": 40000,
+    "gold": 19000,
+    "str": 1200,
+    "dex": 600,
+    "int": 80,
+    "vit": 920,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "mask_of_void",
+        "chance": 0.05
+      },
+      {
+        "item_id": "amulet_of_abyss",
+        "chance": 0.03
+      },
+      {
+        "item_id": "crown",
+        "chance": 0.05
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "evasion",
+        "amount": -1000,
+        "duration": 3
+      }
+    ],
+    "id": "ultimateboss003"
+  },
+  {
+    "name": "Bóng Ma Vực Thẳm",
+    "xp": 38000,
+    "gold": 22000,
+    "str": 800,
+    "dex": 1090,
+    "int": 2300,
+    "vit": 960,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "abyss_staff",
+        "chance": 0.05
+      },
+      {
+        "item_id": "phantom_robe",
+        "chance": 0.035
+      },
+      {
+        "item_id": "shadow_ring",
+        "chance": 0.055
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "evasion",
+        "amount": 500,
+        "duration": 2
+      },
+      {
+        "stat": "magic_def",
+        "amount": 500,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss004"
+  },
+  {
+    "name": "Thợ Săn Xuyên Thế Giới",
+    "xp": 45000,
+    "gold": 25000,
+    "str": 1240,
+    "dex": 2720,
+    "int": 80,
+    "vit": 460,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "crossbow_of_warp",
+        "chance": 0.05
+      },
+      {
+        "item_id": "hunter_glove",
+        "chance": 0.035
+      },
+      {
+        "item_id": "legend_boots",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "crit_rate",
+        "amount": 25,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1000,
+        "duration": 1
+      }
+    ],
+    "id": "ultimateboss005"
+  },
+  {
+    "name": "Hộ Vệ Lăng Mộ",
+    "xp": 36000,
+    "gold": 21000,
+    "str": 2300,
+    "dex": 200,
+    "int": 70,
+    "vit": 1420,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "guardian_shield",
+        "chance": 0.035
+      },
+      {
+        "item_id": "heavy_armor",
+        "chance": 0.05
+      },
+      {
+        "item_id": "bone_helmet",
+        "chance": 0.035
+      }
+    ],
+    "id": "ultimateboss006"
+  },
+  {
+    "name": "Hiện Thân Lửa Địa Ngục",
+    "xp": 50000,
+    "gold": 30000,
+    "str": 310,
+    "dex": 250,
+    "int": 2800,
+    "vit": 880,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "blazing_armor",
+        "chance": 0.05
+      },
+      {
+        "item_id": "phoenix_bow",
+        "chance": 0.035
+      },
+      {
+        "item_id": "flame_amulet",
+        "chance": 0.055
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "magic_atk",
+        "amount": 400,
+        "duration": 50
+      },
+      {
+        "stat": "status_immune",
+        "amount": 1,
+        "duration": 50
+      }
+    ],
+    "id": "ultimateboss007"
+  },
+  {
+    "name": "Kiếm Vương Huyền Thoại",
+    "xp": 60000,
+    "gold": 50000,
+    "str": 2650,
+    "dex": 1590,
+    "int": 190,
+    "vit": 750,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "legendary_sword",
+        "chance": 0.02
+      },
+      {
+        "item_id": "royal_armor",
+        "chance": 0.05
+      },
+      {
+        "item_id": "warrior_glove",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "crit_dmg",
+        "amount": 30,
+        "duration": 1
+      },
+      {
+        "stat": "phys_pen",
+        "amount": 2000,
+        "duration": 1
+      }
+    ],
+    "id": "ultimateboss008"
+  },
+  {
+    "name": "Thần Linh Sa Ngã",
+    "xp": 55000,
+    "gold": 48000,
+    "str": 1000,
+    "dex": 1000,
+    "int": 2300,
+    "vit": 840,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "book_of_heavenly_wrath",
+        "chance": 0.03
+      },
+      {
+        "item_id": "book_of_prophecy",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "crit_rate",
+        "amount": 25,
+        "duration": 1
+      }
+    ],
+    "id": "ultimateboss009"
+  },
+  {
+    "name": "Tư Tế Lửa Thiêng",
+    "xp": 57000,
+    "gold": 46000,
+    "str": 500,
+    "dex": 700,
+    "int": 2600,
+    "vit": 880,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "blade_of_divine_judgment",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "magic_pen",
+        "amount": 1800,
+        "duration": 1
+      }
+    ],
+    "id": "ultimateboss010"
+  },
+  {
+    "name": "Vệ Binh Ánh Sáng",
+    "xp": 62000,
+    "gold": 51000,
+    "str": 1650,
+    "dex": 1650,
+    "int": 1200,
+    "vit": 1140,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "bow_of_celestial_harmony",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "crit_dmg",
+        "amount": 10,
+        "duration": 2
+      },
+      {
+        "stat": "accuracy",
+        "amount": 500,
+        "duration": 2
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "weaken",
+        "amount": 1,
+        "duration": 2
+      },
+      {
+        "stat": "oblivion",
+        "amount": 1,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss011"
+  },
+  {
+    "name": "Hiện Thân Sao Trời",
+    "xp": 59000,
+    "gold": 49000,
+    "str": 2300,
+    "dex": 2100,
+    "int": 1000,
+    "vit": 750,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "spear_of_starlight",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "status_immune",
+        "amount": 1,
+        "duration": 1
+      }
+    ],
+    "id": "ultimateboss012"
+  },
+  {
+    "name": "Thủ Vệ Lời Thề",
+    "xp": 58000,
+    "gold": 47500,
+    "str": 1400,
+    "dex": 600,
+    "int": 1420,
+    "vit": 1720,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "shield_of_sacred_oath",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "magic_def",
+        "amount": 1500,
+        "duration": 2
+      },
+      {
+        "stat": "phys_def",
+        "amount": 1500,
+        "duration": 2
+      },
+      {
+        "stat": "perfect_counter",
+        "amount": 1,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss013"
+  },
+  {
+    "name": "Ảnh Hồn Nguyệt Dạ",
+    "xp": 61000,
+    "gold": 49500,
+    "str": 1000,
+    "dex": 3200,
+    "int": 400,
+    "vit": 650,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "dagger_of_moonlight_vengeance",
+        "chance": 0.03
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "evasion",
+        "amount": 600,
+        "duration": 2
+      },
+      {
+        "stat": "crit_dmg",
+        "amount": 40,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss014"
+  },
+  {
+    "name": "Ký Sinh Trí Lệ",
+    "xp": 67000,
+    "gold": 52500,
+    "str": 300,
+    "dex": 500,
+    "int": 2190,
+    "vit": 1640,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "crown_of_mad_whispers",
+        "chance": 0.055
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "senseless",
+        "amount": 1,
+        "duration": 2
+      },
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss015"
+  },
+  {
+    "name": "Huyết Kiếm Tinh Linh",
+    "xp": 72000,
+    "gold": 60000,
+    "str": 800,
+    "dex": 1800,
+    "int": 2800,
+    "vit": 1150,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "celestial_bloodsword",
+        "chance": 0.05
+      },
+      {
+        "item_id": "immortal_flare",
+        "chance": 0.05
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "magic_pen",
+        "amount": 1800,
+        "duration": 2
+      },
+      {
+        "stat": "accuracy",
+        "amount": 600,
+        "duration": 2
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "hp",
+        "amount": 1000,
+        "duration": 2
+      }
+    ],
+    "id": "ultimateboss016"
+  },
+  {
+    "name": "Long Vương Tàn Hồn",
+    "xp": 72000,
+    "gold": 60000,
+    "str": 2000,
+    "dex": 1400,
+    "int": 1000,
+    "vit": 1600,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "dragon_helmet",
+        "chance": 0.05
+      },
+      {
+        "item_id": "dragon_armor",
+        "chance": 0.05
+      },
+      {
+        "item_id": "dragon_glove",
+        "chance": 0.05
+      },
+      {
+        "item_id": "dragon_boots",
+        "chance": 0.05
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "phys_def",
+        "amount": 1200,
+        "duration": 3
+      },
+      {
+        "stat": "phys_pen",
+        "amount": 800,
+        "duration": 3
+      }
+    ],
+    "id": "ultimateboss017"
+  },
+  {
+    "name": "Thiên Sứ Sa Ngã",
+    "xp": 72000,
+    "gold": 80000,
+    "str": 5000,
+    "dex": 1400,
+    "int": 2000,
+    "vit": 2100,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "pendant_ashes",
+        "chance": 0.05
+      },
+      {
+        "item_id": "pendant_sainttear",
+        "chance": 0.05
+      }
+    ],
+    "buffs": [
+      {
+        "stat": "phys_def",
+        "amount": 1200,
+        "duration": 3
+      },
+      {
+        "stat": "magic_def",
+        "amount": 1200,
+        "duration": 3
+      }
+    ],
+    "debuffs": [
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "duration": 3
+      }
+    ],
+    "id": "ultimateboss018"
+  }
+]

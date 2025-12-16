@@ -1,0 +1,74 @@
+{
+    "dragon": {
+        "name": "Set Rồng",
+        "description": "Trang bị của loài rồng cổ đại, ban sức mạnh tối thượng.",
+        "bonus": {
+            "max_hp": 18000,
+            "phys_atk": 2500,
+            "phys_pen": 2000,
+            "phys_def": 1000
+        }
+    },
+    "archmage": {
+        "name": "Set Đệ Nhất Pháp Sư",
+        "description": "Trang bị từng thuộc về vị pháp sư vĩ đại nhất, chứa đựng tinh hoa phép thuật cổ đại.",
+        "bonus": {
+            "mana": 12000,
+            "magic_atk": 3000,
+            "magic_pen": 2000
+        }
+    },
+    "ruinknight": {
+        "name": "Set Hiệp Sĩ Tàn Tích",
+        "description": "Chiến giáp rỉ sét từng được khoác lên bởi một hiệp sĩ bất tử. Dù cũ kỹ, nó vẫn chứa đựng ý chí không khuất phục.",
+        "bonus": {
+            "max_hp": 15000,
+            "hp_regen": 7600,
+            "phys_atk": 3200,
+            "phys_def": 1800,
+            "counter": 22000
+        }
+    },
+    "spiritmaster": {
+        "name": "Set Tông Sư Linh Khí",
+        "description": "Trang phục của những tông sư điều khiển linh khí thuần khiết, hội tụ giữa thiên – địa – nhân.",
+        "bonus": {
+            "mana": 10000,
+            "magic_atk": 1000,
+            "magic_def": 2000,
+            "accuracy": 1000,
+            "effect_pierce": 150
+        }
+    },
+    "deathreaper": {
+        "name": "Set Tử Thần",
+        "description": "Trang phục của kẻ gieo rắc cái chết, từng thu gặt linh hồn trong những đêm trăng máu.",
+        "bonus": {
+            "crit_rate": 12,
+            "crit_dmg": 1,
+            "attack_count": 2
+        }
+    },
+    "voidrobe": {
+        "name": "Set Áo Choàng Hư Vô",
+        "description": "Tấm áo choàng được dệt từ sợi hư vô, giúp chủ nhân lẩn khuất giữa các chiều không gian.",
+        "bonus": {
+            "magic_def": 2500,
+            "evasion": 1000,
+            "mana_regen": 1500,
+            "effect_pierce": 100,
+            "magic_barrier": 12000
+        }
+    },
+    "moonlightdancer": {
+        "name": "Set Vũ Nữ Dạ Nguyệt",
+        "description": "Trang phục thêu ánh trăng của vũ nữ cổ xưa, từng mê hoặc cả thần thánh bằng điệu múa huyền bí.",
+        "bonus": {
+            "evasion": 1600,
+            "speed": 100,
+            "stamina_regen": 200,
+            "counter": 12000,
+            "attack_count": 2
+        }
+    }
+}

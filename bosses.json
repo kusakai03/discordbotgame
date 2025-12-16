@@ -1,0 +1,942 @@
+[
+  {
+    "name": "Slime mới nở",
+    "xp": 20,
+    "gold": 500,
+    "str": 1,
+    "dex": 1,
+    "int": 1,
+    "vit": 1,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "sword",
+        "chance": 0.5
+      }
+    ],
+    "id": "boss001"
+  },
+  {
+    "name": "Chuột cống yếu ớt",
+    "xp": 25,
+    "gold": 600,
+    "str": 2,
+    "dex": 1,
+    "int": 2,
+    "vit": 1,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "dagger",
+        "chance": 0.4
+      },
+      {
+        "item_id": "lucky_ring",
+        "chance": 0.05
+      }
+    ],
+    "id": "boss002"
+  },
+  {
+    "name": "Gà rừng hoang dại",
+    "xp": 30,
+    "gold": 1000,
+    "str": 1,
+    "dex": 2,
+    "int": 1,
+    "vit": 1,
+    "atk_type": "physical",
+    "drops": [],
+    "id": "boss003"
+  },
+  {
+    "name": "Cua kẹp nhẹ",
+    "xp": 28,
+    "gold": 850,
+    "str": 2,
+    "dex": 1,
+    "int": 1,
+    "vit": 2,
+    "atk_type": "physical",
+    "drops": [],
+    "id": "boss004"
+  },
+  {
+    "name": "Bóng ma lạc lối",
+    "xp": 35,
+    "gold": 1100,
+    "str": 1,
+    "dex": 1,
+    "int": 3,
+    "vit": 1,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "staff",
+        "chance": 0.3
+      }
+    ],
+    "id": "boss005"
+  },
+  {
+    "name": "Slime yếu ớt",
+    "xp": 50,
+    "gold": 2000,
+    "str": 5,
+    "dex": 5,
+    "int": 3,
+    "vit": 2,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "sword",
+        "chance": 0.3
+      }
+    ],
+    "id": "boss006"
+  },
+  {
+    "name": "Quả Bóng Từng Trải",
+    "xp": 15000,
+    "gold": 1500,
+    "str": 1,
+    "dex": 1,
+    "int": 1,
+    "vit": 1,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "sword",
+        "chance": 0.2
+      },
+      {
+        "item_id": "lucky_ring",
+        "chance": 0.05
+      }
+    ],
+    "id": "boss007"
+  },
+  {
+    "name": "Hũ Vàng Ai Đó Để Lại",
+    "xp": 1500,
+    "gold": 10000,
+    "str": 1,
+    "dex": 1,
+    "int": 1,
+    "vit": 1,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "sword",
+        "chance": 0.2
+      },
+      {
+        "item_id": "lucky_ring",
+        "chance": 0.05
+      }
+    ],
+    "id": "boss008"
+  },
+  {
+    "name": "Goblin Thám Hiểm",
+    "xp": 80,
+    "gold": 3000,
+    "str": 8,
+    "dex": 10,
+    "int": 4,
+    "vit": 3,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "dagger",
+        "chance": 0.4
+      },
+      {
+        "item_id": "ring_of_dexterity",
+        "chance": 0.12
+      }
+    ],
+    "id": "boss009"
+  },
+  {
+    "name": "Chiến Binh Xương",
+    "xp": 120,
+    "gold": 4000,
+    "str": 12,
+    "dex": 8,
+    "int": 5,
+    "vit": 5,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "axe",
+        "chance": 0.5
+      },
+      {
+        "item_id": "ring_of_fury",
+        "chance": 0.1
+      },
+      {
+        "item_id": "ring_of_strength",
+        "chance": 0.15
+      }
+    ],
+    "id": "boss010"
+  },
+  {
+    "name": "Cung Thủ Bóng Tối",
+    "xp": 160,
+    "gold": 5000,
+    "str": 10,
+    "dex": 15,
+    "int": 6,
+    "vit": 4,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "bow",
+        "chance": 0.5
+      }
+    ],
+    "id": "boss011"
+  },
+  {
+    "name": "Pháp Sư Rừng Sâu",
+    "xp": 200,
+    "gold": 6000,
+    "str": 6,
+    "dex": 8,
+    "int": 18,
+    "vit": 5,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "staff",
+        "chance": 0.5
+      },
+      {
+        "item_id": "magic_amulet",
+        "chance": 0.08
+      },
+      {
+        "item_id": "ring_of_intellect",
+        "chance": 0.12
+      }
+    ],
+    "id": "boss012"
+  },
+  {
+    "name": "Hiệp Sĩ Bị Nguyền Rủa",
+    "xp": 300,
+    "gold": 8000,
+    "str": 20,
+    "dex": 10,
+    "int": 8,
+    "vit": 9,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "cursed_armor",
+        "chance": 0.4
+      },
+      {
+        "item_id": "darkblade",
+        "chance": 0.1
+      },
+      {
+        "item_id": "blood_ring",
+        "chance": 0.1
+      },
+      {
+        "item_id": "ring_of_vitality",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss013"
+  },
+  {
+    "name": "Chiến Thần Vực Sâu",
+    "xp": 500,
+    "gold": 12000,
+    "str": 30,
+    "dex": 18,
+    "int": 15,
+    "vit": 14,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "crimson_axe",
+        "chance": 0.25
+      },
+      {
+        "item_id": "mask_of_void",
+        "chance": 0.25
+      }
+    ],
+    "id": "boss014"
+  },
+  {
+    "name": "Tổng Lãnh Thiên Thần Sa Ngã",
+    "xp": 800,
+    "gold": 20000,
+    "str": 15,
+    "dex": 15,
+    "int": 15,
+    "vit": 15,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "celestial_blade",
+        "chance": 0.2
+      },
+      {
+        "item_id": "divine_aegis",
+        "chance": 0.2
+      },
+      {
+        "item_id": "ring_of_grace",
+        "chance": 0.08
+      }
+    ],
+    "id": "boss015"
+  },
+  {
+    "name": "Long Vương Hắc Ám",
+    "xp": 1500,
+    "gold": 30000,
+    "str": 30,
+    "dex": 20,
+    "int": 20,
+    "vit": 20,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "dragon_claw",
+        "chance": 0.2
+      },
+      {
+        "item_id": "dragon_spear",
+        "chance": 0.2
+      },
+      {
+        "item_id": "crown",
+        "chance": 0.25
+      }
+    ],
+    "id": "boss016"
+  },
+  {
+    "name": "Bóng Ma Tuyệt Diệt",
+    "xp": 2500,
+    "gold": 50000,
+    "str": 40,
+    "dex": 30,
+    "int": 30,
+    "vit": 27,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "shadow_dagger",
+        "chance": 0.2
+      },
+      {
+        "item_id": "boots_of_shadow",
+        "chance": 0.25
+      },
+      {
+        "item_id": "phantom_ring",
+        "chance": 0.2
+      },
+      {
+        "item_id": "extreme_ring",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss017"
+  },
+  {
+    "name": "Thần Hủy Diệt",
+    "xp": 5000,
+    "gold": 20000,
+    "str": 60,
+    "dex": 50,
+    "int": 50,
+    "vit": 30,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "soul_staff",
+        "chance": 0.2
+      },
+      {
+        "item_id": "storm_spear",
+        "chance": 0.2
+      },
+      {
+        "item_id": "blazing_armor",
+        "chance": 0.2
+      },
+      {
+        "item_id": "ring_of_revenge",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss018"
+  },
+  {
+    "name": "Hiện Thân Nỗi Đau",
+    "xp": 6000,
+    "gold": 22000,
+    "str": 65,
+    "dex": 45,
+    "int": 55,
+    "vit": 35,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "amulet_of_abyss",
+        "chance": 0.2
+      },
+      {
+        "item_id": "gauntlet_of_wrath",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss019"
+  },
+  {
+    "name": "Tử Thần Gác Cổng",
+    "xp": 7000,
+    "gold": 25000,
+    "str": 60,
+    "dex": 50,
+    "int": 60,
+    "vit": 40,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "bonewall_shield",
+        "chance": 0.22
+      },
+      {
+        "item_id": "blood_ring",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss020"
+  },
+  {
+    "name": "Thống Soái Của Bão",
+    "xp": 8000,
+    "gold": 27000,
+    "str": 55,
+    "dex": 60,
+    "int": 65,
+    "vit": 34,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "storm_bow",
+        "chance": 0.22
+      },
+      {
+        "item_id": "storm_spear",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss021"
+  },
+  {
+    "name": "Ngọn Lửa Vĩnh Cửu",
+    "xp": 9500,
+    "gold": 40000,
+    "str": 55,
+    "dex": 55,
+    "int": 80,
+    "vit": 30,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "phoenix_bow",
+        "chance": 0.2
+      },
+      {
+        "item_id": "blazing_armor",
+        "chance": 0.22
+      }
+    ],
+    "id": "boss022"
+  },
+  {
+    "name": "Thần Đồng Thuật",
+    "xp": 11000,
+    "gold": 42000,
+    "str": 50,
+    "dex": 50,
+    "int": 100,
+    "vit": 40,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "arcane_staff",
+        "chance": 0.2
+      },
+      {
+        "item_id": "soul_staff",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss023"
+  },
+  {
+    "name": "Chúa Tể Hư Không",
+    "xp": 13000,
+    "gold": 45000,
+    "str": 700,
+    "dex": 60,
+    "int": 85,
+    "vit": 50,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "mask_of_void",
+        "chance": 0.2
+      },
+      {
+        "item_id": "chaos_helmet",
+        "chance": 0.2
+      },
+      {
+        "item_id": "magic_amulet",
+        "chance": 0.08
+      },
+      {
+        "item_id": "blood_ring",
+        "chance": 0.06
+      }
+    ],
+    "id": "boss024"
+  },
+  {
+    "name": "Hỏa Long Cổ Đại",
+    "xp": 16000,
+    "gold": 40000,
+    "str": 120,
+    "dex": 65,
+    "int": 75,
+    "vit": 70,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "phoenix_bow",
+        "chance": 0.2
+      },
+      {
+        "item_id": "blazing_armor",
+        "chance": 0.2
+      },
+      {
+        "item_id": "crown",
+        "chance": 0.08
+      }
+    ],
+    "id": "boss025"
+  },
+  {
+    "name": "Tàn Tích Của Thần",
+    "xp": 18000,
+    "gold": 35000,
+    "str": 110,
+    "dex": 80,
+    "int": 90,
+    "vit": 90,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "divine_aegis",
+        "chance": 0.2
+      },
+      {
+        "item_id": "celestial_blade",
+        "chance": 0.2
+      },
+      {
+        "item_id": "guardian_shield",
+        "chance": 0.08
+      }
+    ],
+    "id": "boss026"
+  },
+  {
+    "name": "Hình Bóng Phản Chiếu",
+    "xp": 20000,
+    "gold": 40000,
+    "str": 100,
+    "dex": 100,
+    "int": 100,
+    "vit": 80,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "phantom_ring",
+        "chance": 0.2
+      },
+      {
+        "item_id": "phantom_boots",
+        "chance": 0.2
+      },
+      {
+        "item_id": "shadow_dagger",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss027"
+  },
+  {
+    "name": "Chúa Tể Bóng Tối Tuyệt Đối",
+    "xp": 25000,
+    "gold": 50000,
+    "str": 150,
+    "dex": 120,
+    "int": 120,
+    "vit": 120,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "darkblade",
+        "chance": 0.2
+      },
+      {
+        "item_id": "cursed_armor",
+        "chance": 0.2
+      },
+      {
+        "item_id": "ring_of_revenge",
+        "chance": 0.2
+      },
+      {
+        "item_id": "amulet_of_abyss",
+        "chance": 0.08
+      }
+    ],
+    "id": "boss028"
+  },
+  {
+    "name": "Tinh Linh Ánh Trăng",
+    "xp": 27000,
+    "gold": 52000,
+    "str": 100,
+    "dex": 130,
+    "int": 140,
+    "vit": 100,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "arcane_staff",
+        "chance": 0.22
+      },
+      {
+        "item_id": "earring",
+        "chance": 0.22
+      },
+      {
+        "item_id": "phantom_ring",
+        "chance": 0.12
+      },
+      {
+        "item_id": "extreme_ring",
+        "chance": 0.2
+      }
+    ],
+    "id": "boss029"
+  },
+  {
+    "name": "Kẻ Gác Cổng Thời Gian",
+    "xp": 30000,
+    "gold": 55000,
+    "str": 140,
+    "dex": 110,
+    "int": 160,
+    "vit": 100,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "wand",
+        "chance": 0.2
+      },
+      {
+        "item_id": "ring_of_revenge",
+        "chance": 0.22
+      },
+      {
+        "item_id": "ring_of_fury",
+        "chance": 0.08
+      },
+      {
+        "item_id": "ring_of_intellect",
+        "chance": 0.08
+      },
+      {
+        "item_id": "ring_of_vitality",
+        "chance": 0.08
+      }
+    ],
+    "id": "boss030"
+  },
+  {
+    "name": "Hắc Ám Thượng Cổ",
+    "xp": 33000,
+    "gold": 60000,
+    "str": 150,
+    "dex": 120,
+    "int": 150,
+    "vit": 120,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "darkblade",
+        "chance": 0.1
+      },
+      {
+        "item_id": "mask_of_void",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss031"
+  },
+  {
+    "name": "Hồn Ma Vạn Năm",
+    "xp": 37000,
+    "gold": 60000,
+    "str": 130,
+    "dex": 140,
+    "int": 170,
+    "vit": 98,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "phantom_ring",
+        "chance": 0.22
+      },
+      {
+        "item_id": "soul_staff",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss032"
+  },
+  {
+    "name": "Thiên Thần Trừng Phạt",
+    "xp": 40000,
+    "gold": 65000,
+    "str": 180,
+    "dex": 140,
+    "int": 130,
+    "vit": 140,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "celestial_blade",
+        "chance": 0.1
+      },
+      {
+        "item_id": "divine_aegis",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss033"
+  },
+  {
+    "name": "Chiến Thần Cổ Đại",
+    "xp": 44000,
+    "gold": 50000,
+    "str": 200,
+    "dex": 100,
+    "int": 100,
+    "vit": 170,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "crimson_axe",
+        "chance": 0.12
+      },
+      {
+        "item_id": "bonewall_shield",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss034"
+  },
+  {
+    "name": "Chúa Tể Kháng Ma",
+    "xp": 47000,
+    "gold": 45000,
+    "str": 190,
+    "dex": 90,
+    "int": 190,
+    "vit": 140,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "magic_amulet",
+        "chance": 0.12
+      },
+      {
+        "item_id": "chaos_helmet",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss035"
+  },
+  {
+    "name": "Hình Nhân Ký Ức",
+    "xp": 50000,
+    "gold": 50000,
+    "str": 160,
+    "dex": 160,
+    "int": 160,
+    "vit": 130,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "shadow_dagger",
+        "chance": 0.1
+      },
+      {
+        "item_id": "phantom_boots",
+        "chance": 0.12
+      }
+    ],
+    "id": "boss036"
+  },
+  {
+    "name": "Kỵ Sĩ Hắc Nhật",
+    "xp": 54000,
+    "gold": 60000,
+    "str": 210,
+    "dex": 130,
+    "int": 120,
+    "vit": 172,
+    "atk_type": "physical",
+    "drops": [
+      {
+        "item_id": "obsidian_greatsword",
+        "chance": 0.1
+      },
+      {
+        "item_id": "gauntlet_of_wrath",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss037"
+  },
+  {
+    "name": "Hỗn Mang Thượng Thần",
+    "xp": 60000,
+    "gold": 67000,
+    "str": 250,
+    "dex": 150,
+    "int": 200,
+    "vit": 210,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "darkblade",
+        "chance": 0.1
+      },
+      {
+        "item_id": "amulet_of_abyss",
+        "chance": 0.1
+      },
+      {
+        "item_id": "cursed_armor",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss038"
+  },
+  {
+    "name": "Pháp Sư Sa Ngã",
+    "xp": 45000,
+    "gold": 40000,
+    "str": 90,
+    "dex": 100,
+    "int": 200,
+    "vit": 97,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "book_beginner",
+        "chance": 0.15
+      },
+      {
+        "item_id": "book_of_manaflow",
+        "chance": 0.15
+      }
+    ],
+    "id": "boss039"
+  },
+  {
+    "name": "Thủ Thư Hắc Ám",
+    "xp": 20000,
+    "gold": 60000,
+    "str": 110,
+    "dex": 90,
+    "int": 220,
+    "vit": 111,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "book_of_silence",
+        "chance": 0.1
+      },
+      {
+        "item_id": "book_of_prophecy",
+        "chance": 0.1
+      }
+    ],
+    "id": "boss040"
+  },
+  {
+    "name": "Thần Quan Vong Hồn",
+    "xp": 35000,
+    "gold": 40000,
+    "str": 140,
+    "dex": 140,
+    "int": 260,
+    "vit": 123,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "book_of_prophecy",
+        "chance": 0.18
+      },
+      {
+        "item_id": "book_of_heavenly_wrath",
+        "chance": 0.05
+      }
+    ],
+    "id": "boss041"
+  },
+  {
+    "name": "Tri Giả Viễn Cổ",
+    "xp": 50000,
+    "gold": 50000,
+    "str": 130,
+    "dex": 150,
+    "int": 300,
+    "vit": 200,
+    "atk_type": "magic",
+    "drops": [
+      {
+        "item_id": "book_of_heavenly_wrath",
+        "chance": 0.02
+      },
+      {
+        "item_id": "book_of_manaflow",
+        "chance": 0.15
+      }
+    ],
+    "id": "boss042"
+  }
+]

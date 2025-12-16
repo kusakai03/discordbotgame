@@ -1,0 +1,7542 @@
+{
+  "729980163663593643": {
+    "name": "L\u1ec7nh S\u1ee9 H\u01b0 V\u00f4",
+    "str": 5,
+    "dex": 11,
+    "int": 7,
+    "vit": 5,
+    "lck": 7,
+    "sen": 7,
+    "level": 140,
+    "xp": 107035,
+    "gold": 197481002,
+    "gem": 3186,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "spirit_sever",
+      "mana_drain",
+      "ghost_weapon",
+      "sword_rain"
+    ],
+    "inventory": [
+      {
+        "type": "equip",
+        "item_id": "immortal_flare",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 14,
+        "bonus": {
+          "int": 38,
+          "sen": 107,
+          "str": 43
+        },
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "chaos_helmet",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "ruinknight_glove",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "vit": 16,
+          "str": 59,
+          "sen": 20,
+          "int": 35
+        },
+        "durability": 500
+      },
+      {
+        "type": "equip",
+        "item_id": "shadow_dagger",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 18,
+        "bonus": {
+          "dex": 56,
+          "int": 87,
+          "str": 42
+        },
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "celestial_bloodsword",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 10,
+        "bonus": {
+          "int": 85,
+          "sen": 47,
+          "vit": 37,
+          "str": 37
+        },
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "immortal_flare",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_heavenly_wrath",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "celestial_bloodsword",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_heavenly_wrath",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 800,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "extreme_ring",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 250,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "phoenix_bow",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 800,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "deathreaper_glove",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 500,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "deathreaper_helmet",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 800,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "type": "equip",
+        "item_id": "deathreaper_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 1000,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 190
+      },
+      {
+        "item_id": "enchant_scroll",
+        "name": "Cu\u1ed9n Ph\u00e9p C\u01b0\u1eddng H\u00f3a",
+        "type": "consumable",
+        "amount": 26
+      },
+      {
+        "item_id": "lost_soul",
+        "name": "Linh h\u1ed3n l\u1ea1c l\u1ed1i",
+        "type": "summon",
+        "amount": 54
+      },
+      {
+        "item_id": "companion_memoryshard",
+        "name": "M\u1ea3nh K\u00fd \u1ee8c \u0110\u1ed3ng H\u00e0nh",
+        "type": "material",
+        "amount": 2288
+      },
+      {
+        "item_id": "tongbao",
+        "name": "Th\u00f4ng B\u1ea3o",
+        "type": "currency",
+        "amount": 965
+      },
+      {
+        "item_id": "training_companion",
+        "name": "V\u00e9 Hu\u1ea5n Luy\u1ec7n \u0110\u1ed3ng H\u00e0nh",
+        "type": "scroll",
+        "amount": 14
+      },
+      {
+        "item_id": "death_seal",
+        "name": "\u1ea4n T\u1eed Th\u1ea7n",
+        "type": "consumable",
+        "amount": 22
+      },
+      {
+        "type": "equip",
+        "item_id": "moonlightdancer_helmet",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 800,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "type": "equip",
+        "item_id": "moonlightdancer_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "durability": 1000,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "type": "equip",
+        "item_id": "blazing_armor",
+        "rarity": "epic",
+        "power": 4,
+        "durability": 800,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "crimson_axe",
+        "rarity": "rare",
+        "power": 3,
+        "durability": 480,
+        "identified": false,
+        "unlocked": true
+      }
+    ],
+    "companions": [
+      {
+        "id": "forest_pixie",
+        "name": "R\u1eebng Tinh Linh",
+        "class": "Sensate",
+        "rarity": "rare",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "L\u1eddi C\u1ea7u Nguy\u1ec7n Tinh Linh",
+            "type": "support",
+            "desc": "M\u01b0\u1ee3n s\u1ee9c m\u1ea1nh thi\u00ean nhi\u00ean, c\u1ee9u ng\u01b0\u1eddi th\u00e2n y\u00eau tr\u1edf v\u1ec1 t\u1eeb c\u00f5i ch\u1ebft, \u0111\u1ed3ng th\u1eddi nh\u1eadn hi\u1ec7u \u1ee9ng c\u1ea3i t\u1eed ho\u00e0n sinh.",
+            "mana_cost": 5200,
+            "support": [
+              {
+                "stat": "resurrect",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "revive",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 1
+              },
+              {
+                "stat": "hp",
+                "amount": -2000,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "forest_blessing"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 1,
+        "vit": 1,
+        "sen": 3
+      },
+      {
+        "id": "mind_watcher",
+        "name": "K\u1ebb D\u00f2 T\u00e2m Tr\u00ed",
+        "class": "Sensate",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "S\u00f3ng T\u00e2m Tr\u00ed",
+            "type": "magic",
+            "desc": "Ph\u00f3ng ra m\u1ed9t lu\u1ed3ng s\u00f3ng t\u00e2m tr\u00ed xuy\u00ean qua t\u00e2m tr\u00ed k\u1ebb \u0111\u1ecbch, g\u00e2y s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu kh\u1ea3 n\u0103ng ph\u1ea3n kh\u00e1ng.",
+            "mana_cost": 400,
+            "scale": 2.3,
+            "debuff": [
+              {
+                "stat": "magic_def",
+                "amount": 400,
+                "is_percent": true,
+                "duration": 2
+              },
+              {
+                "stat": "counter_resist",
+                "amount": 600,
+                "is_percent": true,
+                "duration": 2
+              }
+            ],
+            "id": "psi_wave"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 2,
+        "vit": 2,
+        "sen": 5
+      },
+      {
+        "id": "hellcat",
+        "name": "M\u00e8o \u0110\u1ecba Ng\u1ee5c",
+        "class": "Striker",
+        "rarity": "epic",
+        "talent": 10,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "C\u00fa \u0110\u00e1nh Hoang D\u00e3",
+            "desc": "T\u1ea5n c\u00f4ng hoang d\u00e3, g\u00e2y 180% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 nh\u1eadn hi\u1ec7u \u1ee9ng \u1ea3o \u1ea3nh.",
+            "type": "phys",
+            "stamina_cost": 230,
+            "scale": 1.8,
+            "support": [
+              {
+                "stat": "illusion",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "hp",
+                "amount": -1000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "feral_strike"
+          }
+        ],
+        "xp": 0,
+        "str": 3,
+        "dex": 6,
+        "int": 1,
+        "vit": 1,
+        "sen": 1
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "epic",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng G\u1ea7m H\u1ed9 V\u1ec7",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 100,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "phys_def",
+                "amount": 1600,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "counter",
+                "amount": 10000,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 0,
+        "str": 4,
+        "dex": 1,
+        "int": 1,
+        "vit": 4,
+        "sen": 1
+      },
+      {
+        "id": "dark_fairy",
+        "name": "Tinh Linh B\u00f3ng T\u1ed1i",
+        "class": "Sage",
+        "rarity": "epic",
+        "talent": 10,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "D\u00f2ng Ch\u1ea3y Ma L\u1ef1c",
+            "desc": "Ph\u00f3ng n\u0103ng l\u01b0\u1ee3ng tinh linh g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m m\u00f9 2 l\u01b0\u1ee3t.",
+            "type": "magic",
+            "mana_cost": 450,
+            "scale": 3.0,
+            "debuff": [
+              {
+                "stat": "blindness",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "arcane_surge"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 1,
+        "int": 5,
+        "vit": 3,
+        "sen": 1
+      },
+      {
+        "id": "mind_watcher",
+        "name": "K\u1ebb D\u00f2 T\u00e2m Tr\u00ed",
+        "class": "Sensate",
+        "rarity": "epic",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "S\u00f3ng T\u00e2m Tr\u00ed",
+            "type": "magic",
+            "desc": "Ph\u00f3ng ra m\u1ed9t lu\u1ed3ng s\u00f3ng t\u00e2m tr\u00ed xuy\u00ean qua t\u00e2m tr\u00ed k\u1ebb \u0111\u1ecbch, g\u00e2y s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu kh\u1ea3 n\u0103ng ph\u1ea3n kh\u00e1ng.",
+            "mana_cost": 400,
+            "scale": 2.3,
+            "debuff": [
+              {
+                "stat": "magic_def",
+                "amount": -1200,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter_resist",
+                "amount": -16000,
+                "is_percent": true,
+                "duration": 2
+              }
+            ],
+            "id": "psi_wave"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 1,
+        "vit": 1,
+        "sen": 3
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "epic",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng G\u1ea7m H\u1ed9 V\u1ec7",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 100,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "phys_def",
+                "amount": 1600,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "counter",
+                "amount": 10000,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 0,
+        "str": 3,
+        "dex": 0,
+        "int": 0,
+        "vit": 3,
+        "sen": 0
+      },
+      {
+        "id": "trickster_ghost",
+        "name": "H\u1ed3n Ma Tinh Qu\u00e1i",
+        "class": "Striker",
+        "rarity": "epic",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "B\u00f3ng \u0110en V\u1ed3 M\u1ed3i",
+            "desc": "Nh\u1ea3y v\u00e0o b\u00f3ng t\u1ed1i r\u1ed3i t\u1ea5n c\u00f4ng, g\u00e2y 250% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 t\u0103ng n\u00e9 tr\u00e1nh.",
+            "type": "phys",
+            "stamina_cost": 80,
+            "scale": 2.5,
+            "support": [
+              {
+                "stat": "evasion",
+                "amount": 750,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "shadow_pounce"
+          }
+        ],
+        "xp": 0,
+        "str": 2,
+        "dex": 4,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "broken_blade_knight",
+        "name": "Hi\u1ec7p S\u0129 G\u00e3y Ki\u1ebfm",
+        "class": "Guardian",
+        "rarity": "legendary",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "C\u00fa C\u1eafn Cu\u1ed1i C\u00f9ng",
+            "desc": "Ra \u0111\u00f2n ch\u00ed t\u1eed, g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd.",
+            "type": "phys",
+            "stamina_cost": 120,
+            "scale": 3.0,
+            "support": [
+              {
+                "stat": "weaken",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "last_bite"
+          }
+        ],
+        "xp": 0,
+        "str": 4,
+        "dex": 1,
+        "int": 1,
+        "vit": 4,
+        "sen": 1
+      },
+      {
+        "id": "forest_pixie",
+        "name": "R\u1eebng Tinh Linh",
+        "class": "Sensate",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "L\u1eddi C\u1ea7u Nguy\u1ec7n Tinh Linh",
+            "type": "support",
+            "desc": "M\u01b0\u1ee3n s\u1ee9c m\u1ea1nh thi\u00ean nhi\u00ean, c\u1ee9u ng\u01b0\u1eddi th\u00e2n y\u00eau tr\u1edf v\u1ec1 t\u1eeb c\u00f5i ch\u1ebft, \u0111\u1ed3ng th\u1eddi nh\u1eadn hi\u1ec7u \u1ee9ng c\u1ea3i t\u1eed ho\u00e0n sinh.",
+            "mana_cost": 5200,
+            "support": [
+              {
+                "stat": "resurrect",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "revive",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 1
+              },
+              {
+                "stat": "hp",
+                "amount": -2000,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "forest_blessing"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 2,
+        "vit": 2,
+        "sen": 4
+      },
+      {
+        "id": "forest_pixie",
+        "name": "R\u1eebng Tinh Linh",
+        "class": "Sensate",
+        "rarity": "epic",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "L\u1eddi C\u1ea7u Nguy\u1ec7n Tinh Linh",
+            "type": "support",
+            "desc": "M\u01b0\u1ee3n s\u1ee9c m\u1ea1nh thi\u00ean nhi\u00ean, c\u1ee9u ng\u01b0\u1eddi th\u00e2n y\u00eau tr\u1edf v\u1ec1 t\u1eeb c\u00f5i ch\u1ebft, \u0111\u1ed3ng th\u1eddi nh\u1eadn hi\u1ec7u \u1ee9ng c\u1ea3i t\u1eed ho\u00e0n sinh.",
+            "mana_cost": 5200,
+            "support": [
+              {
+                "stat": "resurrect",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "revive",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 1
+              },
+              {
+                "stat": "hp",
+                "amount": -2000,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "forest_blessing"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 1,
+        "vit": 1,
+        "sen": 3
+      },
+      {
+        "id": "robert_maid",
+        "name": "N\u1eef B\u1ed9c Robert",
+        "class": "Guardian",
+        "rarity": "epic",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "T\u1ef1 B\u1ea1o T\u1ea9u",
+            "type": "phys",
+            "desc": "D\u00f9ng ch\u1ed5i \u0111\u1eadp m\u1ed9t c\u00fa th\u1eadt m\u1ea1nh, tr\u1edf n\u00ean v\u00f4 \u0111\u1ecbch v\u00e0 b\u1eaft \u0111\u1ea7u cu\u1ed3ng n\u1ed9.",
+            "stamina_cost": 360,
+            "scale": 2.0,
+            "support": [
+              {
+                "stat": "berserker",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "physical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "magical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter_resist",
+                "amount": 40000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "robert_smash"
+          }
+        ],
+        "xp": 0,
+        "str": 3,
+        "dex": 0,
+        "int": 0,
+        "vit": 3,
+        "sen": 0
+      },
+      {
+        "id": "moonlight_witch",
+        "type": "companion",
+        "name": "V\u1ea1n Ph\u00e1p Chi T\u00f4n",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 107,
+        "passives": [
+          {
+            "id": "wisdom_fountain",
+            "level": 5
+          },
+          {
+            "id": "mental_shield",
+            "level": 5
+          },
+          {
+            "id": "arcane_resonance",
+            "level": 5
+          },
+          {
+            "id": "divine_reflex",
+            "level": 10
+          },
+          {
+            "id": "magic_momentum",
+            "level": 12
+          },
+          {
+            "id": "arcane_skin",
+            "level": 7
+          }
+        ],
+        "offensives": [
+          {
+            "id": "moonlight_barrier"
+          },
+          {
+            "id": "spellbreak_field"
+          },
+          {
+            "id": "arcane_wave"
+          }
+        ],
+        "xp": 205168,
+        "str": 1,
+        "dex": 1,
+        "int": 4,
+        "vit": 3,
+        "sen": 1,
+        "hp": 0,
+        "mana": 9418,
+        "stamina": 595,
+        "active_buffs": [
+          {
+            "stat": "magic_def",
+            "amount": -600,
+            "duration": 2
+          }
+        ],
+        "skill_index": 1,
+        "has_renamed": true
+      },
+      {
+        "id": "one_eyed_raven",
+        "name": "Qu\u1ea1 M\u1ed9t M\u1eaft",
+        "class": "Striker",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Nh\u00e1t Ch\u00e9m Nhanh",
+            "desc": "\u0110\u00e1nh nhanh li\u00ean t\u1ee5c, g\u00e2y 160% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 t\u0103ng t\u1ec9 l\u1ec7 ch\u00ed m\u1ea1ng.",
+            "type": "phys",
+            "stamina_cost": 30,
+            "scale": 1.6,
+            "support": [
+              {
+                "stat": "crit_rate",
+                "amount": 50,
+                "is_percent": true,
+                "duration": 3
+              }
+            ],
+            "id": "quick_slash"
+          }
+        ],
+        "xp": 0,
+        "str": 3,
+        "dex": 5,
+        "int": 1,
+        "vit": 1,
+        "sen": 1,
+        "type": "companion"
+      },
+      {
+        "id": "soul_butterfly",
+        "name": "B\u01b0\u1edbm Linh H\u1ed3n",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Nanh Linh H\u1ed3n",
+            "desc": "C\u1eafn linh h\u1ed3n g\u00e2y 240% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 380,
+            "scale": 2.4,
+            "debuff": [
+              {
+                "stat": "oblivion",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_fang"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 1,
+        "int": 4,
+        "vit": 3,
+        "sen": 1,
+        "type": "companion"
+      },
+      {
+        "id": "forest_pixie",
+        "name": "R\u1eebng Tinh Linh",
+        "class": "Sensate",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 44,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "L\u1eddi C\u1ea7u Nguy\u1ec7n Tinh Linh",
+            "type": "support",
+            "desc": "M\u01b0\u1ee3n s\u1ee9c m\u1ea1nh thi\u00ean nhi\u00ean, c\u1ee9u ng\u01b0\u1eddi th\u00e2n y\u00eau tr\u1edf v\u1ec1 t\u1eeb c\u00f5i ch\u1ebft, \u0111\u1ed3ng th\u1eddi nh\u1eadn hi\u1ec7u \u1ee9ng c\u1ea3i t\u1eed ho\u00e0n sinh.",
+            "mana_cost": 5200,
+            "support": [
+              {
+                "stat": "resurrect",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "revive",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 1
+              },
+              {
+                "stat": "hp",
+                "amount": -2000,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "forest_blessing"
+          }
+        ],
+        "xp": 22031,
+        "str": 0,
+        "dex": 1,
+        "int": 2,
+        "vit": 2,
+        "sen": 4
+      }
+    ],
+    "challenge_level": 999,
+    "mana": 100921.5,
+    "stamina": 580.0,
+    "hp": 50257.4375,
+    "class": "xianxia",
+    "class_changed": true,
+    "active_buffs": [
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "magic_atk",
+        "amount": -3800,
+        "duration": 2
+      },
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "duration": 2
+      },
+      {
+        "stat": "evasion",
+        "amount": -1000,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "equipped_items": {
+      "armor": {
+        "type": "equip",
+        "item_id": "ruinknight_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 6,
+        "bonus": {
+          "int": 127,
+          "vit": 35,
+          "str": 34
+        },
+        "level": 20,
+        "durability": 985
+      },
+      "helmet": {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 7,
+        "bonus": {
+          "int": 129,
+          "sen": 31,
+          "dex": 30
+        },
+        "durability": 785
+      },
+      "ring1": {
+        "type": "equip",
+        "item_id": "extreme_ring",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "sen": 79,
+          "dex": 46,
+          "int": 37,
+          "vit": 23
+        },
+        "slot": "ring1",
+        "durability": 485
+      },
+      "ring2": {
+        "type": "equip",
+        "item_id": "amulet_of_abyss",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "int": 32,
+          "sen": 65
+        },
+        "durability": 385
+      },
+      "boots": {
+        "type": "equip",
+        "item_id": "boots_of_shadow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "vit": 66,
+          "int": 72
+        },
+        "durability": 385
+      },
+      "ring4": {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "int": 57,
+          "str": 33,
+          "sen": 44
+        },
+        "durability": 385
+      },
+      "weapon": {
+        "type": "equip",
+        "item_id": "voidsong",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "int": 84,
+          "dex": 71,
+          "vit": 37
+        },
+        "identify_count": 10,
+        "durability": 800
+      },
+      "ring3": {
+        "type": "equip",
+        "item_id": "amulet_of_abyss",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 4,
+        "bonus": {
+          "sen": 87,
+          "vit": 66,
+          "int": 45
+        },
+        "durability": 485
+      }
+    },
+    "stats": {
+      "max_hp": 48733.8125,
+      "mana": 77799.59999999999,
+      "stamina": 580.0,
+      "weapon_damage": 420.0,
+      "phys_atk": 715.4000000000001,
+      "magic_atk": 9011.84375,
+      "phys_def": 5676.0,
+      "magic_def": 9764.175,
+      "crit_rate": 7.17,
+      "crit_dmg": 1.804,
+      "speed": 475.4,
+      "magic_barrier": 12631.75,
+      "counter": 6292.8,
+      "counter_resist": 9449.6875,
+      "gold_bonus": 5.65,
+      "xp_bonus": 5.65,
+      "drop_bonus": 11.3,
+      "appraisal_bonus": 11.3,
+      "accuracy": 4108.0,
+      "evasion": 3354.9375,
+      "aggro": 100,
+      "lifesteal_percent": 7.4,
+      "manasteal_percent": 3.8,
+      "phys_pen": 0,
+      "magic_pen": 1458,
+      "effect_res": 168.01999999999998,
+      "mana_regen": 2040.0,
+      "stamina_regen": 0,
+      "hp_regen": 0,
+      "ammo": 0,
+      "effect_pierce": 541.1875,
+      "damage_overtime": 50796.875,
+      "attack_count_base": 2,
+      "attack_count": 19,
+      "xp_required": 592174,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 118.75
+    },
+    "unspent_points": 417,
+    "passive_skills": {
+      "spiritual_perception": 22,
+      "soul_resonance": 22,
+      "fated_sword": 22,
+      "qi_cycle": 22,
+      "heavenly_luck": 22,
+      "astral_focus": 22,
+      "heart_of_dao": 22,
+      "ancient_body": 22,
+      "profound_soul": 22,
+      "demonic_blood": 22,
+      "true_core": 20,
+      "inner_flame": 22,
+      "immortal_senses": 21,
+      "devouring_aura": 22,
+      "void_walker": 22,
+      "divine_discipline": 22,
+      "soul_binding": 22,
+      "heaven_defiance": 22,
+      "tribulation_tempering": 15,
+      "spiritual_roots": 15,
+      "phantom_body": 15,
+      "immortal_lineage": 15,
+      "mind_warding": 15,
+      "soul_anchor": 20,
+      "heavenly_fortitude": 22,
+      "cosmic_perception": 18,
+      "spiritual_regen": 24,
+      "divine_resonance": 24,
+      "energy_focus": 24,
+      "mystic_soul": 24,
+      "ethereal_body": 24,
+      "sacred_breath": 24,
+      "spirit_mind": 24,
+      "arcana_mastery": 24,
+      "immortal_barrier": 24,
+      "heavenly_grace": 24
+    },
+    "bounty": 111,
+    "owned_skills": [
+      "spiritual_cycle",
+      "samadhi_flame",
+      "blessing",
+      "spiritual_focus",
+      "graceful_dance",
+      "sword_rain",
+      "spirit_sever",
+      "soul_bind_slash",
+      "blood_conversion",
+      "self_destruct",
+      "ghost_weapon",
+      "mana_drain"
+    ],
+    "highest_challenge_level": 999,
+    "current_opponent": {
+      "name": "Zhu Yan",
+      "class": "xianxia",
+      "str": 650,
+      "dex": 750,
+      "int": 2000,
+      "vit": 1900,
+      "lck": 300,
+      "sen": 1700,
+      "level": 366,
+      "equipped_skills": [
+        "spirit_sever"
+      ],
+      "equipped_items": {
+        "weapon": {
+          "type": "equip",
+          "item_id": "immortal_flare",
+          "rarity": "epic",
+          "power": 5,
+          "identify_count": 1,
+          "unlocked": false,
+          "level": 0,
+          "bonus": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "vit": 10,
+            "lck": 10,
+            "sen": 10
+          },
+          "slot": "weapon"
+        }
+      },
+      "active_buffs": [
+        {
+          "stat": "mana",
+          "amount": -25,
+          "is_percent": true,
+          "duration": 2
+        },
+        {
+          "stat": "counter",
+          "amount": -21000,
+          "is_percent": false,
+          "duration": 1
+        },
+        {
+          "stat": "effect_res",
+          "amount": -50,
+          "is_percent": false,
+          "duration": 5
+        },
+        {
+          "stat": "manasteal_percent",
+          "amount": -50,
+          "is_percent": true,
+          "duration": 2
+        },
+        {
+          "stat": "counter",
+          "amount": -21000,
+          "is_percent": false,
+          "duration": 1
+        },
+        {
+          "stat": "counter",
+          "amount": -21000,
+          "is_percent": false,
+          "duration": 1
+        },
+        {
+          "stat": "magic_def",
+          "amount": -600,
+          "is_percent": false,
+          "duration": 5
+        },
+        {
+          "stat": "manasteal_percent",
+          "amount": -50,
+          "is_percent": true,
+          "duration": 2
+        },
+        {
+          "stat": "counter",
+          "amount": -21000,
+          "is_percent": false,
+          "duration": 1
+        },
+        {
+          "stat": "effect_res",
+          "amount": -50,
+          "is_percent": false,
+          "duration": 5
+        },
+        {
+          "stat": "mana",
+          "amount": -25,
+          "is_percent": true,
+          "duration": 2
+        },
+        {
+          "stat": "manasteal_percent",
+          "amount": -50,
+          "is_percent": true,
+          "duration": 2
+        }
+      ],
+      "stats": {
+        "max_hp": 42400.0,
+        "mana": 56350.0,
+        "stamina": 3350.0,
+        "weapon_damage": 294.0,
+        "phys_atk": 3992.0,
+        "magic_atk": 14460.0,
+        "phys_def": 5735.0,
+        "magic_def": 9200.0,
+        "crit_rate": 23.1,
+        "crit_dmg": 3.02,
+        "speed": 1530.0,
+        "magic_barrier": 11060.0,
+        "counter": 9600.0,
+        "counter_resist": 8850.0,
+        "gold_bonus": 15.5,
+        "xp_bonus": 15.5,
+        "drop_bonus": 31.0,
+        "appraisal_bonus": 31.0,
+        "accuracy": 2230.0,
+        "evasion": 3150.0,
+        "aggro": 100,
+        "lifesteal_percent": 0,
+        "manasteal_percent": 0,
+        "phys_pen": 0,
+        "magic_pen": 0,
+        "effect_res": 78.4,
+        "mana_regen": 0,
+        "stamina_regen": 0,
+        "hp_regen": 0,
+        "ammo": 0,
+        "effect_pierce": 352.0,
+        "damage_overtime": 88000.0,
+        "attack_count_base": 2,
+        "attack_count": 2,
+        "xp_required": 4942930,
+        "potential_xp_required": 500,
+        "str_from_ring": 0,
+        "dex_from_ring": 0,
+        "int_from_ring": 0,
+        "vit_from_ring": 0,
+        "lck_from_ring": 0,
+        "sen_from_ring": 0
+      },
+      "hp": -1608.999999999999,
+      "mana": 28350.0,
+      "stamina": 3350.0,
+      "type": "hero",
+      "skill_index": 0
+    },
+    "c_ammo": 0,
+    "fame": 460,
+    "team_id": "team_729980163663593643",
+    "claimed_levels": [
+      10,
+      20,
+      40,
+      60,
+      90
+    ],
+    "battle_companion": {
+      "data": {
+        "id": "robert_maid",
+        "name": "H\u1ed9 Gi\u1ea3 H\u01b0 V\u00f4",
+        "class": "Guardian",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 107,
+        "passives": [
+          {
+            "id": "earths_embrace",
+            "level": 15
+          },
+          {
+            "id": "divine_fortitude",
+            "level": 15
+          },
+          {
+            "id": "guardian_focus",
+            "level": 15
+          },
+          {
+            "id": "unbreakable_body",
+            "level": 15
+          },
+          {
+            "id": "shield_mastery",
+            "level": 15
+          },
+          {
+            "id": "energy_disperse",
+            "level": 15
+          },
+          {
+            "id": "sacred_oath",
+            "level": 15
+          },
+          {
+            "id": "spiked_armor",
+            "level": 15
+          },
+          {
+            "id": "provoking_roar",
+            "level": 22
+          },
+          {
+            "id": "immovable_will",
+            "level": 15
+          },
+          {
+            "id": "iron_retribution",
+            "level": 15
+          },
+          {
+            "id": "battle_will",
+            "level": 15
+          },
+          {
+            "id": "guardians_instinct",
+            "level": 15
+          },
+          {
+            "id": "stone_wrath",
+            "level": 15
+          },
+          {
+            "id": "brutal_guard",
+            "level": 15
+          },
+          {
+            "id": "blood_thirst",
+            "level": 15
+          },
+          {
+            "id": "titanic_blow",
+            "level": 15
+          },
+          {
+            "id": "armor_instinct",
+            "level": 15
+          },
+          {
+            "id": "tempered_rage",
+            "level": 15
+          },
+          {
+            "id": "stone_resilience",
+            "level": 15
+          },
+          {
+            "id": "unyielding_counter",
+            "level": 15
+          },
+          {
+            "id": "deflect_and_crush",
+            "level": 15
+          },
+          {
+            "id": "blade_dancer",
+            "level": 15
+          },
+          {
+            "id": "blink_strike",
+            "level": 3
+          },
+          {
+            "id": "berserker_drive",
+            "level": 9
+          },
+          {
+            "id": "ambush_ready",
+            "level": 4
+          },
+          {
+            "id": "razor_instincts",
+            "level": 15
+          },
+          {
+            "id": "unstoppable",
+            "level": 15
+          },
+          {
+            "id": "battle_fury",
+            "level": 11
+          },
+          {
+            "id": "predator_instinct",
+            "level": 15
+          }
+        ],
+        "offensives": [
+          {
+            "id": "robert_smash"
+          },
+          {
+            "id": "precision_stab"
+          },
+          {
+            "id": "brutal_cleave"
+          }
+        ],
+        "xp": 408409,
+        "str": 0,
+        "dex": 2,
+        "int": 0,
+        "vit": 0,
+        "sen": 0,
+        "has_renamed": true,
+        "hp": -12451.8,
+        "mana": 0,
+        "stamina": 2750,
+        "active_buffs": [
+          {
+            "stat": "weapon_damage",
+            "amount": 10,
+            "is_percent": false,
+            "duration": 1
+          },
+          {
+            "stat": "attack_count",
+            "amount": 2,
+            "is_percent": false,
+            "duration": 1
+          }
+        ],
+        "type": "companion",
+        "skill_index": 2
+      }
+    },
+    "auto_release_rarities": [
+      "common",
+      "uncommon",
+      "rare"
+    ]
+  },
+  "1022308534404268093": {
+    "name": "L\u1ec7nh S\u1ee9 K\u00fd \u1ee8c",
+    "str": 0,
+    "dex": 0,
+    "int": 0,
+    "vit": 0,
+    "lck": 0,
+    "sen": 174,
+    "level": 54,
+    "xp": 39083,
+    "gold": 4761968,
+    "gem": 657,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "spiritual_cycle",
+      "blessing",
+      "ghost_weapon",
+      "revive_light"
+    ],
+    "inventory": [
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 32
+      },
+      {
+        "item_id": "potion_lck",
+        "name": "Thu\u1ed1c May M\u1eafn",
+        "type": "consumable",
+        "amount": 1
+      },
+      {
+        "item_id": "tongbao",
+        "name": "Th\u00f4ng B\u1ea3o",
+        "type": "currency",
+        "amount": 133
+      },
+      {
+        "type": "equip",
+        "item_id": "chaos_helmet",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "int": 54,
+          "dex": 39,
+          "sen": 14
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "storm_bow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "item_id": "training_companion",
+        "name": "V\u00e9 Hu\u1ea5n Luy\u1ec7n \u0110\u1ed3ng H\u00e0nh",
+        "type": "scroll",
+        "amount": 2
+      },
+      {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "vit": 50,
+          "str": 41,
+          "dex": 7
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "staff",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_boots",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_ring",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "extreme_ring",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "arcane_staff",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_prophecy",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "item_id": "potion_sen",
+        "name": "Thu\u1ed1c C\u1ea3m Nh\u1eadn",
+        "type": "consumable",
+        "amount": 1
+      },
+      {
+        "item_id": "potion_vit",
+        "name": "Thu\u1ed1c B\u1ec1n B\u1ec9",
+        "type": "consumable",
+        "amount": 1
+      },
+      {
+        "type": "equip",
+        "item_id": "boots_of_shadow",
+        "rarity": "epic",
+        "power": 4,
+        "durability": 400,
+        "identified": false,
+        "unlocked": true
+      }
+    ],
+    "companions": [
+      {
+        "id": "broken_blade_knight",
+        "name": "Hi\u1ec7p S\u0129 G\u00e3y Ki\u1ebfm",
+        "class": "Guardian",
+        "rarity": "common",
+        "talent": 3,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Last Bite",
+            "desc": "Ra \u0111\u00f2n ch\u00ed t\u1eed, g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 b\u1ecf qua 20% ph\u00f2ng th\u1ee7.",
+            "type": "phys",
+            "stamina_cost": 120,
+            "scale": 3.0,
+            "support": [
+              {
+                "stat": "weaken",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "last_bite"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 1,
+        "sen": 0
+      },
+      {
+        "id": "broken_blade_knight",
+        "name": "Hi\u1ec7p S\u0129 G\u00e3y Ki\u1ebfm",
+        "class": "Guardian",
+        "rarity": "common",
+        "talent": 3,
+        "level": 7,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Last Bite",
+            "desc": "Ra \u0111\u00f2n ch\u00ed t\u1eed, g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 b\u1ecf qua 20% ph\u00f2ng th\u1ee7.",
+            "type": "phys",
+            "stamina_cost": 120,
+            "scale": 3.0,
+            "support": [
+              {
+                "stat": "weaken",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "last_bite"
+          }
+        ],
+        "xp": 1550,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 1,
+        "sen": 0,
+        "stamina": 75,
+        "mana": 82,
+        "hp": 229,
+        "active_buffs": []
+      },
+      {
+        "id": "purple_eyed_slime",
+        "name": "Slime M\u1eaft T\u00edm",
+        "class": "Sage",
+        "rarity": "rare",
+        "talent": 5,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Mystic Blast",
+            "desc": "N\u1ed5 n\u0103ng l\u01b0\u1ee3ng g\u00e2y 200% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 gi\u1ea3m kh\u00e1ng ph\u00e9p k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 350,
+            "scale": 2.0,
+            "debuffs": [
+              {
+                "stat": "magic_def",
+                "amount": -300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "mystic_blast"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 2,
+        "vit": 1,
+        "sen": 0
+      },
+      {
+        "id": "purple_eyed_slime",
+        "name": "Slime M\u1eaft T\u00edm",
+        "class": "Sage",
+        "rarity": "rare",
+        "talent": 5,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Mystic Blast",
+            "desc": "N\u1ed5 n\u0103ng l\u01b0\u1ee3ng g\u00e2y 200% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 gi\u1ea3m kh\u00e1ng ph\u00e9p k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 350,
+            "scale": 2.0,
+            "debuffs": [
+              {
+                "stat": "magic_def",
+                "amount": -300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "mystic_blast"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 2,
+        "vit": 1,
+        "sen": 0
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "epic",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Guardian Roar",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "phys_def",
+                "amount": 600,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter",
+                "amount": 1000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 0,
+        "str": 2,
+        "dex": 0,
+        "int": 0,
+        "vit": 3,
+        "sen": 0
+      },
+      {
+        "id": "soul_butterfly",
+        "name": "B\u01b0\u1edbm Linh H\u1ed3n",
+        "class": "Sage",
+        "rarity": "common",
+        "talent": 1,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Soul Fang",
+            "desc": "C\u1eafn linh h\u1ed3n g\u00e2y 240% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 380,
+            "scale": 2.4,
+            "debuffs": [
+              {
+                "stat": "oblivion",
+                "amount": -150,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_fang"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "soul_butterfly",
+        "name": "B\u01b0\u1edbm Linh H\u1ed3n",
+        "class": "Sage",
+        "rarity": "common",
+        "talent": 1,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Soul Fang",
+            "desc": "C\u1eafn linh h\u1ed3n g\u00e2y 240% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 380,
+            "scale": 2.4,
+            "debuffs": [
+              {
+                "stat": "oblivion",
+                "amount": -150,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_fang"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "epic",
+        "talent": 8,
+        "level": 7,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Guardian Roar",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "phys_def",
+                "amount": 600,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter",
+                "amount": 1000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 9300,
+        "str": 17,
+        "dex": 5,
+        "int": 5,
+        "vit": 23,
+        "sen": 5,
+        "skill_index": 0,
+        "active_buffs": [
+          {
+            "source": "Ch\u00f3 G\u00e1c M\u1ed9",
+            "stat": "aggro",
+            "amount": 300,
+            "is_percent": false,
+            "duration": 1
+          },
+          {
+            "source": "Ch\u00f3 G\u00e1c M\u1ed9",
+            "stat": "phys_def",
+            "amount": 600,
+            "is_percent": false,
+            "duration": 1
+          },
+          {
+            "source": "Ch\u00f3 G\u00e1c M\u1ed9",
+            "stat": "counter",
+            "amount": 1000,
+            "is_percent": false,
+            "duration": 1
+          }
+        ],
+        "mana": 206,
+        "hp": 405,
+        "stamina": 150
+      },
+      {
+        "id": "moonlight_witch",
+        "name": "Ph\u00f9 Th\u1ee7y \u00c1nh Tr\u0103ng",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 9,
+        "level": 30,
+        "passives": [
+          {
+            "id": "wisdom_fountain",
+            "level": 12
+          }
+        ],
+        "offensives": [
+          {
+            "id": "moonlight_barrier"
+          },
+          {
+            "id": "energy_surge"
+          },
+          {
+            "id": "arcane_wave"
+          }
+        ],
+        "xp": 12944,
+        "str": 1,
+        "dex": 1,
+        "int": 4,
+        "vit": 3,
+        "sen": 1,
+        "skill_index": 0,
+        "mana": 2570,
+        "hp": 2235,
+        "stamina": 225,
+        "active_buffs": []
+      }
+    ],
+    "challenge_level": 22,
+    "mana": 33463.2,
+    "stamina": 272.5,
+    "hp": 19527.0,
+    "class": "oracle",
+    "class_changed": true,
+    "active_buffs": [
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "equipped_items": {
+      "weapon": {
+        "type": "equip",
+        "item_id": "book_of_heavenly_wrath",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 5,
+        "bonus": {
+          "sen": 93,
+          "dex": 36,
+          "vit": 47
+        },
+        "durability": 82
+      },
+      "helmet": {
+        "type": "equip",
+        "item_id": "crown",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 3,
+        "bonus": {
+          "sen": 73,
+          "int": 32,
+          "vit": 8
+        },
+        "durability": 290
+      },
+      "boots": {
+        "type": "equip",
+        "item_id": "boots_of_shadow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "vit": 79,
+          "int": 22,
+          "str": 9
+        },
+        "durability": 385
+      },
+      "glove": {
+        "type": "equip",
+        "item_id": "glove",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        },
+        "durability": 185
+      },
+      "armor": {
+        "type": "equip",
+        "item_id": "ruinknight_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 4,
+        "bonus": {
+          "sen": 76,
+          "int": 94,
+          "vit": 38
+        },
+        "durability": 290
+      },
+      "ring1": {
+        "type": "equip",
+        "item_id": "amulet_of_abyss",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "str": 4,
+          "sen": 24,
+          "vit": 20
+        },
+        "durability": 185
+      },
+      "ring2": {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "str": 44,
+          "vit": 26,
+          "sen": 8,
+          "int": 31
+        },
+        "durability": 185
+      },
+      "ring3": {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "vit": 55,
+          "int": 66
+        },
+        "durability": 185
+      },
+      "ring4": {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 3,
+        "bonus": {
+          "sen": 32,
+          "int": 171
+        },
+        "durability": 235
+      }
+    },
+    "stats": {
+      "max_hp": 19005.0,
+      "mana": 18626.399999999998,
+      "stamina": 495.0,
+      "weapon_damage": 262.0,
+      "phys_atk": 988.1,
+      "magic_atk": 4449.5,
+      "phys_def": 1717.0,
+      "magic_def": 3106.7999999999997,
+      "crit_rate": 8.78,
+      "crit_dmg": 1.606,
+      "speed": 173.0,
+      "magic_barrier": 3012.0,
+      "counter": 4662.9,
+      "counter_resist": 3905.0,
+      "gold_bonus": 0.25,
+      "xp_bonus": 0.25,
+      "drop_bonus": 0.5,
+      "appraisal_bonus": 0.5,
+      "accuracy": 793.0,
+      "evasion": 806.5,
+      "aggro": 100,
+      "lifesteal_percent": 0,
+      "manasteal_percent": 1.4,
+      "phys_pen": 0,
+      "magic_pen": 240,
+      "effect_res": 16.16,
+      "mana_regen": 0,
+      "stamina_regen": 0,
+      "hp_regen": 0,
+      "ammo": 0,
+      "effect_pierce": 70.2,
+      "damage_overtime": 17550.0,
+      "attack_count_base": 1,
+      "attack_count": 3,
+      "xp_required": 83572,
+      "companion_int": 28,
+      "companion_vit": 42,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 0
+    },
+    "bounty": 22,
+    "unspent_points": 18,
+    "owned_skills": [
+      "melodic_inspiration",
+      "self_destruct",
+      "ghost_weapon",
+      "aura_wave",
+      "revive_light",
+      "spiritual_cycle",
+      "mana_drain",
+      "sword_rain",
+      "blessing"
+    ],
+    "highest_challenge_level": 22,
+    "passive_skills": {
+      "oracle_focus": 12,
+      "mana_mastery": 22,
+      "divine_barrier": 11,
+      "prophetic_vision": 12,
+      "aura_of_peace": 11,
+      "oracle_blessing": 11,
+      "arcane_insight": 11,
+      "fate_link": 12,
+      "blessing_of_companion": 12,
+      "arcane_channeling": 12,
+      "bond_of_spirit": 12,
+      "guiding_insight": 12,
+      "divine_shield": 12,
+      "blessing_of_purity": 12,
+      "mana_resonance": 22,
+      "spiritual_bond": 15,
+      "guiding_light": 12,
+      "familiar_link": 22,
+      "enlightened_familiar": 12,
+      "soul_fortification": 12
+    },
+    "current_opponent": {
+      "name": "Kaido",
+      "class": "warrior",
+      "str": 2500,
+      "dex": 1000,
+      "int": 150,
+      "vit": 1200,
+      "lck": 150,
+      "sen": 0,
+      "level": 333,
+      "equipped_skills": [
+        "power_strike"
+      ],
+      "equipped_items": {
+        "weapon": {
+          "type": "equip",
+          "item_id": "crimson_axe",
+          "rarity": "epic",
+          "power": 5,
+          "identify_count": 1,
+          "unlocked": false,
+          "level": 0,
+          "bonus": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "vit": 10,
+            "lck": 10,
+            "sen": 10
+          },
+          "slot": "weapon"
+        }
+      },
+      "active_buffs": [
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "speed",
+          "amount": -20,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "evasion",
+          "amount": -250,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        },
+        {
+          "stat": "phys_def",
+          "amount": -500,
+          "is_percent": false,
+          "duration": 3,
+          "source_uid": "1022308534404268093"
+        }
+      ],
+      "stats": {
+        "max_hp": 31950.0,
+        "mana": 2320.0,
+        "stamina": 12600.0,
+        "weapon_damage": 238.0,
+        "phys_atk": 7497.0,
+        "magic_atk": 505.0,
+        "phys_def": 2425.0,
+        "magic_def": 1390.0,
+        "crit_rate": 18.1,
+        "crit_dmg": 3.52,
+        "speed": 2030.0,
+        "magic_barrier": 360.0,
+        "counter": 6100.0,
+        "counter_resist": 100.0,
+        "gold_bonus": 16.0,
+        "xp_bonus": 16.0,
+        "drop_bonus": 16.0,
+        "appraisal_bonus": 16.0,
+        "accuracy": 1530.0,
+        "evasion": 1525.0,
+        "aggro": 100,
+        "lifesteal_percent": 0,
+        "manasteal_percent": 0,
+        "phys_pen": 0,
+        "magic_pen": 0,
+        "effect_res": 27.4,
+        "mana_regen": 0,
+        "stamina_regen": 0,
+        "ammo": 0,
+        "xp_required": 12382372,
+        "potential_xp_required": 500,
+        "str_from_ring": 0,
+        "dex_from_ring": 0,
+        "int_from_ring": 0,
+        "vit_from_ring": 0,
+        "lck_from_ring": 0,
+        "sen_from_ring": 0
+      },
+      "current_hp": -20012.0,
+      "mana": 2320.0,
+      "stamina": 12600.0,
+      "type": "hero"
+    },
+    "fame": 1330,
+    "team_id": "team_729980163663593643",
+    "c_ammo": 0,
+    "claimed_levels": [
+      10,
+      20,
+      40
+    ],
+    "battle_companion": {
+      "data": {
+        "id": "purple_eyed_slime",
+        "name": "Elysia",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 45,
+        "passives": [
+          {
+            "id": "wisdom_fountain",
+            "level": 12
+          },
+          {
+            "id": "arcane_resonance",
+            "level": 13
+          },
+          {
+            "id": "divine_reflex",
+            "level": 12
+          },
+          {
+            "id": "enlightened_mind",
+            "level": 12
+          },
+          {
+            "id": "magic_momentum",
+            "level": 12
+          },
+          {
+            "id": "arcane_skin",
+            "level": 12
+          },
+          {
+            "id": "mental_shield",
+            "level": 12
+          },
+          {
+            "id": "energy_cycle",
+            "level": 12
+          },
+          {
+            "id": "sage_barrier",
+            "level": 12
+          },
+          {
+            "id": "unshaken_faith",
+            "level": 12
+          },
+          {
+            "id": "veil_of_mist",
+            "level": 16
+          },
+          {
+            "id": "mana_barrier",
+            "level": 16
+          },
+          {
+            "id": "clarity_wave",
+            "level": 13
+          },
+          {
+            "id": "aether_sight",
+            "level": 13
+          },
+          {
+            "id": "essence_drain",
+            "level": 13
+          },
+          {
+            "id": "serene_heart",
+            "level": 12
+          },
+          {
+            "id": "blessed_mind",
+            "level": 12
+          },
+          {
+            "id": "arcane_filter",
+            "level": 12
+          }
+        ],
+        "offensives": [
+          {
+            "name": "V\u1ee5 N\u1ed5 Huy\u1ec1n B\u00ed",
+            "desc": "N\u1ed5 n\u0103ng l\u01b0\u1ee3ng g\u00e2y 200% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 gi\u1ea3m kh\u00e1ng ph\u00e9p k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 350,
+            "scale": 2.0,
+            "debuffs": [
+              {
+                "stat": "magic_def",
+                "amount": -300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "mystic_blast"
+          },
+          {
+            "name": "S\u00f3ng Ma Thu\u1eadt",
+            "desc": "Ph\u00f3ng l\u00e0n s\u00f3ng ma ph\u00e1p, g\u00e2y 220% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 gi\u1ea3m kh\u00e1ng ph\u00e9p.",
+            "type": "magic",
+            "mana_cost": 320,
+            "scale": 2.2,
+            "support": [
+              {
+                "stat": "magic_def",
+                "amount": -300,
+                "is_percent": 0,
+                "duration": 2
+              }
+            ],
+            "price": 34000,
+            "id": "arcane_wave"
+          }
+        ],
+        "xp": 66303,
+        "str": 1,
+        "dex": 1,
+        "int": 5,
+        "vit": 3,
+        "sen": 1,
+        "type": "companion",
+        "active_buffs": [
+          {
+            "stat": "weapon_damage",
+            "amount": 10,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "attack_count",
+            "amount": 2,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "weapon_damage",
+            "amount": 10,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "attack_count",
+            "amount": 2,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "weapon_damage",
+            "amount": 10,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "attack_count",
+            "amount": 2,
+            "is_percent": false,
+            "duration": 3
+          }
+        ],
+        "mana": 26208,
+        "hp": 4685,
+        "stamina": 405.0,
+        "has_renamed": true,
+        "skill_index": 0
+      }
+    }
+  },
+  "605974352571138080": {
+    "name": "\u0110\u1ed9c C\u00f4 C\u1ea7u B\u1ea1i",
+    "str": 0,
+    "dex": 2,
+    "int": 312,
+    "vit": 0,
+    "lck": 2,
+    "sen": 0,
+    "level": 98,
+    "xp": 169736,
+    "gold": 33555087,
+    "gem": 294,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "power_strike",
+      "ghost_weapon",
+      "ammo_reload",
+      "soulrupture"
+    ],
+    "inventory": [
+      {
+        "type": "equip",
+        "item_id": "helmet",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        },
+        "slot": "helmet",
+        "durability": 320
+      },
+      {
+        "type": "equip",
+        "item_id": "revolver",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {
+          "sen": 42,
+          "int": 8,
+          "str": 96
+        },
+        "identify_count": 1,
+        "slot": "weapon",
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "armor",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        },
+        "slot": "armor",
+        "durability": 400
+      },
+      {
+        "type": "equip",
+        "item_id": "rev_snakebite",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "int": 24,
+          "vit": 20,
+          "sen": 13
+        },
+        "identify_count": 1,
+        "slot": "weapon",
+        "durability": 480
+      },
+      {
+        "type": "equip",
+        "item_id": "gauntlet_of_wrath",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "vit": 32,
+          "dex": 9,
+          "str": 42
+        },
+        "slot": "glove",
+        "durability": 400
+      },
+      {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "sen": 61,
+          "dex": 24,
+          "str": 43,
+          "int": 39
+        },
+        "slot": "helmet",
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_armor",
+        "rarity": "rare",
+        "power": 3,
+        "durability": 600,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 97
+      },
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 1
+      },
+      {
+        "item_id": "enchant_scroll",
+        "name": "Cu\u1ed9n Ph\u00e9p C\u01b0\u1eddng H\u00f3a",
+        "type": "consumable",
+        "amount": 32
+      },
+      {
+        "item_id": "weapon_box",
+        "name": "H\u1ed9p V\u0169 Kh\u00ed B\u00ed \u1ea8n",
+        "type": "consumable",
+        "amount": 30
+      },
+      {
+        "item_id": "tongbao",
+        "name": "Th\u00f4ng B\u1ea3o",
+        "type": "currency",
+        "amount": 10
+      },
+      {
+        "item_id": "training_class",
+        "name": "V\u00e9 Hu\u1ea5n Luy\u1ec7n Nh\u00e2n V\u1eadt",
+        "type": "consumable",
+        "amount": 12
+      },
+      {
+        "item_id": "death_seal",
+        "name": "\u1ea4n T\u1eed Th\u1ea7n",
+        "type": "consumable",
+        "amount": 67
+      },
+      {
+        "item_id": "companion_memoryshard",
+        "name": "M\u1ea3nh K\u00fd \u1ee8c \u0110\u1ed3ng H\u00e0nh",
+        "type": "material",
+        "amount": 155
+      },
+      {
+        "type": "equip",
+        "item_id": "arcane_staff",
+        "rarity": "epic",
+        "power": 4,
+        "durability": 640,
+        "identified": false,
+        "unlocked": true
+      }
+    ],
+    "battle_companion": {
+      "data": {
+        "id": "ancient_arcane_spirit",
+        "name": "Seraphina",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 54,
+        "passives": [
+          {
+            "id": "wisdom_fountain",
+            "level": 22
+          },
+          {
+            "id": "arcane_resonance",
+            "level": 22
+          },
+          {
+            "id": "mental_shield",
+            "level": 22
+          },
+          {
+            "id": "magic_momentum",
+            "level": 22
+          },
+          {
+            "id": "enlightened_mind",
+            "level": 22
+          },
+          {
+            "id": "veil_of_mist",
+            "level": 22
+          },
+          {
+            "id": "clarity_wave",
+            "level": 22
+          },
+          {
+            "id": "aether_sight",
+            "level": 22
+          },
+          {
+            "id": "essence_drain",
+            "level": 22
+          },
+          {
+            "id": "sage_barrier",
+            "level": 22
+          },
+          {
+            "id": "wampire",
+            "level": 22
+          },
+          {
+            "id": "mind_pierce",
+            "level": 22
+          },
+          {
+            "id": "void_overload",
+            "level": 19
+          }
+        ],
+        "offensives": [
+          {
+            "id": "howl_of_war"
+          },
+          {
+            "id": "arcane_wave"
+          }
+        ],
+        "xp": 67898,
+        "str": 1,
+        "dex": 1,
+        "int": 5,
+        "vit": 3,
+        "sen": 1,
+        "has_renamed": true,
+        "hp": 3338,
+        "mana": 34132,
+        "stamina": 225.0,
+        "active_buffs": [
+          {
+            "stat": "supernatural",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "armor_break",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 3
+          },
+          {
+            "stat": "weapon_damage",
+            "amount": 10,
+            "is_percent": false,
+            "duration": 2
+          },
+          {
+            "stat": "attack_count",
+            "amount": 2,
+            "is_percent": false,
+            "duration": 2
+          }
+        ],
+        "skill_index": 0
+      }
+    },
+    "companions": [
+      {
+        "id": "aether_cat",
+        "name": "M\u00e8o H\u01b0 Kh\u00f4ng",
+        "class": "Sensate",
+        "rarity": "epic",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "B\u01b0\u1edbc M\u1edd \u1ea2o",
+            "type": "support",
+            "mana_cost": 2000,
+            "desc": "Gi\u00fap \u0111\u1ed3ng h\u00e0nh v\u00e0 ch\u1ee7 nh\u00e2n tr\u00e1nh n\u00e9 \u0111\u00f2n \u0111\u00e1nh ch\u00ednh x\u00e1c b\u1eb1ng c\u00e1ch di chuy\u1ec3n gi\u1eefa chi\u1ec1u kh\u00f4ng gian.",
+            "support": [
+              {
+                "stat": "illusion",
+                "amount": 2,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "ghost_step"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 2,
+        "vit": 2,
+        "sen": 4
+      },
+      {
+        "id": "robert_maid",
+        "name": "Reina Takahashi",
+        "class": "Guardian",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 73,
+        "passives": [
+          {
+            "id": "blade_dancer",
+            "level": 20
+          },
+          {
+            "id": "blink_strike",
+            "level": 22
+          },
+          {
+            "id": "razor_instincts",
+            "level": 22
+          },
+          {
+            "id": "ambush_ready",
+            "level": 22
+          },
+          {
+            "id": "battle_fury",
+            "level": 22
+          },
+          {
+            "id": "relentless_engine",
+            "level": 22
+          },
+          {
+            "id": "titanic_blow",
+            "level": 22
+          },
+          {
+            "id": "stone_wrath",
+            "level": 22
+          },
+          {
+            "id": "predator_focus",
+            "level": 22
+          },
+          {
+            "id": "tempered_rage",
+            "level": 22
+          },
+          {
+            "id": "provoking_roar",
+            "level": 22
+          },
+          {
+            "id": "armor_instinct",
+            "level": 22
+          },
+          {
+            "id": "unstoppable",
+            "level": 22
+          },
+          {
+            "id": "piercing_combo",
+            "level": 22
+          }
+        ],
+        "offensives": [
+          {
+            "id": "robert_smash"
+          }
+        ],
+        "xp": 59508,
+        "str": 0,
+        "dex": 2,
+        "int": 0,
+        "vit": 0,
+        "sen": 0,
+        "has_renamed": true,
+        "hp": 30711,
+        "mana": 2840,
+        "stamina": 2391.0,
+        "active_buffs": [
+          {
+            "stat": "supernatural",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 5
+          },
+          {
+            "stat": "armor_break",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 5
+          },
+          {
+            "stat": "physical_immune",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 1
+          },
+          {
+            "stat": "magical_immune",
+            "amount": 1,
+            "is_percent": false,
+            "duration": 1
+          },
+          {
+            "stat": "counter_resist",
+            "amount": 40000,
+            "is_percent": false,
+            "duration": 1
+          }
+        ],
+        "skill_index": 0
+      }
+    ],
+    "challenge_level": 177,
+    "mana": 21627,
+    "stamina": 610.0,
+    "hp": 17818.2,
+    "class": "hunter",
+    "class_changed": true,
+    "active_buffs": [
+      {
+        "stat": "supernatural",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "armor_break",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "phys_atk",
+        "amount": 900,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 900,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "speed",
+        "amount": 50,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "equipped_items": {
+      "helmet": {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "dex": 35,
+          "sen": 96,
+          "int": 80
+        },
+        "slot": "helmet",
+        "durability": 790
+      },
+      "armor": {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "sen": 1,
+          "vit": 90,
+          "dex": 13
+        },
+        "slot": "armor",
+        "durability": 790
+      },
+      "glove": {
+        "type": "equip",
+        "item_id": "gauntlet_of_wrath",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "sen": 41,
+          "int": 38,
+          "str": 27,
+          "dex": 5
+        },
+        "durability": 390
+      },
+      "boots": {
+        "type": "equip",
+        "item_id": "boots_of_shadow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "int": 69,
+          "str": 69
+        },
+        "slot": "boots",
+        "durability": 390
+      },
+      "ring1": {
+        "type": "equip",
+        "item_id": "ring_of_grace",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "str": 8,
+          "int": 12
+        },
+        "slot": "ring1",
+        "durability": 90
+      },
+      "ring2": {
+        "type": "equip",
+        "item_id": "ring_of_vitality",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "sen": 41,
+          "dex": 71,
+          "int": 39
+        },
+        "slot": "ring2",
+        "durability": 190
+      },
+      "ring3": {
+        "type": "equip",
+        "item_id": "ring_of_fury",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "int": 10,
+          "vit": 24,
+          "str": 7
+        },
+        "slot": "ring3",
+        "durability": 140
+      },
+      "ring4": {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "str": 56,
+          "vit": 12,
+          "dex": 17
+        },
+        "durability": 190
+      },
+      "weapon": {
+        "type": "equip",
+        "item_id": "rev_blacksteel",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "level": 10,
+        "bonus": {
+          "str": 38,
+          "int": 48,
+          "vit": 1
+        },
+        "identify_count": 6,
+        "durability": 528
+      }
+    },
+    "stats": {
+      "max_hp": 17818.2,
+      "mana": 26564.0,
+      "stamina": 1170.0,
+      "weapon_damage": 432.0,
+      "phys_atk": 1780.8899999999996,
+      "magic_atk": 7052.5,
+      "phys_def": 1227.2,
+      "magic_def": 2150.4,
+      "crit_rate": 25.039300000000004,
+      "crit_dmg": 1.786,
+      "speed": 406.79999999999995,
+      "magic_barrier": 4416.0,
+      "counter": 1277.2799999999997,
+      "counter_resist": 2695.0,
+      "gold_bonus": 2.9000000000000004,
+      "xp_bonus": 2.9000000000000004,
+      "drop_bonus": 10.600000000000001,
+      "appraisal_bonus": 5.800000000000001,
+      "accuracy": 1393.0,
+      "evasion": 655.4350000000001,
+      "aggro": 100,
+      "lifesteal_percent": 1.4999999999999998,
+      "manasteal_percent": 1.4999999999999998,
+      "phys_pen": 1950.0,
+      "magic_pen": 3230.0,
+      "effect_res": 24.348,
+      "mana_regen": 660,
+      "stamina_regen": 0,
+      "hp_regen": 0,
+      "ammo": 6,
+      "effect_pierce": 175.8,
+      "damage_overtime": 11450.0,
+      "attack_count_base": 1,
+      "attack_count": 6.74,
+      "xp_required": 316672,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 2.0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 0
+    },
+    "highest_challenge_level": 177,
+    "unspent_points": 12,
+    "bounty": 23,
+    "passive_skills": {
+      "mental_clarity": 21,
+      "will_of_war": 15,
+      "mana_mastery": 10,
+      "fated_sword": 22,
+      "oracle_focus": 9,
+      "arcane_mind": 10,
+      "inferno_heart": 10,
+      "high_scholar": 10,
+      "piercing_instinct": 10,
+      "dragon_breath": 10,
+      "heaven_defiance": 10,
+      "inner_flame": 10,
+      "lunar_enlightenment": 10,
+      "lucky_insight": 10,
+      "void_link": 10,
+      "fire_mastery": 10,
+      "soul_resonance": 10,
+      "demonic_blood": 10,
+      "cosmic_perception": 10,
+      "deadly_weapon": 24,
+      "trophy_collector": 17,
+      "weapon_master": 22,
+      "arcane_insight": 10
+    },
+    "owned_skills": [
+      "crushing_blow",
+      "blessing",
+      "ammo_reload",
+      "soulrupture",
+      "ghost_weapon"
+    ],
+    "current_opponent": {
+      "name": "Irelia",
+      "class": "oracle",
+      "str": 200,
+      "dex": 450,
+      "int": 2100,
+      "vit": 600,
+      "lck": 300,
+      "sen": 2350,
+      "level": 333,
+      "equipped_skills": [
+        "arcane_surge"
+      ],
+      "equipped_items": {
+        "weapon": {
+          "type": "equip",
+          "item_id": "book_of_prophecy",
+          "rarity": "legendary",
+          "power": 5,
+          "identify_count": 1,
+          "unlocked": false,
+          "level": 0,
+          "bonus": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "vit": 10,
+            "lck": 10,
+            "sen": 10
+          },
+          "slot": "weapon"
+        }
+      },
+      "active_buffs": [],
+      "stats": {
+        "max_hp": 19090.0,
+        "mana": 67830.0,
+        "stamina": 1100.0,
+        "weapon_damage": 252.0,
+        "phys_atk": 1757.0,
+        "magic_atk": 16535.0,
+        "phys_def": 1835.0,
+        "magic_def": 9890.0,
+        "crit_rate": 20.1,
+        "crit_dmg": 2.42,
+        "speed": 930.0,
+        "magic_barrier": 13780.0,
+        "counter": 3100.0,
+        "counter_resist": 12000.0,
+        "gold_bonus": 15.5,
+        "xp_bonus": 15.5,
+        "drop_bonus": 31.0,
+        "appraisal_bonus": 31.0,
+        "accuracy": 920.0,
+        "evasion": 3080.0,
+        "aggro": 100,
+        "lifesteal_percent": 0,
+        "manasteal_percent": 0,
+        "phys_pen": 0,
+        "magic_pen": 0,
+        "effect_res": 54.400000000000006,
+        "mana_regen": 0,
+        "stamina_regen": 0,
+        "hp_regen": 0,
+        "ammo": 0,
+        "effect_pierce": 478.0,
+        "damage_overtime": 119500.0,
+        "attack_count_base": 1,
+        "attack_count": 4.0,
+        "xp_required": 4090672,
+        "potential_xp_required": 500,
+        "str_from_ring": 0,
+        "dex_from_ring": 0,
+        "int_from_ring": 0,
+        "vit_from_ring": 0,
+        "lck_from_ring": 0,
+        "sen_from_ring": 0
+      },
+      "hp": 15687.0,
+      "mana": 66930.0,
+      "stamina": 1100.0,
+      "type": "hero",
+      "skill_index": 0
+    },
+    "c_ammo": 4,
+    "ammo": 6,
+    "team_id": null,
+    "fame": 110,
+    "claimed_levels": [
+      10,
+      20,
+      40,
+      60,
+      90
+    ],
+    "skill_index": 1,
+    "challenge_state": {
+      "level": 1,
+      "win_count": 0,
+      "difficulty": "hard",
+      "active": false
+    },
+    "auto_release_rarities": [
+      "common",
+      "uncommon",
+      "rare"
+    ]
+  },
+  "1288757797340839936": {
+    "name": "Inkky",
+    "str": 77,
+    "dex": 5,
+    "int": 5,
+    "vit": 5,
+    "lck": 5,
+    "sen": 5,
+    "level": 27,
+    "xp": 21475,
+    "gold": 106417,
+    "gem": 33,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "power_strike",
+      "fireball",
+      "heal",
+      "shadow_piercer"
+    ],
+    "inventory": [
+      {
+        "type": "equip",
+        "item_id": "staff",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 5
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_strength",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "spear",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 10,
+          "dex": 10,
+          "int": 10,
+          "vit": 10,
+          "lck": 10,
+          "sen": 10
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "axe",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "arcane_staff",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_boots",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "blazing_armor",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "crown",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "boots_of_shadow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_ring",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_boots",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_spear",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "dex": 38,
+          "str": 19
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "helmet",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "glove",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "armor",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        }
+      }
+    ],
+    "battle_companion": {},
+    "companions": [],
+    "challenge_level": 13,
+    "mana": 3526.0,
+    "stamina": 1405.0,
+    "hp": 25692.0,
+    "class": "jiangwu",
+    "class_changed": true,
+    "active_buffs": [],
+    "equipped_items": {
+      "weapon": {
+        "type": "equip",
+        "item_id": "storm_spear",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "vit": 82,
+          "str": 76,
+          "sen": 29
+        },
+        "slot": "weapon",
+        "durability": 800
+      },
+      "armor": {
+        "type": "equip",
+        "item_id": "ruinknight_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 8,
+        "bonus": {
+          "str": 41,
+          "dex": 129,
+          "int": 29
+        }
+      },
+      "helmet": {
+        "type": "equip",
+        "item_id": "ruinknight_helmet",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 3,
+        "bonus": {
+          "vit": 41,
+          "str": 124,
+          "dex": 49
+        }
+      },
+      "boots": {
+        "type": "equip",
+        "item_id": "boots",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        },
+        "durability": 200
+      },
+      "glove": {
+        "type": "equip",
+        "item_id": "ruinknight_glove",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 9,
+        "bonus": {
+          "dex": 90,
+          "str": 47,
+          "sen": 79
+        }
+      },
+      "ring1": {
+        "type": "equip",
+        "item_id": "ring_of_fury",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 5,
+        "bonus": {
+          "str": 120,
+          "int": 29,
+          "sen": 38
+        },
+        "durability": 250
+      }
+    },
+    "stats": {
+      "max_hp": 25692.0,
+      "mana": 3526.0,
+      "stamina": 2685.0,
+      "weapon_damage": 238.0,
+      "phys_atk": 3632.0,
+      "magic_atk": 777.0,
+      "phys_def": 1733.0,
+      "magic_def": 1355.0,
+      "crit_rate": 41.58,
+      "crit_dmg": 2.3310000000000004,
+      "speed": 829.5,
+      "magic_barrier": 804.0,
+      "counter": 941.0,
+      "counter_resist": 943.0,
+      "gold_bonus": 1.5,
+      "xp_bonus": 1.5,
+      "drop_bonus": 3.0,
+      "appraisal_bonus": 3.0,
+      "accuracy": 1250.0,
+      "evasion": 690.0,
+      "aggro": 100,
+      "lifesteal_percent": 0.35000000000000003,
+      "manasteal_percent": 0,
+      "phys_pen": 1850.0,
+      "magic_pen": 0,
+      "effect_res": 5.54,
+      "mana_regen": 0,
+      "stamina_regen": 0,
+      "hp_regen": 0,
+      "ammo": 0,
+      "effect_pierce": 31.200000000000003,
+      "damage_overtime": 7800.0,
+      "attack_count_base": 1,
+      "attack_count": 17,
+      "xp_required": 26074,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 0
+    },
+    "highest_challenge_level": 13,
+    "unspent_points": 6,
+    "passive_skills": {
+      "unyielding_spear": 1,
+      "war_god_steps": 1,
+      "battle_instinct": 1,
+      "iron_muscle": 1,
+      "piercing_drill": 10,
+      "dragonsoul_lineage": 10,
+      "raging_spear": 3,
+      "defiant_will": 1,
+      "spear_mastery": 10,
+      "guardian_warrior": 1,
+      "heart_of_valor": 1,
+      "iron_surge": 10,
+      "dragon_breath": 1,
+      "battlefield_instinct": 1,
+      "spear_focus": 1,
+      "vital_pulse": 1,
+      "will_of_war": 1,
+      "soul_harmony": 1,
+      "piercing_will": 10
+    },
+    "bounty": 1,
+    "challenge_state": {
+      "level": 1,
+      "win_count": 4,
+      "difficulty": "easy",
+      "active": false
+    },
+    "current_opponent": {
+      "name": "Feyna",
+      "class": "pathfinder",
+      "str": 200,
+      "dex": 500,
+      "int": 200,
+      "vit": 250,
+      "lck": 300,
+      "sen": 400,
+      "level": 123,
+      "equipped_skills": [
+        "multi_shot"
+      ],
+      "equipped_items": {
+        "weapon": {
+          "type": "equip",
+          "item_id": "bow",
+          "rarity": "uncommon",
+          "power": 4,
+          "identify_count": 1,
+          "unlocked": false,
+          "level": 0,
+          "bonus": {
+            "str": 5,
+            "dex": 15,
+            "int": 0,
+            "vit": 5,
+            "lck": 10,
+            "sen": 5
+          },
+          "slot": "weapon"
+        }
+      },
+      "active_buffs": [],
+      "stats": {
+        "max_hp": 5905.0,
+        "mana": 10345.0,
+        "stamina": 1075.0,
+        "weapon_damage": 163.2,
+        "phys_atk": 1140.5,
+        "magic_atk": 1217.5,
+        "phys_def": 515.0,
+        "magic_def": 1265.0,
+        "crit_rate": 20.65,
+        "crit_dmg": 2.5300000000000002,
+        "speed": 1040.0,
+        "magic_barrier": 2020.0,
+        "counter": 1325.0,
+        "counter_resist": 2075.0,
+        "gold_bonus": 31.0,
+        "xp_bonus": 31.0,
+        "drop_bonus": 31.0,
+        "appraisal_bonus": 31.0,
+        "accuracy": 1383.0,
+        "evasion": 1177.5,
+        "aggro": 100,
+        "lifesteal_percent": 0,
+        "manasteal_percent": 0,
+        "phys_pen": 0,
+        "magic_pen": 0,
+        "effect_res": 9.100000000000001,
+        "mana_regen": 0,
+        "stamina_regen": 0,
+        "ammo": 0,
+        "xp_required": 3751600,
+        "str_from_ring": 0,
+        "dex_from_ring": 0,
+        "int_from_ring": 0,
+        "vit_from_ring": 0,
+        "lck_from_ring": 0,
+        "sen_from_ring": 0
+      },
+      "current_hp": 5905.0,
+      "mana": 10345.0,
+      "stamina": 1075.0,
+      "type": "hero"
+    },
+    "owned_skills": [
+      "shadow_piercer"
+    ],
+    "c_ammo": 0,
+    "team_id": null
+  },
+  "909059183737962496": {
+    "name": "H\u00e0nh Gi\u1ea3 Tr\u1ed9m Luck",
+    "str": 5,
+    "dex": 5,
+    "int": 5,
+    "vit": 5,
+    "lck": 313,
+    "sen": 5,
+    "level": 135,
+    "xp": 566209,
+    "gold": 23553394,
+    "gem": 1901,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "arrow_rain",
+      "ghost_weapon",
+      "blessing",
+      "piercing_bolt"
+    ],
+    "inventory": [
+      {
+        "type": "equip",
+        "item_id": "book_of_prophecy",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "storm_spear",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "helmet",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 5,
+          "dex": 5,
+          "int": 5,
+          "vit": 5,
+          "lck": 5,
+          "sen": 5
+        },
+        "durability": 320
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_prophecy",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 6,
+        "bonus": {
+          "int": 74,
+          "sen": 81,
+          "dex": 44
+        },
+        "durability": 250
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_claw",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 6,
+        "bonus": {
+          "str": 74,
+          "dex": 22,
+          "vit": 41,
+          "sen": 28
+        },
+        "slot": "weapon",
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "blade_of_divine_judgment",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "blade_of_divine_judgment",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "celestial_bloodsword",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "dagger_of_moonlight_vengeance",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "shadow_dagger",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {},
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_claw",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {},
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "starfall_rain",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {},
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_claw",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {},
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "starfall_rain",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "level": 0,
+        "bonus": {},
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "amulet_of_abyss",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 200
+      },
+      {
+        "type": "equip",
+        "item_id": "blazing_armor",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true,
+        "durability": 200
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_spear",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_prophecy",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "earring",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true,
+        "durability": 100
+      },
+      {
+        "type": "equip",
+        "item_id": "phantom_ring",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true,
+        "durability": 100
+      },
+      {
+        "type": "equip",
+        "item_id": "axe",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true,
+        "durability": 480
+      },
+      {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 2,
+        "bonus": {
+          "sen": 16,
+          "vit": 17,
+          "str": 30
+        },
+        "durability": 150
+      },
+      {
+        "type": "equip",
+        "item_id": "dragon_helmet",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true,
+        "durability": 480
+      },
+      {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "dex": 20,
+          "vit": 27,
+          "int": 18
+        }
+      },
+      {
+        "type": "equip",
+        "item_id": "storm_bow",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "storm_spear",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "crimson_axe",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "darkblade",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "magic_amulet",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "darkblade",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "mask_of_void",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "bow",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "arcane_staff",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "sword",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "divine_aegis",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "sword",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "dagger",
+        "rarity": "uncommon",
+        "power": 2,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "arcane_staff",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "soul_staff",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "wand",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true,
+        "durability": 160
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 200
+      },
+      {
+        "type": "equip",
+        "item_id": "extreme_ring",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 0,
+        "durability": 150
+      },
+      {
+        "type": "equip",
+        "item_id": "chaos_helmet",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "cursed_armor",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_prophecy",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": true,
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "book_of_heavenly_wrath",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 10,
+        "bonus": {
+          "dex": 115,
+          "vit": 29,
+          "str": 44
+        },
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "phoenix_bow",
+        "rarity": "epic",
+        "power": 4,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 7,
+        "bonus": {
+          "sen": 31,
+          "str": 94,
+          "vit": 33
+        },
+        "slot": "weapon",
+        "durability": 640
+      },
+      {
+        "type": "equip",
+        "item_id": "sword",
+        "rarity": "common",
+        "power": 1,
+        "identified": false,
+        "unlocked": true,
+        "durability": 160
+      },
+      {
+        "type": "equip",
+        "item_id": "spear_of_starlight",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 1,
+        "bonus": {
+          "vit": 37,
+          "str": 113,
+          "dex": 39
+        },
+        "durability": 800
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 11,
+        "bonus": {
+          "int": 100,
+          "sen": 48,
+          "vit": 34,
+          "str": 38
+        },
+        "durability": 250
+      },
+      {
+        "type": "equip",
+        "item_id": "ring_of_revenge",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": true,
+        "identify_count": 6,
+        "bonus": {
+          "str": 81,
+          "dex": 33,
+          "sen": 92
+        },
+        "durability": 250
+      },
+      {
+        "type": "equip",
+        "item_id": "bow",
+        "rarity": "uncommon",
+        "power": 2,
+        "durability": 320,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "type": "equip",
+        "item_id": "chaos_helmet",
+        "rarity": "epic",
+        "power": 4,
+        "durability": 640,
+        "identified": false,
+        "unlocked": true
+      },
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 25
+      },
+      {
+        "item_id": "enchant_scroll",
+        "name": "Cu\u1ed9n Ph\u00e9p C\u01b0\u1eddng H\u00f3a",
+        "type": "consumable",
+        "amount": 77
+      },
+      {
+        "item_id": "summon_scroll_90",
+        "name": "Cu\u1ed9n Tri\u1ec7u H\u1ed3i Boss Lv. 90",
+        "type": "scroll",
+        "amount": 1
+      },
+      {
+        "item_id": "lost_soul",
+        "name": "Linh h\u1ed3n l\u1ea1c l\u1ed1i",
+        "type": "summon",
+        "amount": 12
+      },
+      {
+        "item_id": "companion_memoryshard",
+        "name": "M\u1ea3nh K\u00fd \u1ee8c \u0110\u1ed3ng H\u00e0nh",
+        "type": "material",
+        "amount": 1
+      },
+      {
+        "item_id": "potion_str",
+        "name": "Thu\u1ed1c C\u01b0\u1eddng L\u1ef1c",
+        "type": "consumable",
+        "amount": 1
+      },
+      {
+        "item_id": "potion_sen",
+        "name": "Thu\u1ed1c C\u1ea3m Nh\u1eadn",
+        "type": "consumable",
+        "amount": 2
+      },
+      {
+        "item_id": "potion_dex",
+        "name": "Thu\u1ed1c Linh Ho\u1ea1t",
+        "type": "consumable",
+        "amount": 1
+      },
+      {
+        "item_id": "potion_int",
+        "name": "Thu\u1ed1c Tr\u00ed Tu\u1ec7",
+        "type": "consumable",
+        "amount": 2
+      },
+      {
+        "item_id": "tongbao",
+        "name": "Th\u00f4ng B\u1ea3o",
+        "type": "currency",
+        "amount": 270
+      },
+      {
+        "item_id": "training_class",
+        "name": "V\u00e9 Hu\u1ea5n Luy\u1ec7n Nh\u00e2n V\u1eadt",
+        "type": "consumable",
+        "amount": 11
+      },
+      {
+        "item_id": "training_companion",
+        "name": "V\u00e9 Hu\u1ea5n Luy\u1ec7n \u0110\u1ed3ng H\u00e0nh",
+        "type": "scroll",
+        "amount": 8
+      },
+      {
+        "item_id": "death_seal",
+        "name": "\u1ea4n T\u1eed Th\u1ea7n",
+        "type": "consumable",
+        "amount": 4
+      }
+    ],
+    "battle_companion": {
+      "data": {
+        "id": "purple_eyed_slime",
+        "name": "Lulu",
+        "class": "Sage",
+        "rarity": "legendary",
+        "talent": 10,
+        "level": 127,
+        "passives": [
+          {
+            "id": "arcane_resonance",
+            "level": 22
+          },
+          {
+            "id": "wisdom_fountain",
+            "level": 10
+          },
+          {
+            "id": "mental_shield",
+            "level": 10
+          },
+          {
+            "id": "divine_reflex",
+            "level": 10
+          },
+          {
+            "id": "enlightened_mind",
+            "level": 10
+          },
+          {
+            "id": "arcane_skin",
+            "level": 10
+          },
+          {
+            "id": "energy_cycle",
+            "level": 10
+          },
+          {
+            "id": "sage_barrier",
+            "level": 10
+          },
+          {
+            "id": "veil_of_mist",
+            "level": 10
+          },
+          {
+            "id": "mana_barrier",
+            "level": 10
+          },
+          {
+            "id": "aether_sight",
+            "level": 22
+          },
+          {
+            "id": "serene_heart",
+            "level": 10
+          },
+          {
+            "id": "essence_drain",
+            "level": 22
+          },
+          {
+            "id": "arcane_filter",
+            "level": 10
+          }
+        ],
+        "offensives": [
+          {
+            "name": "V\u1ee5 N\u1ed5 Huy\u1ec1n B\u00ed",
+            "desc": "N\u1ed5 n\u0103ng l\u01b0\u1ee3ng g\u00e2y 200% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 gi\u1ea3m kh\u00e1ng ph\u00e9p k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 350,
+            "scale": 2.0,
+            "debuffs": [
+              {
+                "stat": "magic_def",
+                "amount": -300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "mystic_blast"
+          }
+        ],
+        "xp": 306268,
+        "str": 1,
+        "dex": 1,
+        "int": 5,
+        "vit": 3,
+        "sen": 1,
+        "type": "companion",
+        "has_renamed": true,
+        "hp": 11345,
+        "mana": 27744,
+        "stamina": 607.5,
+        "active_buffs": [],
+        "skill_index": 0
+      }
+    },
+    "companions": [
+      {
+        "id": "soul_butterfly",
+        "name": "B\u01b0\u1edbm Linh H\u1ed3n",
+        "class": "Sage",
+        "rarity": "epic",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Soul Fang",
+            "desc": "C\u1eafn linh h\u1ed3n g\u00e2y 240% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 380,
+            "scale": 2.4,
+            "debuffs": [
+              {
+                "stat": "oblivion",
+                "amount": -150,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_fang"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 1,
+        "int": 4,
+        "vit": 3,
+        "sen": 1
+      },
+      {
+        "id": "soul_butterfly",
+        "name": "B\u01b0\u1edbm Linh H\u1ed3n",
+        "class": "Sage",
+        "rarity": "epic",
+        "talent": 9,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Soul Fang",
+            "desc": "C\u1eafn linh h\u1ed3n g\u00e2y 240% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m y\u1ebfu k\u1ebb \u0111\u1ecbch.",
+            "type": "magic",
+            "mana_cost": 380,
+            "scale": 2.4,
+            "debuffs": [
+              {
+                "stat": "oblivion",
+                "amount": -150,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_fang"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 1,
+        "int": 4,
+        "vit": 3,
+        "sen": 1
+      },
+      {
+        "id": "one_eyed_raven",
+        "name": "Qu\u1ea1 M\u1ed9t M\u1eaft",
+        "class": "Striker",
+        "rarity": "rare",
+        "talent": 8,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Quick Slash",
+            "desc": "\u0110\u00e1nh nhanh li\u00ean t\u1ee5c, g\u00e2y 160% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 t\u0103ng t\u1ec9 l\u1ec7 ch\u00ed m\u1ea1ng.",
+            "type": "phys",
+            "stamina_cost": 30,
+            "scale": 1.6,
+            "support": [
+              {
+                "stat": "crit_rate",
+                "amount": 50,
+                "is_percent": true,
+                "duration": 3
+              }
+            ],
+            "id": "quick_slash"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 4,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "moonlight_witch",
+        "name": "Ph\u00f9 Th\u1ee7y \u00c1nh Tr\u0103ng",
+        "class": "Sage",
+        "rarity": "common",
+        "talent": 6,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "K\u1ebft Gi\u1edbi \u00c1nh Tr\u0103ng",
+            "type": "support",
+            "desc": "T\u1ea1o m\u1ed9t k\u1ebft gi\u1edbi c\u1ef1c k\u00ec ki\u00ean c\u1ed1, ch\u1ed1ng l\u1ea1i m\u1ecdi t\u1ea5n c\u00f4ng v\u1eadt l\u00fd.",
+            "mana_cost": 2000,
+            "buff": [
+              {
+                "stat": "physical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "hp",
+                "amount": -1500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "moonlight_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 2,
+        "vit": 1,
+        "sen": 0
+      },
+      {
+        "id": "moonlight_witch",
+        "name": "Ph\u00f9 Th\u1ee7y \u00c1nh Tr\u0103ng",
+        "class": "Sage",
+        "rarity": "epic",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "K\u1ebft Gi\u1edbi \u00c1nh Tr\u0103ng",
+            "type": "support",
+            "desc": "T\u1ea1o m\u1ed9t k\u1ebft gi\u1edbi c\u1ef1c k\u00ec ki\u00ean c\u1ed1, ch\u1ed1ng l\u1ea1i m\u1ecdi t\u1ea5n c\u00f4ng v\u1eadt l\u00fd.",
+            "mana_cost": 2000,
+            "buff": [
+              {
+                "stat": "physical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "hp",
+                "amount": -1500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "moonlight_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 3,
+        "vit": 2,
+        "sen": 0
+      },
+      {
+        "id": "moonlight_witch",
+        "name": "Ph\u00f9 Th\u1ee7y \u00c1nh Tr\u0103ng",
+        "class": "Sage",
+        "rarity": "epic",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "K\u1ebft Gi\u1edbi \u00c1nh Tr\u0103ng",
+            "type": "support",
+            "desc": "T\u1ea1o m\u1ed9t k\u1ebft gi\u1edbi c\u1ef1c k\u00ec ki\u00ean c\u1ed1, ch\u1ed1ng l\u1ea1i m\u1ecdi t\u1ea5n c\u00f4ng v\u1eadt l\u00fd.",
+            "mana_cost": 2000,
+            "buff": [
+              {
+                "stat": "physical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "hp",
+                "amount": -1500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "moonlight_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 3,
+        "vit": 2,
+        "sen": 0
+      },
+      {
+        "id": "one_eyed_raven",
+        "name": "Qu\u1ea1 M\u1ed9t M\u1eaft",
+        "class": "Striker",
+        "rarity": "rare",
+        "talent": 8,
+        "level": 74,
+        "passives": [
+          {
+            "id": "predator_focus",
+            "level": 11
+          },
+          {
+            "id": "relentless_engine",
+            "level": 10
+          },
+          {
+            "id": "speed_fighter",
+            "level": 10
+          },
+          {
+            "id": "unstoppable",
+            "level": 10
+          },
+          {
+            "id": "battle_fury",
+            "level": 10
+          },
+          {
+            "id": "razor_instincts",
+            "level": 10
+          },
+          {
+            "id": "nimble_steps",
+            "level": 10
+          },
+          {
+            "id": "vital_focus",
+            "level": 10
+          },
+          {
+            "id": "ghost_trace",
+            "level": 2
+          },
+          {
+            "id": "slippery_skin",
+            "level": 10
+          },
+          {
+            "id": "swift_soul",
+            "level": 10
+          },
+          {
+            "id": "blink_strike",
+            "level": 10
+          },
+          {
+            "id": "ambush_ready",
+            "level": 10
+          },
+          {
+            "id": "cat_balance",
+            "level": 10
+          },
+          {
+            "id": "berserker_drive",
+            "level": 10
+          },
+          {
+            "id": "vital_surge",
+            "level": 11
+          },
+          {
+            "id": "reflex_killer",
+            "level": 10
+          },
+          {
+            "id": "iron_skin",
+            "level": 10
+          }
+        ],
+        "offensives": [
+          {
+            "name": "Quick Slash",
+            "desc": "\u0110\u00e1nh nhanh li\u00ean t\u1ee5c, g\u00e2y 160% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 t\u0103ng t\u1ec9 l\u1ec7 ch\u00ed m\u1ea1ng.",
+            "type": "phys",
+            "stamina_cost": 30,
+            "scale": 1.6,
+            "support": [
+              {
+                "stat": "crit_rate",
+                "amount": 50,
+                "is_percent": true,
+                "duration": 3
+              }
+            ],
+            "id": "quick_slash"
+          }
+        ],
+        "xp": 181930,
+        "str": 1,
+        "dex": 4,
+        "int": 0,
+        "vit": 0,
+        "sen": 0,
+        "hp": 9089,
+        "mana": 2000,
+        "stamina": 1860,
+        "active_buffs": [
+          {
+            "source": "Qu\u1ea1 M\u1ed9t M\u1eaft",
+            "stat": "crit_rate",
+            "amount": 50,
+            "is_percent": true,
+            "duration": 2
+          }
+        ],
+        "skill_index": 0
+      },
+      {
+        "id": "cracked_golem",
+        "name": "Golem \u0110\u00e1 V\u1ee1",
+        "class": "Guardian",
+        "rarity": "uncommon",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Khi\u00ean Linh H\u1ed3n",
+            "desc": "T\u1ea1o khi\u00ean ph\u00e9p ch\u1eb7n s\u00e1t th\u01b0\u01a1ng v\u00e0 t\u0103ng kh\u00e1ng ph\u00e9p trong 3 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 120,
+            "support": [
+              {
+                "stat": "magic_def",
+                "amount": 1300,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "magic_barrier",
+                "amount": 2500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "spirit_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 2,
+        "dex": 0,
+        "int": 0,
+        "vit": 2,
+        "sen": 0
+      },
+      {
+        "id": "cracked_golem",
+        "name": "Golem \u0110\u00e1 V\u1ee1",
+        "class": "Guardian",
+        "rarity": "common",
+        "talent": 4,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Khi\u00ean Linh H\u1ed3n",
+            "desc": "T\u1ea1o khi\u00ean ph\u00e9p ch\u1eb7n s\u00e1t th\u01b0\u01a1ng v\u00e0 t\u0103ng kh\u00e1ng ph\u00e9p trong 3 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 120,
+            "support": [
+              {
+                "stat": "magic_def",
+                "amount": 1300,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "magic_barrier",
+                "amount": 2500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "spirit_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 0,
+        "int": 0,
+        "vit": 1,
+        "sen": 0
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "uncommon",
+        "talent": 6,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng G\u1ea7m H\u1ed9 V\u1ec7",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "phys_def",
+                "amount": 600,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter",
+                "amount": 1000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 0,
+        "int": 0,
+        "vit": 2,
+        "sen": 0
+      },
+      {
+        "id": "whispering_skull",
+        "name": "\u0110\u1ea7u L\u00e2u Th\u00ec Th\u1ea7m",
+        "class": "Sensate",
+        "rarity": "epic",
+        "talent": 10,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng Th\u00e9t Linh H\u1ed3n",
+            "type": "magic",
+            "desc": "G\u00e2y s\u00e1t th\u01b0\u01a1ng ph\u00e9p b\u1eb1ng \u00e2m thanh si\u00eau h\u00ecnh, l\u00e0m gi\u1ea3m kh\u1ea3 n\u0103ng kh\u00e1ng hi\u1ec7u \u1ee9ng v\u00e0 \u0111e d\u1ecda tinh th\u1ea7n k\u1ebb \u0111\u1ecbch.",
+            "mana_cost": 320,
+            "scale": 1.9,
+            "debuffs": [
+              {
+                "stat": "effect_res",
+                "amount": 30,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "accuracy",
+                "amount": 150,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "soul_scream"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 1,
+        "int": 2,
+        "vit": 2,
+        "sen": 4
+      },
+      {
+        "id": "dark_fairy",
+        "name": "Tinh Linh B\u00f3ng T\u1ed1i",
+        "class": "Sage",
+        "rarity": "uncommon",
+        "talent": 3,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "D\u00f2ng Ch\u1ea3y Ma L\u1ef1c",
+            "desc": "Ph\u00f3ng n\u0103ng l\u01b0\u1ee3ng tinh linh g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m m\u00f9 1 l\u01b0\u1ee3t.",
+            "type": "magic",
+            "mana_cost": 450,
+            "scale": 3.0,
+            "debuffs": [
+              {
+                "stat": "blindness",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "arcane_surge"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 1,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "graveyard_hound",
+        "name": "Ch\u00f3 G\u00e1c M\u1ed9",
+        "class": "Guardian",
+        "rarity": "common",
+        "talent": 2,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng G\u1ea7m H\u1ed9 V\u1ec7",
+            "desc": "G\u1ea7m l\u00ean thu h\u00fat k\u1ebb \u0111\u1ecbch v\u00e0 t\u0103ng ph\u00f2ng th\u1ee7, ph\u1ea3n k\u00edch trong 2 l\u01b0\u1ee3t.",
+            "type": "support",
+            "mana_cost": 180,
+            "support": [
+              {
+                "stat": "aggro",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "phys_def",
+                "amount": 600,
+                "is_percent": false,
+                "duration": 2
+              },
+              {
+                "stat": "counter",
+                "amount": 1000,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "guardian_roar"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "dark_fairy",
+        "name": "Tinh Linh B\u00f3ng T\u1ed1i",
+        "class": "Sage",
+        "rarity": "uncommon",
+        "talent": 7,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "D\u00f2ng Ch\u1ea3y Ma L\u1ef1c",
+            "desc": "Ph\u00f3ng n\u0103ng l\u01b0\u1ee3ng tinh linh g\u00e2y 300% s\u00e1t th\u01b0\u01a1ng ph\u00e9p v\u00e0 l\u00e0m m\u00f9 1 l\u01b0\u1ee3t.",
+            "type": "magic",
+            "mana_cost": 450,
+            "scale": 3.0,
+            "debuffs": [
+              {
+                "stat": "blindness",
+                "amount": 300,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "arcane_surge"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 2,
+        "vit": 2,
+        "sen": 0
+      },
+      {
+        "id": "aether_cat",
+        "name": "M\u00e8o H\u01b0 Kh\u00f4ng",
+        "class": "Sensate",
+        "rarity": "uncommon",
+        "talent": 4,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "B\u01b0\u1edbc M\u1edd \u1ea2o",
+            "type": "support",
+            "mana_cost": 2000,
+            "desc": "Gi\u00fap \u0111\u1ed3ng h\u00e0nh v\u00e0 ch\u1ee7 nh\u00e2n tr\u00e1nh n\u00e9 \u0111\u00f2n \u0111\u00e1nh ch\u00ednh x\u00e1c b\u1eb1ng c\u00e1ch di chuy\u1ec3n gi\u1eefa chi\u1ec1u kh\u00f4ng gian.",
+            "support": [
+              {
+                "stat": "illusion",
+                "amount": 2,
+                "is_percent": false,
+                "duration": 1
+              }
+            ],
+            "id": "ghost_step"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 1
+      },
+      {
+        "id": "moonlight_witch",
+        "name": "Ph\u00f9 Th\u1ee7y \u00c1nh Tr\u0103ng",
+        "class": "Sage",
+        "rarity": "common",
+        "talent": 2,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "K\u1ebft Gi\u1edbi \u00c1nh Tr\u0103ng",
+            "type": "support",
+            "desc": "T\u1ea1o m\u1ed9t k\u1ebft gi\u1edbi c\u1ef1c k\u00ec ki\u00ean c\u1ed1, ch\u1ed1ng l\u1ea1i m\u1ecdi t\u1ea5n c\u00f4ng v\u1eadt l\u00fd.",
+            "mana_cost": 2000,
+            "buff": [
+              {
+                "stat": "physical_immune",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "hp",
+                "amount": -1500,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "moonlight_barrier"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "one_eyed_raven",
+        "name": "Qu\u1ea1 M\u1ed9t M\u1eaft",
+        "class": "Striker",
+        "rarity": "uncommon",
+        "talent": 5,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Nh\u00e1t Ch\u00e9m Nhanh",
+            "desc": "\u0110\u00e1nh nhanh li\u00ean t\u1ee5c, g\u00e2y 160% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 t\u0103ng t\u1ec9 l\u1ec7 ch\u00ed m\u1ea1ng.",
+            "type": "phys",
+            "stamina_cost": 30,
+            "scale": 1.6,
+            "support": [
+              {
+                "stat": "crit_rate",
+                "amount": 50,
+                "is_percent": true,
+                "duration": 3
+              }
+            ],
+            "id": "quick_slash"
+          }
+        ],
+        "xp": 0,
+        "str": 1,
+        "dex": 2,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      },
+      {
+        "id": "trickster_ghost",
+        "name": "H\u1ed3n Ma Tinh Qu\u00e1i",
+        "class": "Striker",
+        "rarity": "epic",
+        "talent": 10,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "B\u00f3ng \u0110en V\u1ed3 M\u1ed3i",
+            "desc": "Nh\u1ea3y v\u00e0o b\u00f3ng t\u1ed1i r\u1ed3i t\u1ea5n c\u00f4ng, g\u00e2y 250% s\u00e1t th\u01b0\u01a1ng v\u1eadt l\u00fd v\u00e0 gi\u1ea3m ch\u00ednh x\u00e1c k\u1ebb \u0111\u1ecbch.",
+            "type": "phys",
+            "stamina_cost": 80,
+            "scale": 2.5,
+            "support": [
+              {
+                "stat": "evasion",
+                "amount": 250,
+                "is_percent": false,
+                "duration": 2
+              }
+            ],
+            "id": "shadow_pounce"
+          }
+        ],
+        "xp": 0,
+        "str": 2,
+        "dex": 6,
+        "int": 1,
+        "vit": 1,
+        "sen": 1
+      },
+      {
+        "id": "ancient_arcane_spirit",
+        "name": "Ph\u00e1p Linh C\u1ed5 \u0110\u1ea1i",
+        "class": "Sage",
+        "rarity": "common",
+        "talent": 2,
+        "level": 1,
+        "passives": [],
+        "offensives": [
+          {
+            "name": "Ti\u1ebfng H\u00fa Chi\u1ebfn Tranh",
+            "desc": "Ti\u1ebfng h\u00fa kh\u01a1i d\u1eady c\u01a1n th\u1ecbnh n\u1ed9, t\u0103ng s\u1ee9c m\u1ea1nh v\u00e0 t\u1ed1c \u0111\u1ed9.",
+            "type": "support",
+            "mana_cost": 350,
+            "support": [
+              {
+                "stat": "phys_atk",
+                "amount": 600,
+                "is_percent": false,
+                "duration": 3
+              },
+              {
+                "stat": "speed",
+                "amount": 150,
+                "is_percent": false,
+                "duration": 3
+              }
+            ],
+            "id": "howl_of_war"
+          }
+        ],
+        "xp": 0,
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "vit": 0,
+        "sen": 0
+      }
+    ],
+    "challenge_level": 146,
+    "mana": 7987.0,
+    "stamina": 8181.25,
+    "hp": 82417.5,
+    "class": "pathfinder",
+    "class_changed": true,
+    "active_buffs": [],
+    "equipped_items": {
+      "ring3": {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "rare",
+        "power": 3,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 3,
+        "bonus": {
+          "dex": 35,
+          "int": 28
+        },
+        "durability": 150
+      },
+      "glove": {
+        "type": "equip",
+        "item_id": "dragon_glove",
+        "rarity": "legendary",
+        "power": 5,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 30,
+        "bonus": {
+          "str": 230
+        },
+        "slot": "glove",
+        "durability": 500
+      },
+      "helmet": {
+        "type": "equip",
+        "item_id": "dragon_helmet",
+        "rarity": "legendary",
+        "power": 5,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 30,
+        "bonus": {
+          "str": 230
+        },
+        "slot": "helmet",
+        "durability": 800
+      },
+      "armor": {
+        "type": "equip",
+        "item_id": "dragon_armor",
+        "rarity": "legendary",
+        "power": 5,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 30,
+        "bonus": {
+          "str": 230
+        },
+        "slot": "armor",
+        "durability": 1000
+      },
+      "boots": {
+        "type": "equip",
+        "item_id": "dragon_boots",
+        "rarity": "legendary",
+        "power": 5,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 30,
+        "bonus": {
+          "str": 230
+        },
+        "slot": "boots",
+        "durability": 500
+      },
+      "weapon": {
+        "type": "equip",
+        "item_id": "storm_crossbow",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "level": 30,
+        "bonus": {
+          "str": 116,
+          "dex": 30,
+          "vit": 46
+        },
+        "identify_count": 1,
+        "slot": "weapon",
+        "durability": 760
+      },
+      "ring1": {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 1,
+        "bonus": {
+          "str": 20,
+          "sen": 10,
+          "dex": 64,
+          "int": 29
+        },
+        "level": 30,
+        "slot": "ring1",
+        "durability": 250
+      },
+      "ring2": {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 3,
+        "bonus": {
+          "dex": 43,
+          "str": 105,
+          "vit": 42
+        },
+        "level": 30,
+        "durability": 250
+      },
+      "ring4": {
+        "type": "equip",
+        "item_id": "lucky_ring",
+        "rarity": "legendary",
+        "power": 5,
+        "identified": false,
+        "unlocked": false,
+        "identify_count": 10,
+        "bonus": {
+          "sen": 76,
+          "dex": 84,
+          "str": 46
+        },
+        "level": 30,
+        "durability": 250
+      }
+    },
+    "stats": {
+      "max_hp": 82417.5,
+      "mana": 7987.0,
+      "stamina": 16132.5,
+      "weapon_damage": 636.0,
+      "phys_atk": 15211.25,
+      "magic_atk": 1387.5,
+      "phys_def": 4030.0000000000005,
+      "magic_def": 3163.0,
+      "crit_rate": 800.8700382905006,
+      "crit_dmg": 4.865000000000001,
+      "speed": 1668.5,
+      "magic_barrier": 1211.0,
+      "counter": 1655.0,
+      "counter_resist": 2220.0,
+      "gold_bonus": 736.7950382905008,
+      "xp_bonus": 707.3950382905007,
+      "drop_bonus": 129.4,
+      "appraisal_bonus": 118.0,
+      "accuracy": 4382.5,
+      "evasion": 3846.25,
+      "aggro": 100,
+      "lifesteal_percent": 4.0,
+      "manasteal_percent": 0.9999999999999999,
+      "phys_pen": 2604,
+      "magic_pen": 240,
+      "effect_res": 7.8100000000000005,
+      "mana_regen": 600.0,
+      "stamina_regen": 84,
+      "hp_regen": 600.0,
+      "ammo": 0,
+      "effect_pierce": 44.0,
+      "damage_overtime": 11000.0,
+      "attack_count_base": 2,
+      "attack_count": 2,
+      "xp_required": 411910,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 2286.0420898437496,
+      "sen_from_ring": 0
+    },
+    "highest_challenge_level": 146,
+    "unspent_points": 96,
+    "passive_skills": {
+      "quick_draw": 10,
+      "dirty_strikes": 10,
+      "silent_killer": 20,
+      "lucky_looter": 22,
+      "opportunist": 10,
+      "vital_points": 10,
+      "adaptive_combat": 10,
+      "exploit_opening": 10,
+      "precision_edge": 10,
+      "relentless_flurry": 10,
+      "shadow_veil": 10,
+      "dual_strike": 10,
+      "treasure_sense": 22,
+      "quick_heal": 10,
+      "fatal_precision": 22,
+      "critical_instinct": 22,
+      "shadow_reflexes": 10,
+      "gold_frenzy": 22,
+      "countermaster": 10,
+      "inner_focus": 10,
+      "phantom_step": 10,
+      "sixth_sense": 10,
+      "mind_thirst": 10,
+      "marksmanship": 24,
+      "explorer_instinct": 24,
+      "tracker_focus": 24,
+      "prepared_shot": 1,
+      "swift_movement": 24,
+      "keen_sense": 24,
+      "light_armor_mastery": 24,
+      "terrain_advantage": 2,
+      "wilderness_training": 24
+    },
+    "owned_skills": [
+      "crippling_stab",
+      "blessing",
+      "inner_force_unleash",
+      "arrow_rain",
+      "self_destruct",
+      "fury_focus",
+      "ghost_weapon",
+      "piercing_bolt"
+    ],
+    "bounty": 35,
+    "current_opponent": {
+      "name": "Yurina",
+      "class": "mage",
+      "str": 150,
+      "dex": 450,
+      "int": 3000,
+      "vit": 1000,
+      "lck": 300,
+      "sen": 1000,
+      "level": 340,
+      "equipped_skills": [
+        "ice_spike"
+      ],
+      "equipped_items": {
+        "weapon": {
+          "type": "equip",
+          "item_id": "staff",
+          "rarity": "legendary",
+          "power": 5,
+          "identify_count": 1,
+          "unlocked": false,
+          "level": 0,
+          "bonus": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "vit": 10,
+            "lck": 10,
+            "sen": 10
+          },
+          "slot": "weapon",
+          "durability": 800
+        }
+      },
+      "active_buffs": [],
+      "stats": {
+        "max_hp": 21950.0,
+        "mana": 58350.0,
+        "stamina": 450.0,
+        "weapon_damage": 336.0,
+        "phys_atk": 1582.0,
+        "magic_atk": 18185.0,
+        "phys_def": 3035.0,
+        "magic_def": 7050.0,
+        "crit_rate": 20.1,
+        "crit_dmg": 2.42,
+        "speed": 930.0,
+        "magic_barrier": 10060.0,
+        "counter": 5100.0,
+        "counter_resist": 5100.0,
+        "gold_bonus": 15.5,
+        "xp_bonus": 15.5,
+        "drop_bonus": 31.0,
+        "appraisal_bonus": 31.0,
+        "accuracy": 3590.0,
+        "evasion": 1700.0,
+        "aggro": 100,
+        "lifesteal_percent": 0,
+        "manasteal_percent": 0,
+        "phys_pen": 0,
+        "magic_pen": 0,
+        "effect_res": 80.4,
+        "mana_regen": 0,
+        "stamina_regen": 0,
+        "hp_regen": 0,
+        "ammo": 0,
+        "effect_pierce": 202.0,
+        "damage_overtime": 50500.0,
+        "attack_count_base": 1,
+        "attack_count": 4.0,
+        "xp_required": 4264720,
+        "potential_xp_required": 500,
+        "str_from_ring": 0,
+        "dex_from_ring": 0,
+        "int_from_ring": 0,
+        "vit_from_ring": 0,
+        "lck_from_ring": 0,
+        "sen_from_ring": 0
+      },
+      "hp": -31520.0,
+      "mana": 58350.0,
+      "stamina": 450.0,
+      "type": "hero"
+    },
+    "fame": 595,
+    "c_ammo": 0,
+    "team_id": null,
+    "claimed_levels": [
+      60,
+      10,
+      20,
+      40,
+      90
+    ],
+    "auto_release_rarities": [
+      "common",
+      "uncommon"
+    ]
+  },
+  "1001061852568092714": {
+    "name": "Th\u00e0nh",
+    "str": 5,
+    "dex": 5,
+    "int": 5,
+    "vit": 5,
+    "lck": 5,
+    "sen": 5,
+    "level": 1,
+    "xp": 0,
+    "gold": 0,
+    "gem": 0,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "power_strike",
+      "fireball",
+      "heal",
+      null
+    ],
+    "inventory": [],
+    "battle_companion": {},
+    "companions": [],
+    "challenge_level": 1,
+    "mana": 425.0,
+    "stamina": 125.0,
+    "hp": 0,
+    "class": "xianxia",
+    "class_changed": true,
+    "active_buffs": [],
+    "equipped_items": {
+      "weapon": {
+        "type": "equip",
+        "item_id": "staff",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 10,
+          "dex": 10,
+          "int": 10,
+          "vit": 10,
+          "lck": 10,
+          "sen": 10
+        }
+      }
+    },
+    "stats": {
+      "max_hp": 415.0,
+      "mana": 530.0,
+      "stamina": 125.0,
+      "weapon_damage": 100.8,
+      "phys_atk": 65.5,
+      "magic_atk": 77.5,
+      "phys_def": 35.0,
+      "magic_def": 60.0,
+      "crit_rate": 0.9,
+      "crit_dmg": 1.53,
+      "speed": 40.0,
+      "magic_barrier": 90.0,
+      "counter": 125.0,
+      "counter_resist": 125.0,
+      "gold_bonus": 1.5,
+      "xp_bonus": 1.5,
+      "drop_bonus": 1.5,
+      "appraisal_bonus": 1.5,
+      "accuracy": 259.0,
+      "evasion": 37.5,
+      "aggro": 100,
+      "lifesteal_percent": 0,
+      "manasteal_percent": 0,
+      "phys_pen": 0,
+      "magic_pen": 0,
+      "effect_res": 0.6,
+      "mana_regen": 0,
+      "stamina_regen": 0,
+      "ammo": 0,
+      "xp_required": 100,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 0
+    }
+  },
+  "1171445809464754258": {
+    "name": "Nagisa",
+    "str": 5,
+    "dex": 5,
+    "int": 5,
+    "vit": 5,
+    "lck": 5,
+    "sen": 5,
+    "level": 4,
+    "xp": 1404,
+    "gold": 3411,
+    "gem": 2,
+    "potential_level": 0,
+    "potential_xp": 0,
+    "potential_xp_required": 500,
+    "equipped_skills": [
+      "power_strike",
+      "fireball",
+      "heal",
+      null
+    ],
+    "inventory": [
+      {
+        "item_id": "appraisal",
+        "name": "Cu\u1ed9n Gi\u00e1m \u0110\u1ecbnh",
+        "type": "scroll",
+        "amount": 1
+      }
+    ],
+    "battle_companion": {},
+    "companions": [],
+    "challenge_level": 2,
+    "mana": 530.0,
+    "stamina": 125.0,
+    "hp": 475.0,
+    "class": "xianxia",
+    "class_changed": true,
+    "active_buffs": [],
+    "equipped_items": {
+      "weapon": {
+        "type": "equip",
+        "item_id": "staff",
+        "rarity": "uncommon",
+        "power": 2,
+        "identify_count": 1,
+        "unlocked": false,
+        "level": 0,
+        "bonus": {
+          "str": 10,
+          "dex": 10,
+          "int": 10,
+          "vit": 10,
+          "lck": 10,
+          "sen": 10
+        }
+      }
+    },
+    "stats": {
+      "max_hp": 475.0,
+      "mana": 530.0,
+      "stamina": 125.0,
+      "weapon_damage": 100.8,
+      "phys_atk": 65.5,
+      "magic_atk": 77.5,
+      "phys_def": 35.0,
+      "magic_def": 60.0,
+      "crit_rate": 0.9,
+      "crit_dmg": 1.53,
+      "speed": 40.0,
+      "magic_barrier": 90.0,
+      "counter": 125.0,
+      "counter_resist": 125.0,
+      "gold_bonus": 1.5,
+      "xp_bonus": 1.5,
+      "drop_bonus": 1.5,
+      "appraisal_bonus": 1.5,
+      "accuracy": 259.0,
+      "evasion": 37.5,
+      "aggro": 100,
+      "lifesteal_percent": 0,
+      "manasteal_percent": 0,
+      "phys_pen": 0,
+      "magic_pen": 0,
+      "effect_res": 0.6,
+      "mana_regen": 0,
+      "stamina_regen": 0,
+      "ammo": 0,
+      "xp_required": 100,
+      "str_from_ring": 0,
+      "dex_from_ring": 0,
+      "int_from_ring": 0,
+      "vit_from_ring": 0,
+      "lck_from_ring": 0,
+      "sen_from_ring": 0
+    },
+    "highest_challenge_level": 2,
+    "unspent_points": 9
+  }
+}

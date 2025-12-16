@@ -1,0 +1,314 @@
+{
+  "mystic_blast": {
+    "name": "Vụ Nổ Huyền Bí",
+    "desc": "Nổ năng lượng gây 200% sát thương phép và giảm kháng phép kẻ địch.",
+    "type": "magic",
+    "mana_cost": 350,
+    "scale": 2.0,
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -1200,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "guardian_roar": {
+    "name": "Tiếng Gầm Hộ Vệ",
+    "desc": "Gầm lên thu hút kẻ địch và tăng phòng thủ, phản kích trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 180,
+    "support": [
+      {
+        "stat": "aggro",
+        "amount": 100,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "phys_def",
+        "amount": 1600,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "counter",
+        "amount": 10000,
+        "is_percent": false,
+        "duration": 3
+      }
+    ]
+  },
+  "arcane_surge": {
+    "name": "Dòng Chảy Ma Lực",
+    "desc": "Phóng năng lượng tinh linh gây 300% sát thương phép và làm mù 2 lượt.",
+    "type": "magic",
+    "mana_cost": 450,
+    "scale": 3.0,
+    "debuff": [
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "quick_slash": {
+    "name": "Nhát Chém Nhanh",
+    "desc": "Đánh nhanh liên tục, gây 160% sát thương vật lý và tăng tỉ lệ chí mạng.",
+    "type": "phys",
+    "stamina_cost": 70,
+    "scale": 1.6,
+    "support": [
+      {
+        "stat": "crit_rate",
+        "amount": 20,
+        "is_percent": true,
+        "duration": 3
+      }
+    ]
+  },
+  "spirit_barrier": {
+    "name": "Khiên Linh Hồn",
+    "desc": "Tạo khiên phép chặn sát thương và tăng kháng phép trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 120,
+    "support": [
+      {
+        "stat": "magic_def",
+        "amount": 1300,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "magic_barrier",
+        "amount": 2500,
+        "is_percent": false,
+        "duration": 3
+      }
+    ]
+  },
+  "soul_fang": {
+    "name": "Nanh Linh Hồn",
+    "desc": "Cắn linh hồn gây 240% sát thương phép và làm yếu kẻ địch.",
+    "type": "magic",
+    "mana_cost": 380,
+    "scale": 2.4,
+    "debuff": [
+      {
+        "stat": "oblivion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "shadow_pounce": {
+    "name": "Bóng Đen Vồ Mồi",
+    "desc": "Nhảy vào bóng tối rồi tấn công, gây 250% sát thương vật lý và tăng né tránh.",
+    "type": "phys",
+    "stamina_cost": 80,
+    "scale": 2.5,
+    "support": [
+      {
+        "stat": "evasion",
+        "amount": 750,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "feral_strike": {
+    "name": "Cú Đánh Hoang Dã",
+    "desc": "Tấn công hoang dã, gây 180% sát thương vật lý và nhận hiệu ứng ảo ảnh.",
+    "type": "phys",
+    "stamina_cost": 230,
+    "scale": 1.8,
+    "support": [
+      {
+        "stat": "illusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "hp",
+        "amount": -1000,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "last_bite": {
+    "name": "Cú Cắn Cuối Cùng",
+    "desc": "Ra đòn chí tử, gây 300% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 120,
+    "scale": 3.0,
+    "support": [
+      {
+        "stat": "weaken",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "howl_of_war": {
+    "name": "Tiếng Hú Chiến Tranh",
+    "desc": "Tiếng hú khơi dậy cơn thịnh nộ, tăng sức mạnh và tốc độ.",
+    "type": "support",
+    "mana_cost": 350,
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 900,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 900,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "speed",
+        "amount": 50,
+        "is_percent": false,
+        "duration": 3
+      }
+    ]
+  },
+  "psi_wave": {
+    "name": "Sóng Tâm Trí",
+    "type": "magic",
+    "desc": "Phóng ra một luồng sóng tâm trí xuyên qua tâm trí kẻ địch, gây sát thương phép và làm yếu khả năng phản kháng.",
+    "mana_cost": 400,
+    "scale": 2.3,
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -1200,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "counter_resist",
+        "amount": -16000,
+        "is_percent": true,
+        "duration": 2
+      }
+    ]
+  },
+  "ghost_step": {
+    "name": "Bước Mờ Ảo",
+    "type": "support",
+    "mana_cost": 2000,
+    "desc": "Giúp đồng hành và chủ nhân tránh né đòn đánh chính xác bằng cách di chuyển giữa chiều không gian.",
+    "support": [
+      {
+        "stat": "illusion",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 1
+      }
+    ]
+  },
+  "soul_scream": {
+    "name": "Tiếng Thét Linh Hồn",
+    "type": "magic",
+    "desc": "Gây sát thương phép bằng âm thanh siêu hình, làm giảm khả năng kháng hiệu ứng và đe dọa tinh thần kẻ địch.",
+    "mana_cost": 320,
+    "scale": 1.9,
+    "debuff": [
+      {
+        "stat": "effect_res",
+        "amount": -30,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "accuracy",
+        "amount": -550,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "moonlight_barrier": {
+    "name": "Kết Giới Ánh Trăng",
+    "type": "support",
+    "desc": "Tạo một kết giới cực kì kiên cố, chống lại mọi tấn công vật lý.",
+    "mana_cost": 2000,
+    "support": [
+      {
+        "stat": "physical_immune",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "hp",
+        "amount": -1500,
+        "is_percent": false,
+        "duration": 3
+      }
+    ]
+  },
+  "robert_smash": {
+    "name": "Tự Bạo Tẩu",
+    "type": "phys",
+    "desc": "Dùng chổi đập một cú thật mạnh, trở nên vô địch và bắt đầu cuồng nộ.",
+    "stamina_cost": 360,
+    "scale": 2.0,
+    "support": [
+      {
+        "stat": "physical_immune",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "magical_immune",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "counter_resist",
+        "amount": 40000,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "forest_blessing": {
+    "name": "Lời Cầu Nguyện Tinh Linh",
+    "type": "support",
+    "desc": "Mượn sức mạnh thiên nhiên, cứu người thân yêu trở về từ cõi chết, đồng thời nhận hiệu ứng cải tử hoàn sinh.",
+    "mana_cost": 5200,
+    "support": [
+      {
+        "stat": "resurrect",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "revive",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "hp",
+        "amount": -2000,
+        "is_percent": false,
+        "duration": 1
+      }
+    ]
+  }
+}

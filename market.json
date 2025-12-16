@@ -1,0 +1,108 @@
+[
+  {
+    "id": "a3ba2613",
+    "seller_id": "605974352571138080",
+    "item": {
+      "type": "equip",
+      "item_id": "cursed_armor",
+      "rarity": "epic",
+      "power": 4,
+      "identified": false,
+      "unlocked": true,
+      "identify_count": 1,
+      "bonus": {
+        "vit": 15,
+        "sen": 32,
+        "int": 41
+      }
+    },
+    "price": 30,
+    "type": "equip"
+  },
+  {
+    "id": "bfe262e1",
+    "seller_id": "605974352571138080",
+    "item": {
+      "type": "equip",
+      "item_id": "celestial_blade",
+      "rarity": "epic",
+      "power": 4,
+      "identified": false,
+      "unlocked": true,
+      "level": 0,
+      "bonus": {
+        "str": 49,
+        "dex": 36
+      },
+      "identify_count": 1
+    },
+    "price": 60,
+    "type": "equip"
+  },
+  {
+    "id": "38babd56",
+    "seller_id": "605974352571138080",
+    "item": {
+      "type": "equip",
+      "item_id": "book_of_prophecy",
+      "rarity": "legendary",
+      "power": 5,
+      "identified": false,
+      "unlocked": true,
+      "identify_count": 1,
+      "bonus": {
+        "str": 131,
+        "dex": 33,
+        "sen": 7
+      }
+    },
+    "price": 250,
+    "type": "equip"
+  },
+  {
+    "id": "9a975da1",
+    "seller_id": "605974352571138080",
+    "item": {
+      "id": "hellcat",
+      "name": "Mèo Địa Ngục",
+      "class": "Striker",
+      "rarity": "legendary",
+      "talent": 9,
+      "level": 1,
+      "passives": [],
+      "offensives": [
+        {
+          "name": "Feral Strike",
+          "desc": "Tấn công hoang dã, gây 180% sát thương vật lý và nhận hiệu ứng ảo ảnh.",
+          "type": "phys",
+          "stamina_cost": 230,
+          "scale": 1.8,
+          "support": [
+            {
+              "stat": "illusion",
+              "amount": 1,
+              "is_percent": false,
+              "duration": 2
+            },
+            {
+              "stat": "hp",
+              "amount": -1000,
+              "is_percent": false,
+              "duration": 2
+            }
+          ],
+          "id": "feral_strike"
+        }
+      ],
+      "xp": 0,
+      "str": 2,
+      "dex": 5,
+      "int": 1,
+      "vit": 1,
+      "sen": 1,
+      "type": "companion"
+    },
+    "price": 400,
+    "type": "companion"
+  }
+]

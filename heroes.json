@@ -1,0 +1,1432 @@
+[
+    {
+        "name": "Ragnor",
+        "class": "warrior",
+        "str": 1050,
+        "dex": 700,
+        "int": 100,
+        "vit": 900,
+        "lck": 250,
+        "sen": 0,
+        "level": 133,
+        "equipped_skills": [
+            "crushing_blow"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "greatsword",
+                "rarity": "rare",
+                "power": 4,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 5,
+                    "int": 0,
+                    "vit": 10,
+                    "lck": 0,
+                    "sen": 0
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Selene",
+        "class": "mage",
+        "str": 50,
+        "dex": 200,
+        "int": 1300,
+        "vit": 250,
+        "lck": 100,
+        "sen": 600,
+        "level": 140,
+        "equipped_skills": [
+            "fireball"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "staff",
+                "rarity": "rare",
+                "power": 3,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 0,
+                    "dex": 5,
+                    "int": 10,
+                    "vit": 5,
+                    "lck": 5,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Kael",
+        "class": "rogue",
+        "str": 300,
+        "dex": 1250,
+        "int": 150,
+        "vit": 150,
+        "lck": 300,
+        "sen": 150,
+        "level": 120,
+        "equipped_skills": [
+            "quick_stab"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "dagger",
+                "rarity": "rare",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 5,
+                    "dex": 15,
+                    "int": 0,
+                    "vit": 5,
+                    "lck": 10,
+                    "sen": 0
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Thorgar",
+        "class": "tank",
+        "str": 600,
+        "dex": 250,
+        "int": 50,
+        "vit": 1300,
+        "lck": 50,
+        "sen": 50,
+        "level": 106,
+        "equipped_skills": [
+            "shield_bash"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "guardian_shield",
+                "rarity": "rare",
+                "power": 3,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 5,
+                    "dex": 5,
+                    "int": 0,
+                    "vit": 15,
+                    "lck": 0,
+                    "sen": 0
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Feyna",
+        "class": "pathfinder",
+        "str": 200,
+        "dex": 800,
+        "int": 200,
+        "vit": 250,
+        "lck": 600,
+        "sen": 400,
+        "level": 123,
+        "equipped_skills": [
+            "multi_shot"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "bow",
+                "rarity": "uncommon",
+                "power": 4,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 5,
+                    "dex": 15,
+                    "int": 0,
+                    "vit": 5,
+                    "lck": 10,
+                    "sen": 5
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Ireth",
+        "class": "oracle",
+        "str": 50,
+        "dex": 200,
+        "int": 1050,
+        "vit": 200,
+        "lck": 150,
+        "sen": 1050,
+        "level": 133,
+        "equipped_skills": [
+            "heal"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "book",
+                "rarity": "rare",
+                "power": 3,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 0,
+                    "dex": 5,
+                    "int": 15,
+                    "vit": 5,
+                    "lck": 5,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Valen",
+        "class": "archer",
+        "str": 200,
+        "dex": 1300,
+        "int": 100,
+        "vit": 150,
+        "lck": 400,
+        "sen": 150,
+        "level": 120,
+        "equipped_skills": [
+            "poison_arrow"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "bow",
+                "rarity": "rare",
+                "power": 4,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 5,
+                    "dex": 15,
+                    "int": 0,
+                    "vit": 5,
+                    "lck": 10,
+                    "sen": 5
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Liang",
+        "class": "wuxia",
+        "str": 700,
+        "dex": 700,
+        "int": 150,
+        "vit": 500,
+        "lck": 200,
+        "sen": 100,
+        "level": 110,
+        "equipped_skills": [
+            "phantom_blade"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "blade",
+                "rarity": "rare",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 0,
+                    "vit": 5,
+                    "lck": 5,
+                    "sen": 0
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Shuya",
+        "class": "xianxia",
+        "str": 150,
+        "dex": 300,
+        "int": 650,
+        "vit": 450,
+        "lck": 100,
+        "sen": 950,
+        "level": 133,
+        "equipped_skills": [
+            "ice_spike"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "staff",
+                "rarity": "rare",
+                "power": 4,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 0,
+                    "dex": 5,
+                    "int": 15,
+                    "vit": 5,
+                    "lck": 5,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Wei Long",
+        "class": "jiangwu",
+        "str": 850,
+        "dex": 600,
+        "int": 200,
+        "vit": 650,
+        "lck": 200,
+        "sen": 100,
+        "level": 126,
+        "equipped_skills": [
+            "sword_dance"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "sword",
+                "rarity": "rare",
+                "power": 4,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 5,
+                    "int": 0,
+                    "vit": 10,
+                    "lck": 5,
+                    "sen": 0
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Aegor",
+        "class": "tank",
+        "str": 2050,
+        "dex": 200,
+        "int": 150,
+        "vit": 2550,
+        "lck": 300,
+        "sen": 150,
+        "level": 301,
+        "equipped_skills": [
+            "shield_bash"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "guardian_shield",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Yurina",
+        "class": "mage",
+        "str": 150,
+        "dex": 150,
+        "int": 3000,
+        "vit": 1000,
+        "lck": 300,
+        "sen": 1000,
+        "level": 340,
+        "equipped_skills": [
+            "ice_spike"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "staff",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Kaido",
+        "class": "warrior",
+        "str": 125,
+        "dex": 150,
+        "int": 150,
+        "vit": 2200,
+        "lck": 150,
+        "sen": 0,
+        "level": 333,
+        "equipped_skills": [
+            "power_strike"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "crimson_axe",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Irelia",
+        "class": "oracle",
+        "str": 200,
+        "dex": 150,
+        "int": 2100,
+        "vit": 600,
+        "lck": 300,
+        "sen": 2350,
+        "level": 333,
+        "equipped_skills": [
+            "arcane_surge"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "book_of_prophecy",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Lucan",
+        "class": "rogue",
+        "str": 750,
+        "dex": 650,
+        "int": 450,
+        "vit": 1650,
+        "lck": 1350,
+        "sen": 300,
+        "level": 330,
+        "equipped_skills": [
+            "shadow_slash"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "shadow_fang",
+                "rarity": "rare",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Zhu Yan",
+        "class": "xianxia",
+        "str": 650,
+        "dex": 150,
+        "int": 2000,
+        "vit": 1900,
+        "lck": 300,
+        "sen": 1700,
+        "level": 366,
+        "equipped_skills": [
+            "spirit_sever"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "immortal_flare",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Feiyan",
+        "class": "wuxia",
+        "str": 1900,
+        "dex": 550,
+        "int": 600,
+        "vit": 1750,
+        "lck": 450,
+        "sen": 300,
+        "level": 350,
+        "equipped_skills": [
+            "phantom_blade"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "ethereal_edge",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Ravon",
+        "class": "archer",
+        "str": 1750,
+        "dex": 850,
+        "int": 450,
+        "vit": 1450,
+        "lck": 900,
+        "sen": 300,
+        "level": 336,
+        "equipped_skills": [
+            "arrow_rain"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "storm_bow",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Myra",
+        "class": "pathfinder",
+        "str": 1450,
+        "dex": 600,
+        "int": 900,
+        "vit": 1600,
+        "lck": 750,
+        "sen": 450,
+        "level": 310,
+        "equipped_skills": [
+            "multi_shot"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "starfall_rain",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Wei Zhen",
+        "class": "jiangwu",
+        "str": 2500,
+        "dex": 550,
+        "int": 500,
+        "vit": 1900,
+        "lck": 450,
+        "sen": 150,
+        "level": 316,
+        "equipped_skills": [
+            "soul_reap"
+        ],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "bloodfang_blade",
+                "rarity": "epic",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 10,
+                    "dex": 10,
+                    "int": 10,
+                    "vit": 10,
+                    "lck": 10,
+                    "sen": 10
+                },
+                "slot": "weapon"
+            }
+        }
+    },
+    {
+        "name": "Kaching",
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 1000,
+        "lck": 5,
+        "sen": 500,
+        "level": 393,
+        "xp": 314313,
+        "gold": 3377086,
+        "gem": 1740,
+        "potential_level": 0,
+        "potential_xp": 0,
+        "potential_xp_required": 500,
+        "equipped_skills": [
+            "samadhi_flame",
+            "spiritual_cycle",
+            "ghost_weapon",
+            "self_destruct"
+        ],
+        "challenge_level": 101,
+        "mana": 84958.56,
+        "stamina": 265.0,
+        "hp": 28675.1875,
+        "class": "xianxia",
+        "class_changed": true,
+        "active_buffs": [],
+        "equipped_items": {
+            "weapon": {
+                "type": "equip",
+                "item_id": "voidsong",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "int": 84,
+                    "dex": 71,
+                    "vit": 37
+                },
+                "identify_count": 10
+            },
+            "armor": {
+                "type": "equip",
+                "item_id": "armor",
+                "rarity": "uncommon",
+                "power": 2,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 0,
+                "bonus": {
+                    "str": 5,
+                    "dex": 5,
+                    "int": 5,
+                    "vit": 5,
+                    "lck": 5,
+                    "sen": 5
+                }
+            },
+            "helmet": {
+                "type": "equip",
+                "item_id": "mask_of_void",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 7,
+                "bonus": {
+                    "int": 129,
+                    "sen": 31,
+                    "dex": 30
+                }
+            },
+            "ring1": {
+                "type": "equip",
+                "item_id": "extreme_ring",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 2,
+                "bonus": {
+                    "sen": 79,
+                    "dex": 46,
+                    "int": 37,
+                    "vit": 23
+                }
+            },
+            "ring2": {
+                "type": "equip",
+                "item_id": "amulet_of_abyss",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "int": 32,
+                    "sen": 65
+                }
+            },
+            "ring3": {
+                "type": "equip",
+                "item_id": "amulet_of_abyss",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 3,
+                "bonus": {
+                    "vit": 4,
+                    "sen": 38,
+                    "dex": 28
+                }
+            },
+            "boots": {
+                "type": "equip",
+                "item_id": "boots_of_shadow",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 2,
+                "bonus": {
+                    "vit": 66,
+                    "int": 72
+                }
+            },
+            "ring4": {
+                "type": "equip",
+                "item_id": "ring_of_revenge",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 2,
+                "bonus": {
+                    "int": 57,
+                    "str": 33,
+                    "sen": 44
+                }
+            }
+        },
+        "passive_skills": {
+            "spiritual_perception": 22,
+            "soul_resonance": 15,
+            "fated_sword": 15,
+            "qi_cycle": 21,
+            "heavenly_luck": 21,
+            "astral_focus": 20,
+            "heart_of_dao": 21,
+            "ancient_body": 15,
+            "profound_soul": 21,
+            "demonic_blood": 15,
+            "true_core": 20,
+            "inner_flame": 15,
+            "immortal_senses": 21,
+            "devouring_aura": 15,
+            "void_walker": 21,
+            "divine_discipline": 21,
+            "soul_binding": 21,
+            "heaven_defiance": 21,
+            "tribulation_tempering": 15,
+            "spiritual_roots": 15,
+            "phantom_body": 15,
+            "immortal_lineage": 15,
+            "mind_warding": 15,
+            "soul_anchor": 20,
+            "heavenly_fortitude": 22,
+            "cosmic_perception": 18,
+            "spiritual_regen": 24,
+            "divine_resonance": 17,
+            "energy_focus": 18,
+            "mystic_soul": 24,
+            "ethereal_body": 24,
+            "sacred_breath": 21,
+            "spirit_mind": 24,
+            "arcana_mastery": 24,
+            "immortal_barrier": 24,
+            "heavenly_grace": 21
+        },
+        "bounty": 52,
+        "owned_skills": [
+            "spiritual_cycle",
+            "samadhi_flame",
+            "blessing",
+            "spiritual_focus",
+            "graceful_dance",
+            "sword_rain",
+            "spirit_sever",
+            "soul_bind_slash",
+            "blood_conversion",
+            "self_destruct",
+            "ghost_weapon"
+        ]
+    },
+    {
+        "name": "Erron",
+        "str": 0,
+        "dex": 0,
+        "int": 300,
+        "vit": 2000,
+        "lck": 500,
+        "sen": 0,
+        "level": 333,
+        "xp": 169736,
+        "gold": 33555087,
+        "gem": 294,
+        "potential_level": 0,
+        "potential_xp": 0,
+        "potential_xp_required": 500,
+        "equipped_skills": [
+            "power_strike",
+            "ghost_weapon",
+            "ammo_reload",
+            "soulrupture"
+        ],
+        "challenge_level": 177,
+        "mana": 21627,
+        "stamina": 610.0,
+        "hp": 17818.2,
+        "class": "hunter",
+        "class_changed": true,
+        "active_buffs": [
+            {
+                "stat": "supernatural",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+            },
+            {
+                "stat": "armor_break",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+            },
+            {
+                "stat": "phys_atk",
+                "amount": 900,
+                "is_percent": false,
+                "duration": 1
+            },
+            {
+                "stat": "magic_atk",
+                "amount": 900,
+                "is_percent": false,
+                "duration": 1
+            },
+            {
+                "stat": "speed",
+                "amount": 50,
+                "is_percent": false,
+                "duration": 1
+            },
+            {
+                "stat": "weapon_damage",
+                "amount": 10,
+                "is_percent": false,
+                "duration": 2
+            },
+            {
+                "stat": "attack_count",
+                "amount": 2,
+                "is_percent": false,
+                "duration": 2
+            }
+        ],
+        "equipped_items": {
+            "helmet": {
+                "type": "equip",
+                "item_id": "mask_of_void",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": true,
+                "identify_count": 1,
+                "bonus": {
+                    "dex": 35,
+                    "sen": 96,
+                    "int": 80
+                },
+                "slot": "helmet",
+                "durability": 790
+            },
+            "armor": {
+                "type": "equip",
+                "item_id": "cursed_armor",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": true,
+                "identify_count": 1,
+                "bonus": {
+                    "sen": 1,
+                    "vit": 90,
+                    "dex": 13
+                },
+                "slot": "armor",
+                "durability": 790
+            },
+            "glove": {
+                "type": "equip",
+                "item_id": "gauntlet_of_wrath",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": true,
+                "identify_count": 1,
+                "bonus": {
+                    "sen": 41,
+                    "int": 38,
+                    "str": 27,
+                    "dex": 5
+                },
+                "durability": 390
+            },
+            "boots": {
+                "type": "equip",
+                "item_id": "boots_of_shadow",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "int": 69,
+                    "str": 69
+                },
+                "slot": "boots",
+                "durability": 390
+            },
+            "ring1": {
+                "type": "equip",
+                "item_id": "ring_of_grace",
+                "rarity": "uncommon",
+                "power": 2,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "str": 8,
+                    "int": 12
+                },
+                "slot": "ring1",
+                "durability": 90
+            },
+            "ring2": {
+                "type": "equip",
+                "item_id": "ring_of_vitality",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "sen": 41,
+                    "dex": 71,
+                    "int": 39
+                },
+                "slot": "ring2",
+                "durability": 190
+            },
+            "ring3": {
+                "type": "equip",
+                "item_id": "ring_of_fury",
+                "rarity": "rare",
+                "power": 3,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 2,
+                "bonus": {
+                    "int": 10,
+                    "vit": 24,
+                    "str": 7
+                },
+                "slot": "ring3",
+                "durability": 140
+            },
+            "ring4": {
+                "type": "equip",
+                "item_id": "ring_of_revenge",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "str": 56,
+                    "vit": 12,
+                    "dex": 17
+                },
+                "durability": 190
+            },
+            "weapon": {
+                "type": "equip",
+                "item_id": "rev_blacksteel",
+                "rarity": "epic",
+                "power": 4,
+                "identified": false,
+                "unlocked": false,
+                "level": 10,
+                "bonus": {
+                    "str": 38,
+                    "int": 48,
+                    "vit": 1
+                },
+                "identify_count": 6,
+                "durability": 528
+            }
+        },
+        "stats": {
+            "max_hp": 17818.2,
+            "mana": 26564.0,
+            "stamina": 1170.0,
+            "weapon_damage": 432.0,
+            "phys_atk": 1780.8899999999996,
+            "magic_atk": 7052.5,
+            "phys_def": 1227.2,
+            "magic_def": 2150.4,
+            "crit_rate": 25.039300000000004,
+            "crit_dmg": 1.786,
+            "speed": 406.79999999999995,
+            "magic_barrier": 4416.0,
+            "counter": 1277.2799999999997,
+            "counter_resist": 2695.0,
+            "gold_bonus": 2.9000000000000004,
+            "xp_bonus": 2.9000000000000004,
+            "drop_bonus": 10.600000000000001,
+            "appraisal_bonus": 5.800000000000001,
+            "accuracy": 1393.0,
+            "evasion": 655.4350000000001,
+            "aggro": 100,
+            "lifesteal_percent": 1.4999999999999998,
+            "manasteal_percent": 1.4999999999999998,
+            "phys_pen": 1950.0,
+            "magic_pen": 3230.0,
+            "effect_res": 24.348,
+            "mana_regen": 660,
+            "stamina_regen": 0,
+            "hp_regen": 0,
+            "ammo": 6,
+            "effect_pierce": 175.8,
+            "damage_overtime": 11450.0,
+            "attack_count_base": 1,
+            "attack_count": 6.74,
+            "xp_required": 316672,
+            "str_from_ring": 0,
+            "dex_from_ring": 0,
+            "int_from_ring": 0,
+            "vit_from_ring": 2.0,
+            "lck_from_ring": 0,
+            "sen_from_ring": 0
+        },
+        "highest_challenge_level": 177,
+        "unspent_points": 12,
+        "bounty": 23,
+        "passive_skills": {
+            "mental_clarity": 21,
+            "will_of_war": 15,
+            "mana_mastery": 10,
+            "fated_sword": 22,
+            "oracle_focus": 9,
+            "arcane_mind": 10,
+            "inferno_heart": 10,
+            "high_scholar": 10,
+            "piercing_instinct": 10,
+            "dragon_breath": 10,
+            "heaven_defiance": 10,
+            "inner_flame": 10,
+            "lunar_enlightenment": 10,
+            "lucky_insight": 10,
+            "void_link": 10,
+            "fire_mastery": 10,
+            "soul_resonance": 10,
+            "demonic_blood": 10,
+            "cosmic_perception": 10,
+            "deadly_weapon": 24,
+            "trophy_collector": 17,
+            "weapon_master": 22,
+            "arcane_insight": 10
+        },
+        "owned_skills": [
+            "crushing_blow",
+            "blessing",
+            "ammo_reload",
+            "soulrupture",
+            "ghost_weapon"
+        ],
+        "c_ammo": 4,
+        "ammo": 6,
+        "team_id": null,
+        "fame": 110,
+        "claimed_levels": [
+            10,
+            20,
+            40,
+            60,
+            90
+        ],
+        "skill_index": 1
+    },
+    {
+        "name": "The Fool",
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "vit": 1200,
+        "lck": 313,
+        "sen": 5,
+        "level": 136,
+        "xp": 260106,
+        "gold": 22082592,
+        "gem": 2332,
+        "potential_level": 0,
+        "potential_xp": 0,
+        "potential_xp_required": 500,
+        "equipped_skills": [
+            "arrow_rain",
+            "ghost_weapon",
+            "blessing",
+            "piercing_bolt"
+        ],
+        "challenge_level": 146,
+        "mana": 7987.0,
+        "stamina": 8301.25,
+        "hp": 82417.5,
+        "class": "pathfinder",
+        "class_changed": true,
+        "active_buffs": [],
+        "equipped_items": {
+            "ring3": {
+                "type": "equip",
+                "item_id": "lucky_ring",
+                "rarity": "rare",
+                "power": 3,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 3,
+                "bonus": {
+                    "dex": 35,
+                    "int": 28
+                },
+                "durability": 150
+            },
+            "glove": {
+                "type": "equip",
+                "item_id": "dragon_glove",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 30,
+                "bonus": {
+                    "str": 230
+                },
+                "slot": "glove",
+                "durability": 500
+            },
+            "helmet": {
+                "type": "equip",
+                "item_id": "dragon_helmet",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 30,
+                "bonus": {
+                    "str": 230
+                },
+                "slot": "helmet",
+                "durability": 800
+            },
+            "armor": {
+                "type": "equip",
+                "item_id": "dragon_armor",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 30,
+                "bonus": {
+                    "str": 230
+                },
+                "slot": "armor",
+                "durability": 1000
+            },
+            "boots": {
+                "type": "equip",
+                "item_id": "dragon_boots",
+                "rarity": "legendary",
+                "power": 5,
+                "identify_count": 1,
+                "unlocked": false,
+                "level": 30,
+                "bonus": {
+                    "str": 230
+                },
+                "slot": "boots",
+                "durability": 500
+            },
+            "weapon": {
+                "type": "equip",
+                "item_id": "storm_crossbow",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "level": 30,
+                "bonus": {
+                    "str": 116,
+                    "dex": 30,
+                    "vit": 46
+                },
+                "identify_count": 1,
+                "slot": "weapon",
+                "durability": 760
+            },
+            "ring1": {
+                "type": "equip",
+                "item_id": "lucky_ring",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 1,
+                "bonus": {
+                    "str": 20,
+                    "sen": 10,
+                    "dex": 64,
+                    "int": 29
+                },
+                "level": 30,
+                "slot": "ring1",
+                "durability": 250
+            },
+            "ring2": {
+                "type": "equip",
+                "item_id": "lucky_ring",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 3,
+                "bonus": {
+                    "dex": 43,
+                    "str": 105,
+                    "vit": 42
+                },
+                "level": 30,
+                "durability": 250
+            },
+            "ring4": {
+                "type": "equip",
+                "item_id": "lucky_ring",
+                "rarity": "legendary",
+                "power": 5,
+                "identified": false,
+                "unlocked": false,
+                "identify_count": 10,
+                "bonus": {
+                    "sen": 76,
+                    "dex": 84,
+                    "str": 46
+                },
+                "level": 30,
+                "durability": 250
+            }
+        },
+        "stats": {
+            "max_hp": 82417.5,
+            "mana": 7987.0,
+            "stamina": 16132.5,
+            "weapon_damage": 636.0,
+            "phys_atk": 15211.25,
+            "magic_atk": 1387.5,
+            "phys_def": 4030.0000000000005,
+            "magic_def": 3163.0,
+            "crit_rate": 800.8700382905006,
+            "crit_dmg": 4.865000000000001,
+            "speed": 1668.5,
+            "magic_barrier": 1211.0,
+            "counter": 1655.0,
+            "counter_resist": 2220.0,
+            "gold_bonus": 736.7950382905008,
+            "xp_bonus": 707.3950382905007,
+            "drop_bonus": 129.4,
+            "appraisal_bonus": 118.0,
+            "accuracy": 4382.5,
+            "evasion": 3846.25,
+            "aggro": 100,
+            "lifesteal_percent": 4.0,
+            "manasteal_percent": 0.9999999999999999,
+            "phys_pen": 2604,
+            "magic_pen": 240,
+            "effect_res": 7.8100000000000005,
+            "mana_regen": 600.0,
+            "stamina_regen": 84,
+            "hp_regen": 600.0,
+            "ammo": 0,
+            "effect_pierce": 44.0,
+            "damage_overtime": 11000.0,
+            "attack_count_base": 2,
+            "attack_count": 2,
+            "xp_required": 411910,
+            "str_from_ring": 0,
+            "dex_from_ring": 0,
+            "int_from_ring": 0,
+            "vit_from_ring": 0,
+            "lck_from_ring": 2286.0420898437496,
+            "sen_from_ring": 0
+        },
+        "highest_challenge_level": 146,
+        "unspent_points": 99,
+        "passive_skills": {
+            "quick_draw": 10,
+            "dirty_strikes": 10,
+            "silent_killer": 20,
+            "lucky_looter": 22,
+            "opportunist": 10,
+            "vital_points": 10,
+            "adaptive_combat": 10,
+            "exploit_opening": 10,
+            "precision_edge": 10,
+            "relentless_flurry": 10,
+            "shadow_veil": 10,
+            "dual_strike": 10,
+            "treasure_sense": 22,
+            "quick_heal": 10,
+            "fatal_precision": 22,
+            "critical_instinct": 22,
+            "shadow_reflexes": 10,
+            "gold_frenzy": 22,
+            "countermaster": 10,
+            "inner_focus": 10,
+            "phantom_step": 10,
+            "sixth_sense": 10,
+            "mind_thirst": 10,
+            "marksmanship": 24,
+            "explorer_instinct": 24,
+            "tracker_focus": 24,
+            "prepared_shot": 1,
+            "swift_movement": 24,
+            "keen_sense": 24,
+            "light_armor_mastery": 24,
+            "terrain_advantage": 2,
+            "wilderness_training": 24
+        }
+    }
+]

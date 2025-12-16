@@ -1,0 +1,3136 @@
+{
+  "steel_body": {
+    "name": "Thân Thể Thép",
+    "desc": "Tăng HP tối đa và thể lực.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "hp_percent": 0.5
+    }
+  },
+  "retaliation": {
+    "name": "Trả Đòn",
+    "desc": "Tăng sát thương phản kích.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 5
+    }
+  },
+  "weapon_master": {
+    "name": "Thành Thạo Vũ Khí",
+    "desc": "Tăng chính xác và số lần tấn công.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 10,
+      "attack_count": 0.09
+    }
+  },
+  "iron_grip": {
+    "name": "Bàn Tay Thép",
+    "desc": "Tăng kháng phản kích và sức mạnh.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 6,
+      "str": 2
+    }
+  },
+  "war_cry": {
+    "name": "Chiến Hống",
+    "desc": "Tăng aggro và stamina.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": 20,
+      "stamina": 10
+    }
+  },
+  "iron_will": {
+    "name": "Ý Chí Sắt Đá",
+    "desc": "Tăng kháng phản kích và phòng thủ.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 5,
+      "phys_def": 5
+    }
+  },
+  "berserker_instinct": {
+    "name": "Bản Năng Cuồng Chiến",
+    "desc": "Tăng sức mạnh và hút HP.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "lifesteal_percent": 0.2
+    }
+  },
+  "shield_training": {
+    "name": "Huấn Luyện Khiên",
+    "desc": "Tăng phòng thủ và thể lực.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 8,
+      "vit": 2
+    }
+  },
+  "unbreakable": {
+    "name": "Bất Khả Chiến Bại",
+    "desc": "Tăng HP tối đa và phản kích.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "hp_percent": 0.3,
+      "counter": 3
+    }
+  },
+  "martial_mastery": {
+    "name": "Tinh Thông Võ Thuật",
+    "desc": "Tăng STR và sát thương vật lý.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 3,
+      "phys_atk": 12
+    }
+  },
+  "rage_control": {
+    "name": "Kiềm Chế Cuồng Nộ",
+    "desc": "Tăng tốc độ và hút mana.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "manasteal_percent": 0.055
+    }
+  },
+  "frontline_veteran": {
+    "name": "Cựu Binh Tiền Tuyến",
+    "desc": "Tăng kháng phản kích và stamina.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 4,
+      "stamina": 12
+    }
+  },
+  "armor_mastery": {
+    "name": "Tinh Thông Giáp Trụ",
+    "desc": "Tăng phòng thủ và kháng phản kích.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 10,
+      "counter_resist": 5
+    }
+  },
+  "focused_strike": {
+    "name": "Đòn Đánh Tập Trung",
+    "desc": "Tăng sát thương vật lý và tỉ lệ chí mạng.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 13,
+      "crit_rate": 0.3
+    }
+  },
+  "unyielding": {
+    "name": "Không Khuất Phục",
+    "desc": "Tăng thể lực và hồi stamina mỗi lượt.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "stamina": 8
+    }
+  },
+  "heavy_weapon_training": {
+    "name": "Vũ Khí Hạng Nặng",
+    "desc": "Tăng STR và hút HP.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 3,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "mana_reserves": {
+    "name": "Dự Trữ Năng Lượng",
+    "desc": "Tăng mana tối đa và hồi mana.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 10,
+      "manasteal_percent": 0.05
+    }
+  },
+  "battle_presence": {
+    "name": "Hiện Diện Chiến Trường",
+    "desc": "Tăng aggro và tấn công vật lý.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": 8,
+      "phys_atk": 19
+    }
+  },
+  "last_stand": {
+    "name": "Cú Trụ Cuối Cùng",
+    "desc": "Tăng HP và phản kích khi còn ít máu.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "hp_percent": 0.4,
+      "counter": 4
+    }
+  },
+  "parry_training": {
+    "name": "Huấn Luyện Đỡ Đòn",
+    "desc": "Tăng kháng phản kích và phòng thủ.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 4,
+      "phys_def": 6
+    }
+  },
+  "blade_expertise": {
+    "name": "Chuyên Gia Kiếm Thuật",
+    "desc": "Tăng sát thương chí mạng và STR.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.05,
+      "str": 2
+    }
+  },
+  "discipline": {
+    "name": "Kỷ Luật Thép",
+    "desc": "Tăng tốc độ, thể lực và kháng phản kích.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "vit": 2,
+      "counter_resist": 5
+    }
+  },
+  "fire_mastery": {
+    "name": "Tinh Thông Hỏa Thuật",
+    "desc": "Tăng sát thương phép.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 43
+    }
+  },
+  "arcane_blast": {
+    "name": "Pháo Thuật",
+    "desc": "Tăng sát thương phép và hút mana.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 50,
+      "manasteal_percent": 0.05
+    }
+  },
+  "mana_flood": {
+    "name": "Dòng Mana",
+    "desc": "Tăng mana tối đa và hút mana.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 120,
+      "manasteal_percent": 0.05
+    }
+  },
+  "blizzard_training": {
+    "name": "Pháp Sư Tốc Độ",
+    "desc": "Tăng sát thương phép và tốc độ.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 6,
+      "speed": 3
+    }
+  },
+  "wisdom_training": {
+    "name": "Huấn Luyện Trí Tuệ",
+    "desc": "Tăng chỉ số trí lực (INT).",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2
+    }
+  },
+  "arcane_mind": {
+    "name": "Tư Duy Ma Thuật",
+    "desc": "Tăng INT và sát thương phép.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_atk": 12
+    }
+  },
+  "elemental_focus": {
+    "name": "Tập Trung Nguyên Tố",
+    "desc": "Tăng chí mạng và hút mana.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.3,
+      "manasteal_percent": 0.05
+    }
+  },
+  "mana_shield": {
+    "name": "Khiên Mana",
+    "desc": "Tăng khiên phép.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 250
+    }
+  },
+  "dark_grasp": {
+    "name": "Bàn Tay Bóng Tối",
+    "desc": "Tăng khiên phép và hút máu.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 150,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "spell_precision": {
+    "name": "Chính Xác Phép Thuật",
+    "desc": "Tăng tỉ lệ chí mạng và sát thương chí mạng phép.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.4,
+      "crit_dmg": 0.02
+    }
+  },
+  "soul_surge": {
+    "name": "Dâng Trào Linh Hồn",
+    "desc": "Tăng phép thuật ngắn hạn.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 12,
+      "mana": 100
+    }
+  },
+  "ether_blessing": {
+    "name": "Phù Trợ Ma Lực",
+    "desc": "Tăng mana và tốc độ.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 120,
+      "speed": 1
+    }
+  },
+  "lunar_enlightenment": {
+    "name": "Giác Ngộ Ánh Trăng",
+    "desc": "Tăng INT và khiên phép.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_barrier": 90
+    }
+  },
+  "inferno_heart": {
+    "name": "Trái Tim Địa Ngục",
+    "desc": "Tăng sát thương phép và hút HP từ đốt cháy.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 15,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "arcane_focus": {
+    "name": "Tập Trung Phép Thuật",
+    "desc": "Tăng chính xác và MP.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 5,
+      "mana": 170
+    }
+  },
+  "lucky_insight": {
+    "name": "Linh Cảm May Mắn",
+    "desc": "Tăng LCK và tỷ lệ giám định cao.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2,
+      "int": 2
+    }
+  },
+  "focus_mind": {
+    "name": "Tâm Trí Sáng Suốt",
+    "desc": "Tăng hồi mana và kháng hiệu ứng xấu.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana_regen": 2,
+      "debuff_resist": 0.05
+    }
+  },
+  "high_scholar": {
+    "name": "Học Giả Cao Cấp",
+    "desc": "Tăng chỉ số trí lực đáng kể.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 4
+    }
+  },
+  "void_link": {
+    "name": "Liên Kết Hư Không",
+    "desc": "Tăng hút mana và hút máu.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "manasteal_percent": 0.05,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "firewall": {
+    "name": "Tường Lửa",
+    "desc": "Tăng phản kích.",
+    "class": "mage",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 50
+    }
+  },
+  "backstab_mastery": {
+    "name": "Tinh Thông Đâm Lén",
+    "desc": "Tăng sát thương chí mạng.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.05,
+      "dex": 2
+    }
+  },
+  "slash": {
+    "name": "Lực Chém",
+    "desc": "Tăng sức mạnh và tấn công.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "phys_atk": 20
+    }
+  },
+  "critical_precision": {
+    "name": "Chính Xác Chí Mạng",
+    "desc": "Tăng sát thương chí mạng.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.03
+    }
+  },
+  "first_blood": {
+    "name": "Đòn Đầu Tiên",
+    "desc": "Tăng tỷ lệ chí mạng.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.3
+    }
+  },
+  "shadow_dancer": {
+    "name": "Vũ Điệu Bóng Tối",
+    "desc": "Tăng kháng phản kích và tốc độ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "counter_resist": 50
+    }
+  },
+  "assassin_training": {
+    "name": "Huấn Luyện Sát Thủ",
+    "desc": "Tăng tấn công vật lý và chí mạng.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 11,
+      "crit_rate": 0.3
+    }
+  },
+  "vital_training": {
+    "name": "Huấn Luyện Sinh Mệnh",
+    "desc": "Tăng tối đa HP.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 400
+    }
+  },
+  "mental_discipline": {
+    "name": "Tập Trung Tâm Trí",
+    "desc": "Tăng tối đa mana.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 90,
+      "int": 2
+    }
+  },
+  "enduring_will": {
+    "name": "Ý Chí Bền Bỉ",
+    "desc": "Tăng tối đa stamina.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "stamina": 15
+    }
+  },
+  "iron_skin": {
+    "name": "Da Thép",
+    "desc": "Tăng hp và phòng thủ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 5,
+      "max_hp": 200
+    }
+  },
+  "arcane_barrier": {
+    "name": "Khiên Ma Thuật",
+    "desc": "Tăng kháng phép.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 4
+    }
+  },
+  "bleeding_edge": {
+    "name": "Lưỡi Dao Rỉ Máu",
+    "desc": "Tăng sát thương vật lý và counter.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 5,
+      "counter": 7
+    }
+  },
+  "fade": {
+    "name": "Mờ Ảo",
+    "desc": "Tăng nhanh nhẹn.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2
+    }
+  },
+  "shadow_venom": {
+    "name": "Độc Tố Bóng Tối",
+    "desc": "Tăng hút mana và tốc độ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "manasteal_percent": 0.05,
+      "speed": 1
+    }
+  },
+  "execution_focus": {
+    "name": "Tập Trung Kết Liễu",
+    "desc": "Tăng sát thương và hút máu.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 4,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "counter_reflex": {
+    "name": "Phản Ứng Tối Cao",
+    "desc": "Tăng sát thương phản kích.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 45
+    }
+  },
+  "night_hunter": {
+    "name": "Thợ Săn Bóng Đêm",
+    "desc": "Tăng tốc độ và tấn công.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 4,
+      "speed": 2
+    }
+  },
+  "vanish_mastery": {
+    "name": "Tinh Thông Ẩn Thân",
+    "desc": "Tăng kháng phản kích và giảm aggro.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 7,
+      "aggro": -5
+    }
+  },
+  "shadow_precision": {
+    "name": "Chuẩn Xác Bóng Đêm",
+    "desc": "Tăng khả năng chính xác và chí mạng.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 5,
+      "crit_rate": 0.3
+    }
+  },
+  "evasion_instinct": {
+    "name": "Bản Năng Né Tránh",
+    "desc": "Tăng chỉ số né tránh và tốc độ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 4,
+      "speed": 1
+    }
+  },
+  "fortune_finder": {
+    "name": "Người Săn May Mắn",
+    "desc": "Tăng chỉ số LCK, tỷ lệ rơi đồ và vàng nhận được.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2
+    }
+  },
+  "killing_instinct": {
+    "name": "Bản Năng Sát Thủ",
+    "desc": "Tăng tỷ lệ chí mạng và hút máu.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.4,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "dark_leech": {
+    "name": "Ký Sinh Bóng Tối",
+    "desc": "Tăng hút máu và hút mana.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "lifesteal_percent": 0.05,
+      "manasteal_percent": 0.05
+    }
+  },
+  "dagger_flow": {
+    "name": "Dòng Chảy Dao Găm",
+    "desc": "Tăng tấn công và tốc độ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 17,
+      "speed": 1,
+      "dex": 2
+    }
+  },
+  "slippery_shadow": {
+    "name": "Bóng Tối Trơn Trượt",
+    "desc": "Giảm aggro và tăng né tránh.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": -5,
+      "counter_resist": 5
+    }
+  },
+  "death_dance": {
+    "name": "Vũ Điệu Tử Thần",
+    "desc": "Tăng mọi chỉ số sát thương nhỏ.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 12,
+      "crit_rate": 0.3,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "iron_heart": {
+    "name": "Trái Tim Sắt Đá",
+    "desc": "Tăng thể lực và phòng thủ.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "phys_def": 14
+    }
+  },
+  "battle_roar": {
+    "name": "Tiếng Gầm Chiến Trận",
+    "desc": "Tăng sức mạnh và thu hút kẻ thù.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "aggro": 5
+    }
+  },
+  "undyne": {
+    "name": "Không Khuất Phục",
+    "desc": "Tăng tốc độ và phản kháng.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 0.2,
+      "counter": 60
+    }
+  },
+  "mystic_barrier": {
+    "name": "Khiên Huyền Bí",
+    "desc": "Tăng kháng phép và trí lực.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 100,
+      "int": 2
+    }
+  },
+  "training_routine": {
+    "name": "Luyện Tập Hàng Ngày",
+    "desc": "Tăng dex và vit.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "vit": 2
+    }
+  },
+  "berserker": {
+    "name": "Cuồng Nhân",
+    "desc": "Tăng phản kích, tấn công và sức mạnh.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "counter": 46,
+      "phys_atk": 12
+    }
+  },
+  "guardian_blood": {
+    "name": "Dòng Máu Hộ Vệ",
+    "desc": "Tăng max HP và hồi máu khi nhận sát thương.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 250,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "braced_posture": {
+    "name": "Tư Thế Kiên Cố",
+    "desc": "Tăng phòng thủ và sức mạnh.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 13,
+      "str": 2
+    }
+  },
+  "arcane_plates": {
+    "name": "Giáp Ma Thuật",
+    "desc": "Tăng giáp phép và hồi mana khi bị đánh.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 120,
+      "manasteal_percent": 0.02
+    }
+  },
+  "combat_focus": {
+    "name": "Tập Trung Chiến Đấu",
+    "desc": "Tăng crit rate và phản kháng nhẹ.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.3,
+      "counter": 42
+    }
+  },
+  "hardened_skin": {
+    "name": "Da Thép",
+    "desc": "Tăng kháng phản kích và thể lực.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 520,
+      "vit": 2
+    }
+  },
+  "bulwark": {
+    "name": "Thành Trì",
+    "desc": "Tăng aggro và phòng thủ.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": 3,
+      "phys_def": 15
+    }
+  },
+  "unyielding_focus": {
+    "name": "Tập Trung Bất Khuất",
+    "desc": "Tăng kháng phản kích và chính xác.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 52,
+      "accuracy": 14
+    }
+  },
+  "guardian_reflex": {
+    "name": "Phản Xạ Hộ Vệ",
+    "desc": "Tăng phản kích và né tránh nhẹ.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 50,
+      "evasion": 10
+    }
+  },
+  "stoic_heart": {
+    "name": "Trái Tim Kiên Định",
+    "desc": "Tăng tốc độ và sức mạnh kháng phép.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "magic_barrier": 80
+    }
+  },
+  "body_training": {
+    "name": "Huấn Luyện Cơ Thể",
+    "desc": "Tăng khả năng phản đòn và sức mạnh.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 48,
+      "str": 2
+    }
+  },
+  "balance": {
+    "name": "Cân Bằng",
+    "desc": "Tăng tất cả các chỉ số cơ bản (str, vit, dex, int).",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "vit": 2,
+      "dex": 2,
+      "int": 2
+    }
+  },
+  "guardian_focus": {
+    "name": "Tập Trung Hộ Vệ",
+    "desc": "Tăng hồi stamina và kháng phản đòn.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "stamina": 12,
+      "counter_resist": 42
+    }
+  },
+  "fortitude": {
+    "name": "Chịu Đựng",
+    "desc": "Tăng HP và giảm sát thương nhận vào.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 300,
+      "phys_def": 20
+    }
+  },
+  "pressure": {
+    "name": "Áp Lực Chiến Trận",
+    "desc": "Tăng aggro và tốc độ.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": 3,
+      "speed": 1
+    }
+  },
+  "guardian_spirit": {
+    "name": "Tinh Thần Hộ Vệ",
+    "desc": "Tăng kháng phép và trí lực.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_barrier": 100
+    }
+  },
+  "threat_control": {
+    "name": "Kiểm Soát Thù Hận",
+    "desc": "Tăng aggro và crit rate để giữ thù hận dễ hơn.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": 5,
+      "crit_rate": 0.2
+    }
+  },
+  "hard_training": {
+    "name": "Tập Luyện Khắc Nghiệt",
+    "desc": "Tăng tất cả chỉ số vật lý (str, vit, phys_def).",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "vit": 2,
+      "phys_def": 13
+    }
+  },
+  "unyielding_phys_def": {
+    "name": "Phòng Thủ Kiên Cố",
+    "desc": "Tăng phòng thủ vật lý và thủ phép thuật.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 20,
+      "magic_def": 20
+    }
+  },
+  "magic_break": {
+    "name": "Phép Thuật Xuyên",
+    "desc": "Tăng công phép và xuyên kháng phép.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 10,
+      "magic_pen": 35
+    }
+  },
+  "iron_bastion": {
+    "name": "Pháo Đài Thép",
+    "desc": "Tăng phòng thủ vật lý và phòng thủ phép.",
+    "class": "tank",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 25,
+      "magic_def": 15
+    }
+  },
+  "evasion_training": {
+    "name": "Huấn Luyện Né Tránh",
+    "desc": "Tăng tốc độ và xuyên kháng vật lý.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "phys_pen": 32
+    }
+  },
+  "shadow_guard": {
+    "name": "Bóng Tối Hộ Thân",
+    "desc": "Tăng dex và phòng thủ phép.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "magic_def": 4
+    }
+  },
+  "armor_break": {
+    "name": "Phá Giáp",
+    "desc": "Tăng sức mạnh và xuyên giáp vật lý.",
+    "class": "warrior",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "phys_pen": 40
+    }
+  },
+  "weakpoint_strike": {
+    "name": "Đánh Trúng Tử Huyệt",
+    "desc": "Tăng chí mạng và xuyên giáp vật lý.",
+    "class": "rogue",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.3,
+      "phys_pen": 42,
+      "lifesteal_percent": 0.01
+    }
+  },
+  "shadow_reflexes": {
+    "name": "Phản Xạ Bóng Tối",
+    "desc": "Tăng né tránh và tốc độ, giúp lẩn tránh tốt hơn.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 20,
+      "speed": 1
+    }
+  },
+  "critical_instinct": {
+    "name": "Bản Năng Chí Mạng",
+    "desc": "Gia tăng tỉ lệ và sát thương chí mạng.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.3,
+      "crit_dmg": 0.01
+    }
+  },
+  "gold_frenzy": {
+    "name": "Cuồng Nộ Vàng",
+    "desc": "Gia tăng vàng nhận được sau trận đấu.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "gold_bonus": 0.5
+    }
+  },
+  "quick_draw": {
+    "name": "Rút Vũ Khí Nhanh",
+    "desc": "Tăng tốc độ và sát thương vật lý để ra tay chớp nhoáng.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "phys_atk": 10
+    }
+  },
+  "dirty_strikes": {
+    "name": "Đòn Đánh Bẩn",
+    "desc": "Tăng tỉ lệ phản kích và chí mạng khi đối thủ chưa hành động.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 43,
+      "crit_rate": 0.2
+    }
+  },
+  "silent_killer": {
+    "name": "Sát Thủ Thầm Lặng",
+    "desc": "Gia tăng sát thương chí mạng và khả năng né tránh.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.02,
+      "evasion": 11
+    }
+  },
+  "lucky_looter": {
+    "name": "Kẻ Cướp May Mắn",
+    "desc": "Tăng tỉ lệ rơi đồ và khả năng giám định vật phẩm.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "drop_bonus": 0.5,
+      "appraisal_bonus": 0.5
+    }
+  },
+  "opportunist": {
+    "name": "Kẻ Tận Dụng Cơ Hội",
+    "desc": "Tăng chỉ số nhanh nhẹn và may mắn.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "lck": 2
+    }
+  },
+  "vital_points": {
+    "name": "Điểm Yếu Chí Tử",
+    "desc": "Gia tăng sát thương vật lý và tỉ lệ chí mạng khi tấn công mục tiêu yếu.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 12,
+      "crit_rate": 0.2
+    }
+  },
+  "countermaster": {
+    "name": "Bậc Thầy Phản Kích",
+    "desc": "Tăng khả năng phản kích và xuyên giáp vật lý.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 5,
+      "phys_pen": 10
+    }
+  },
+  "adaptive_combat": {
+    "name": "Chiến Đấu Thích Ứng",
+    "desc": "Tăng nhiều chỉ số để thích nghi với nhiều tình huống.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "dex": 2,
+      "int": 2,
+      "lck": 2
+    }
+  },
+  "exploit_opening": {
+    "name": "Khai Thác Sơ Hở",
+    "desc": "Tăng sát thương vật lý và chí mạng khi tấn công đầu tiên.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 20,
+      "crit_rate": 0.1
+    }
+  },
+  "precision_edge": {
+    "name": "Lưỡi Dao Chính Xác",
+    "desc": "Tăng độ chính xác và chí mạng.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 30,
+      "crit_rate": 0.23
+    }
+  },
+  "ambusher": {
+    "name": "Kẻ Phục Kích",
+    "desc": "Tăng tốc độ và phản kích",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "counter": 53
+    }
+  },
+  "inner_focus": {
+    "name": "Tập Trung Nội Tâm",
+    "desc": "Gia tăng INT và khả năng xuyên kháng phép",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_pen": 24
+    }
+  },
+  "relentless_flurry": {
+    "name": "Mưa Đòn Không Ngừng",
+    "desc": "Gia tăng tốc độ và stamina ",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "stamina": 10
+    }
+  },
+  "shadow_veil": {
+    "name": "Màn Khói Bóng Tối",
+    "desc": "Tăng né tránh và kháng phản kích",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 20,
+      "counter_resist": 50
+    }
+  },
+  "dual_strike": {
+    "name": "Song Kích",
+    "desc": "Tăng cả vật lý và phép thuật",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "int": 2
+    }
+  },
+  "treasure_sense": {
+    "name": "Linh Cảm Kho Báu",
+    "desc": "Tăng tỉ lệ rơi vật phẩm và vàng – ai cũng thích điều này!",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2,
+      "drop_bonus": 0.2,
+      "gold_bonus": 0.2
+    }
+  },
+  "quick_heal": {
+    "name": "Hồi Phục Nhanh",
+    "desc": "Tăng HP tối đa và khả năng hút máu.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 200,
+      "lifesteal_percent": 0.1
+    }
+  },
+  "fatal_precision": {
+    "name": "Chí Mạng Tối Thượng",
+    "desc": "Tăng mạnh sát thương chí mạng, dành cho những cú đánh kết liễu.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.03,
+      "lck": 2
+    }
+  },
+  "phantom_step": {
+    "name": "Bước Ảo Ảnh",
+    "desc": "Tăng khả năng né tránh và tốc độ – khó bị đánh trúng.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 16,
+      "speed": 1
+    }
+  },
+  "sixth_sense": {
+    "name": "Giác Quan Thứ Sáu",
+    "desc": "Tăng độ chính xác và kháng phản kích – kiểm soát trận chiến tốt hơn.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 20,
+      "counter_resist": 57
+    }
+  },
+  "mind_thirst": {
+    "name": "Khát Vọng Tri Thức",
+    "desc": "Tăng mana và tỉ lệ hút mana – hỗ trợ combo kỹ năng dài.",
+    "class": "pathfinder",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 210,
+      "manasteal_percent": 0.1
+    }
+  },
+  "oracle_focus": {
+    "name": "Tập Trung Thần Bí",
+    "desc": "Tăng trí lực (INT) mỗi cấp.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 3
+    }
+  },
+  "mana_mastery": {
+    "name": "Tinh Thông Mana",
+    "desc": "Tăng tối đa mana và hồi mana mỗi lượt.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 200,
+      "manasteal_percent": 0.1
+    }
+  },
+  "divine_barrier": {
+    "name": "Khiên Thần Thánh",
+    "desc": "Tăng khiên phép và phòng thủ phép.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 50,
+      "magic_def": 24
+    }
+  },
+  "prophetic_vision": {
+    "name": "Thần Nhãn",
+    "desc": "Tăng chính xác và né tránh nhờ khả năng dự đoán tương lai.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 20,
+      "evasion": 20
+    }
+  },
+  "aura_of_peace": {
+    "name": "Hào Quang Thanh Tịnh",
+    "desc": "Giảm tỉ lệ bị phản kích và tăng kháng phản kích.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 50
+    }
+  },
+  "oracle_blessing": {
+    "name": "Phúc Lành Tiên Tri",
+    "desc": "Mỗi cấp tăng một chút tất cả chỉ số.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 1,
+      "dex": 1,
+      "int": 1,
+      "vit": 1,
+      "sen": 1
+    }
+  },
+  "arcane_insight": {
+    "name": "Khai Sáng Ma Thuật",
+    "desc": "Tăng sát thương phép và xuyên kháng phép.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 41,
+      "magic_pen": 20
+    }
+  },
+  "inner_light": {
+    "name": "Ánh Sáng Nội Tâm",
+    "desc": "Tăng khả năng hồi máu.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "lifesteal_percent": 0.1,
+      "hp_regen": 25
+    }
+  },
+  "seal_mastery": {
+    "name": "Tinh Thông Ấn Chú",
+    "desc": "Tăng tốc độ và kháng trạng thái tiêu cực.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "evasion": 22
+    }
+  },
+  "fate_link": {
+    "name": "Liên Kết Định Mệnh",
+    "desc": "Tăng hiệu quả hỗ trợ.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 1,
+      "int": 1,
+      "sen": 2
+    }
+  },
+  "blessing_of_companion": {
+    "name": "Phúc Lành Đồng Hành",
+    "desc": "Tăng chỉ số cho đồng hành: +INT và +VIT.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_int": 2,
+      "companion_vit": 3
+    }
+  },
+  "familiar_link": {
+    "name": "Liên Kết Linh Thú",
+    "desc": "Tăng sức mạnh và trí lực của đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_str": 2,
+      "companion_int": 2
+    }
+  },
+  "guiding_light": {
+    "name": "Ánh Sáng Dẫn Lối",
+    "desc": "Tăng tốc độ và kháng phản kích.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "counter_resist": 53
+    }
+  },
+  "spiritual_bond": {
+    "name": "Liên Kết Tâm Linh",
+    "desc": "Tăng sát thương và khả năng phản kích cho đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_phys_atk": 42,
+      "companion_counter": 50
+    }
+  },
+  "mana_resonance": {
+    "name": "Cộng Hưởng Mana",
+    "desc": "Tăng mana tối đa và hồi mana mỗi lượt.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 180,
+      "manasteal_percent": 0.1
+    }
+  },
+  "blessing_of_purity": {
+    "name": "Phúc Lành Thanh Tẩy",
+    "desc": "Tăng khả năng hồi máu và khiên phép.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "lifesteal_percent": 0.1,
+      "magic_barrier": 9
+    }
+  },
+  "divine_shield": {
+    "name": "Khiên Hộ Thần Linh",
+    "desc": "Tăng phòng thủ phép và vật lý.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_def": 19,
+      "phys_def": 19
+    }
+  },
+  "guiding_insight": {
+    "name": "Hiểu Biết Thần Thánh",
+    "desc": "Tăng chính xác, tốc độ và kháng phản kích.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 21,
+      "speed": 2,
+      "counter_resist": 51
+    }
+  },
+  "bond_of_spirit": {
+    "name": "Liên Kết Tinh Thần",
+    "desc": "Tăng HP và kháng phép cho đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_hp": 320,
+      "companion_magic_def": 42
+    }
+  },
+  "arcane_channeling": {
+    "name": "Truyền Dẫn Ma Lực",
+    "desc": "Tăng sát thương phép và độ hút MP cho bản thân.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 50,
+      "manasteal_percent": 0.1
+    }
+  },
+  "enlightened_familiar": {
+    "name": "Linh Thú Khai Ngộ",
+    "desc": "Tăng INT và STR cho đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_int": 4,
+      "companion_str": 2
+    }
+  },
+  "soul_fortification": {
+    "name": "Cường Hóa Linh Hồn",
+    "desc": "Tăng tốc độ và phản kích của đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "companion_speed": 3,
+      "companion_counter": 52
+    }
+  },
+  "heaven_blessing": {
+    "name": "Ân Huệ Thiên Đàng",
+    "desc": "Tăng may mắn và xuyên giáp phép/vật lý.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2,
+      "phys_pen": 10,
+      "magic_pen": 10
+    }
+  },
+  "seer_instinct": {
+    "name": "Bản Năng Tiên Tri",
+    "desc": "Tăng SEN và khả năng tránh đòn ma thuật.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 3,
+      "evasion": 14
+    }
+  },
+  "third_eye": {
+    "name": "Con Mắt Thứ Ba",
+    "desc": "Tăng SEN, INT và kháng hiệu ứng – mở rộng trực giác và trí tuệ.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "int": 2,
+      "effect_res": 0.2
+    }
+  },
+  "ethereal_link": {
+    "name": "Liên Kết Hư Ảo",
+    "desc": "Tăng SEN và kháng phép cho đồng hành.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "companion_magic_def": 30
+    }
+  },
+  "prophetic_shield": {
+    "name": "Khiên Tiên Tri",
+    "desc": "Tăng thủ phép và lá chắn phép bằng giác quan nhạy bén.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_def": 23,
+      "magic_barrier": 67,
+      "sen": 2
+    }
+  },
+  "divine_awareness": {
+    "name": "Nhận Thức Thần Thánh",
+    "desc": "Tăng tốc độ, SEN và chính xác – phản xạ như thần linh.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "sen": 2,
+      "accuracy": 12
+    }
+  },
+  "spiritual_focus": {
+    "name": "Tập Trung Tâm Linh",
+    "desc": "Tăng SEN và hồi mana mỗi lượt – duy trì sức mạnh phép thuật.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 3,
+      "manasteal_percent": 0.1
+    }
+  },
+  "guardian_insight": {
+    "name": "Trực Giác Hộ Vệ",
+    "desc": "Tăng kháng phản kích và SEN – tránh được những đòn bất ngờ.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 50,
+      "sen": 2
+    }
+  },
+  "clairvoyant_barrier": {
+    "name": "Kết Giới Thấu Thị",
+    "desc": "Tăng lá chắn phép và kháng hiệu ứng dựa trên trực giác.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 42,
+      "effect_res": 0.2,
+      "sen": 2
+    }
+  },
+  "eagle_eye": {
+    "name": "Mắt Ưng",
+    "desc": "Tăng chính xác và tỉ lệ chí mạng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 12,
+      "crit_rate": 0.2
+    }
+  },
+  "rapid_reload": {
+    "name": "Tái Nạp Nhanh",
+    "desc": "Tăng tốc độ và thể lực.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "stamina": 8
+    }
+  },
+  "deadly_precision": {
+    "name": "Chính Xác Chí Mạng",
+    "desc": "Tăng tỉ lệ và sát thương chí mạng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.4,
+      "crit_dmg": 0.1
+    }
+  },
+  "predator_instinct": {
+    "name": "Bản Năng Thợ Săn",
+    "desc": "Tăng né tránh và chính xác.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 12,
+      "accuracy": 12
+    }
+  },
+  "silent_step": {
+    "name": "Bước Chân Thầm Lặng",
+    "desc": "Tăng né tránh và tốc độ.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 12,
+      "speed": 1
+    }
+  },
+  "venom_arrows": {
+    "name": "Mũi Tên Tẩm Độc",
+    "desc": "Tăng xuyên giáp và kháng phản đòn.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 12,
+      "counter_resist": 58
+    }
+  },
+  "focus_shot": {
+    "name": "Tập Trung Bắn",
+    "desc": "Tăng nhanh nhẹn và chính xác.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "dex": 2,
+      "accuracy": 15
+    }
+  },
+  "multi_arrow": {
+    "name": "Đa Mũi Tên",
+    "desc": "Tăng tấn công vật lý và số lần tấn công.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 10,
+      "attack_count": 0.09
+    }
+  },
+  "trap_mastery": {
+    "name": "Bẫy Thành Thục",
+    "desc": "Tăng kháng hiệu ứng và né tránh.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 0.3,
+      "evasion": 10
+    }
+  },
+  "sharp_reflexes": {
+    "name": "Phản Xạ Sắc Bén",
+    "desc": "Tăng tốc độ và khả năng phản đòn.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "counter": 55
+    }
+  },
+  "wind_runner": {
+    "name": "Người Chạy Trong Gió",
+    "desc": "Tăng tốc độ và né tránh.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "evasion": 12
+    }
+  },
+  "hawk_sight": {
+    "name": "Tầm Nhìn Ưng Vàng",
+    "desc": "Tăng chính xác và tỉ lệ chí mạng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 18,
+      "crit_rate": 0.2
+    }
+  },
+  "death_mark": {
+    "name": "Dấu Ấn Tử Thần",
+    "desc": "Tăng xuyên giáp vật lý và sát thương chí mạng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 10,
+      "crit_dmg": 0.1
+    }
+  },
+  "camouflage": {
+    "name": "Ngụy Trang",
+    "desc": "Tăng khả năng né tránh và kháng phản đòn.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 15,
+      "counter_resist": 50
+    }
+  },
+  "sharp_instinct": {
+    "name": "Bản Năng Sắc Bén",
+    "desc": "Tăng khả năng phản đòn và SEN.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 50,
+      "sen": 2
+    }
+  },
+  "treasure_hunter": {
+    "name": "Thợ Săn Kho Báu",
+    "desc": "Tăng tỉ lệ rơi đồ và tiền nhận được.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "drop_bonus": 1.2,
+      "gold_bonus": 1.0
+    }
+  },
+  "battle_hardened": {
+    "name": "Dày Dạn Trận Mạc",
+    "desc": "Tăng kinh nghiệm và sức bền.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "xp_bonus": 1.2,
+      "stamina": 8
+    }
+  },
+  "calm_mind": {
+    "name": "Tâm Trí Tĩnh Lặng",
+    "desc": "Tăng kháng hiệu ứng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 0.4,
+      "sen": 2
+    }
+  },
+  "mind_sharpness": {
+    "name": "Tâm Trí Sắc Bén",
+    "desc": "Tăng MP và hồi phục MP theo đòn đánh.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 230,
+      "manasteal_percent": 0.1
+    }
+  },
+  "vital_energy": {
+    "name": "Sinh Lực Dồi Dào",
+    "desc": "Tăng HP tối đa và khả năng hút máu.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 120,
+      "lifesteal_percent": 0.15
+    }
+  },
+  "ambush_master": {
+    "name": "Bậc Thầy Phục Kích",
+    "desc": "Tăng sát thương vật lý và tỉ lệ chí mạng.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 11,
+      "crit_rate": 0.3
+    }
+  },
+  "vital_shot": {
+    "name": "Phát Bắn Sinh Tử",
+    "desc": "Tăng STR và xuyên giáp vật lý.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "phys_pen": 16
+    }
+  },
+  "perfect_draw": {
+    "name": "Kéo Cung Hoàn Hảo",
+    "desc": "Tăng DEX và sát thương vật lý.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "phys_atk": 14
+    }
+  },
+  "keen_reflexes": {
+    "name": "Phản Xạ Nhạy Bén",
+    "desc": "Tăng tốc độ và khả năng phản đòn.",
+    "class": "archer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "counter": 45
+    }
+  },
+  "blade_instinct": {
+    "name": "Bản Năng Kiếm Sĩ",
+    "desc": "Tăng phản đòn và chính xác.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 50,
+      "accuracy": 10
+    }
+  },
+  "killing_intent": {
+    "name": "Sát Khí",
+    "desc": "Tăng tỉ lệ và sát thương chí mạng.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.4,
+      "crit_dmg": 0.02
+    }
+  },
+  "iron_wind": {
+    "name": "Phong Thân Pháp",
+    "desc": "Tăng né tránh và tốc độ nhẹ.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 10,
+      "speed": 0.5
+    }
+  },
+  "relentless_edge": {
+    "name": "Lưỡi Dao Không Ngừng",
+    "desc": "Tăng sát thương vật lý và dex.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 15,
+      "dex": 2
+    }
+  },
+  "flowing_form": {
+    "name": "Thân Pháp Lưu Thuỷ",
+    "desc": "Tăng né tránh và hồi stamina.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 3,
+      "stamina": 10
+    }
+  },
+  "quiet_mind": {
+    "name": "Tĩnh Tâm",
+    "desc": "Tăng kháng hiệu ứng và trí lực.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 1,
+      "int": 2
+    }
+  },
+  "momentum": {
+    "name": "Xung Lực",
+    "desc": "Tăng sát thương theo số lượt đã qua.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 21
+    }
+  },
+  "ghostly_presence": {
+    "name": "Sự Hiện Diện Mờ Ảo",
+    "desc": "Giảm aggro và tăng né tránh.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": -5,
+      "evasion": 5
+    }
+  },
+  "sword_dancer": {
+    "name": "Kiếm Vũ Giả",
+    "desc": "Tăng tốc độ và khả năng né tránh đòn chí mạng.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "evasion": 12
+    }
+  },
+  "hidden_killing_intent": {
+    "name": "Sát Khí Tiềm Ẩn",
+    "desc": "Tăng sát thương khi tấn công từ vị trí ưu thế.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 10,
+      "crit_rate": 0.3
+    }
+  },
+  "invisible_steps": {
+    "name": "Bộ Pháp Vô Hình",
+    "desc": "Tăng khả năng né tránh và kháng trạng thái.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 8,
+      "effect_res": 0.5
+    }
+  },
+  "endless_training": {
+    "name": "Tập Luyện Bất Tận",
+    "desc": "Tăng dex và str đều đặn.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "str": 2
+    }
+  },
+  "ghost_edge": {
+    "name": "Lưỡi Dao Hư Ảo",
+    "desc": "Tăng tỉ lệ xuyên giáp vật lý và chính xác.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 12,
+      "accuracy": 7
+    }
+  },
+  "focus_breathing": {
+    "name": "Điều Tức",
+    "desc": "Tăng hồi thể lực và mana theo lượt.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "stamina": 10,
+      "mana": 200
+    }
+  },
+  "swift_counter": {
+    "name": "Phản Đòn Chớp Nhoáng",
+    "desc": "Tăng tốc độ và khả năng phản đòn.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 0.5,
+      "counter": 53
+    }
+  },
+  "limit_breaker": {
+    "name": "Phá Giới",
+    "desc": "Tăng sát thương vật lý và tỉ lệ hút máu.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 25,
+      "lifesteal_percent": 0.03
+    }
+  },
+  "wuxia_legacy": {
+    "name": "Di Sản Võ Hiệp",
+    "desc": "Tăng nhiều chỉ số quan trọng của võ hiệp.",
+    "class": "wuxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "speed": 1,
+      "evasion": 3,
+      "crit_rate": 0.2
+    }
+  },
+  "spiritual_perception": {
+    "name": "Linh Giác",
+    "desc": "Tăng khả năng cảm nhận linh lực và né tránh.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "evasion": 20
+    }
+  },
+  "heavenly_fortitude": {
+    "name": "Thiên Cốt Bất Diệt",
+    "desc": "Gia cố thể chất, tăng thể lực và kháng hiệu ứng.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "effect_res": 1
+    }
+  },
+  "soul_resonance": {
+    "name": "Cộng Hưởng Linh Hồn",
+    "desc": "Kết nối với hồn lực, tăng trí lực và khiên phép.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_barrier": 80
+    }
+  },
+  "fated_sword": {
+    "name": "Kiếm Định Nhân Duyên",
+    "desc": "Mỗi nhát chém mang theo ý trời.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 10,
+      "magic_pen": 30
+    }
+  },
+  "qi_cycle": {
+    "name": "Chu Thiên Tuần Hoàn",
+    "desc": "Linh khí vận chuyển trong cơ thể.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 340
+    }
+  },
+  "heavenly_luck": {
+    "name": "Thiên Mệnh Chi Tử",
+    "desc": "Khí vận cường đại tăng may mắn và tỉ lệ hút sinh lực.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2,
+      "lifesteal_percent": 0.1
+    }
+  },
+  "astral_focus": {
+    "name": "Tinh Thần Tụ Hội",
+    "desc": "Tăng độ chính xác và tốc độ thi triển thuật pháp.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 21,
+      "speed": 0.5
+    }
+  },
+  "heart_of_dao": {
+    "name": "Tâm Pháp Đại Đạo",
+    "desc": "Hiểu đạo lý trời đất, tăng chỉ số ngộ tính và phòng phép.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "magic_def": 24
+    }
+  },
+  "ancient_body": {
+    "name": "Thân Xác Thượng Cổ",
+    "desc": "Cường hóa thân xác bằng pháp lực cổ xưa, tăng tấn công phép và phòng thủ vật lý.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 13,
+      "phys_def": 21
+    }
+  },
+  "profound_soul": {
+    "name": "Linh Hồn Huyền Diệu",
+    "desc": "Linh hồn được rèn luyện giúp tăng phản kháng và hút mana.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 44,
+      "manasteal_percent": 0.05
+    }
+  },
+  "demonic_blood": {
+    "name": "Ma Huyết Kế Thừa",
+    "desc": "Hấp thụ oán khí giúp tăng sát thương và hút sinh lực.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 11,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "true_core": {
+    "name": "Kết Đan Chân Nguyên",
+    "desc": "Tâm pháp ổn định giúp gia tăng nội lực và kháng phép.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 300,
+      "magic_def": 22
+    }
+  },
+  "inner_flame": {
+    "name": "Tâm Hỏa Bừng Cháy",
+    "desc": "Tăng sức mạnh tấn công phép và chí mạng phép.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "sen": 2
+    }
+  },
+  "immortal_senses": {
+    "name": "Lục Thức Thần Tiên",
+    "desc": "Mở rộng cảm nhận, tăng né tránh và phản kích.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 11,
+      "counter": 42
+    }
+  },
+  "soul_anchor": {
+    "name": "Định Hồn Trụ",
+    "desc": "Giữ hồn lực vững vàng, giảm sát thương phép và tăng thể lực.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_def": 21,
+      "vit": 2
+    }
+  },
+  "devouring_aura": {
+    "name": "Khí Tức Nuốt Chửng",
+    "desc": "Tăng vĩnh viễn chút sát thương phép.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 10
+    }
+  },
+  "void_walker": {
+    "name": "Bước Chân Hư Không",
+    "desc": "Tăng khả năng né tránh và tốc độ thi triển kỹ năng.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 10,
+      "speed": 0.4
+    }
+  },
+  "divine_discipline": {
+    "name": "Tâm Pháp Thiên Đạo",
+    "desc": "Tăng chính xác và kháng hiệu ứng dựa trên tâm tính cao thâm.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 4,
+      "effect_res": 1
+    }
+  },
+  "soul_binding": {
+    "name": "Khế Ước Linh Hồn",
+    "desc": "Tăng kháng phản kích và khả năng hồi năng lượng mỗi lượt.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 50,
+      "mana": 200
+    }
+  },
+  "heaven_defiance": {
+    "name": "Nghịch Thiên Hành Giả",
+    "desc": "Tăng tất cả chỉ số tu luyện nhẹ, thể hiện sự vượt qua giới hạn.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 1,
+      "int": 1,
+      "lck": 1,
+      "sen": 1
+    }
+  },
+  "tribulation_tempering": {
+    "name": "Tẩy Luyện Thiên Kiếp",
+    "desc": "Thể chất được tôi luyện qua thiên kiếp, tăng HP và kháng hiệu ứng.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 120,
+      "effect_res": 1
+    }
+  },
+  "spirit_clarity": {
+    "name": "Tinh Thần Minh Mẫn",
+    "desc": "Tăng khả năng cảm nhận và xuyên qua phòng ngự phép của đối thủ.",
+    "class": "oracle",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "effect_pierce": 10,
+      "magic_pen": 12
+    }
+  },
+  "cosmic_perception": {
+    "name": "Thiên Nhãn Khai Mở",
+    "desc": "Khai mở tiềm thức giúp nhìn xuyên mọi ảo ảnh và hàng rào tinh thần.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "sen": 2,
+      "effect_pierce": 13,
+      "effect_res": 0.3
+    }
+  },
+  "spiritual_roots": {
+    "name": "Linh Căn Ngũ Hành",
+    "desc": "Tu vi ổn định nhờ linh căn mạnh mẽ, tăng mana và trí lực.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 240,
+      "int": 2
+    }
+  },
+  "mind_warding": {
+    "name": "Tâm Phòng Ngự",
+    "desc": "Tâm trí kiên định, tăng kháng phép và kháng tâm trạng hỗn loạn.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 90,
+      "counter_resist": 51
+    }
+  },
+  "phantom_body": {
+    "name": "Thân Ảo Ảnh",
+    "desc": "Cơ thể như hư vô, khó bị đánh trúng và dễ thoát thân.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 4,
+      "speed": 0.3
+    }
+  },
+  "immortal_lineage": {
+    "name": "Huyết Mạch Trường Sinh",
+    "desc": "Mang huyết mạch cường giả, tăng toàn diện sinh tồn.",
+    "class": "xianxia",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 2,
+      "lifesteal_percent": 0.1,
+      "manasteal_percent": 0.1
+    }
+  },
+  "unyielding_spear": {
+    "name": "Thương Tâm Bất Khuất",
+    "desc": "Ý chí không lùi bước, tăng HP và kháng vật lý.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 150,
+      "phys_def": 32
+    }
+  },
+  "war_god_steps": {
+    "name": "Bước Chân Chiến Thần",
+    "desc": "Tăng tốc độ di chuyển và chính xác khi dùng thương.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "accuracy": 12
+    }
+  },
+  "battle_instinct": {
+    "name": "Chiến Ý Dâng Cao",
+    "desc": "Chiến đấu càng lâu càng mạnh, tăng phản kích và sức mạnh thể chất.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter": 53,
+      "str": 2
+    }
+  },
+  "iron_muscle": {
+    "name": "Thiết Bì Đồng Cốt",
+    "desc": "Tăng mạnh thể chất và kháng sát thương.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "phys_def": 25
+    }
+  },
+  "piercing_drill": {
+    "name": "Xuyên Tâm Thương",
+    "desc": "Nội lực xuyên phá, tăng xuyên giáp vật lý và chí mạng.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 21,
+      "crit_rate": 0.3
+    }
+  },
+  "dragonsoul_lineage": {
+    "name": "Huyết Mạch Long Hồn",
+    "desc": "Mang dòng máu chiến long, tăng toàn diện thể chất và may mắn.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "vit": 2,
+      "lck": 2
+    }
+  },
+  "raging_spear": {
+    "name": "Thương Pháp Cuồng Nộ",
+    "desc": "Tăng sát thương vật lý và khả năng hút máu.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 18,
+      "lifesteal_percent": 0.1
+    }
+  },
+  "defiant_will": {
+    "name": "Chiến Ý Bất Phục",
+    "desc": "Dù cận kề cái chết vẫn chiến đấu, tăng HP và kháng phản đòn.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 120,
+      "counter_resist": 55
+    }
+  },
+  "spear_mastery": {
+    "name": "Thương Thuật Đại Thành",
+    "desc": "Tinh thông thương thuật, tăng sức mạnh và chí mạng vật lý.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 20,
+      "crit_dmg": 0.02
+    }
+  },
+  "guardian_warrior": {
+    "name": "Chiến Tướng Hộ Dân",
+    "desc": "Tinh thần bảo vệ đồng đội, tăng kháng hiệu ứng và máu.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 0.5,
+      "max_hp": 120
+    }
+  },
+  "storm_mind": {
+    "name": "Tâm Pháp Cuồng Phong",
+    "desc": "Tăng tốc độ và kháng hiệu ứng, thích nghi giữa chiến trận hỗn loạn.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 0.5,
+      "effect_res": 0.5
+    }
+  },
+  "heart_of_valor": {
+    "name": "Tâm Can Quả Cảm",
+    "desc": "Ý chí sắt đá giúp kháng phản đòn và tăng thể chất.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 58,
+      "vit": 2
+    }
+  },
+  "iron_surge": {
+    "name": "Lực Bộc Thiết Tâm",
+    "desc": "Mỗi cú đánh như sóng thép, tăng sát thương và chính xác.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 15,
+      "accuracy": 10
+    }
+  },
+  "echo_guard": {
+    "name": "Hộ Thân Chấn Âm",
+    "desc": "Sóng khí bảo hộ giúp tăng phòng thủ và né tránh.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 23,
+      "evasion": 10
+    }
+  },
+  "dragon_breath": {
+    "name": "Long Tức Chi Khí",
+    "desc": "Thở ra long khí, tăng cả tấn công phép và thể lực.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 15,
+      "int": 2
+    }
+  },
+  "battlefield_instinct": {
+    "name": "Chiến Trường Bách Chiến",
+    "desc": "Bản năng chiến đấu giúp tăng tốc độ và khả năng phản đòn.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 0.6,
+      "counter": 53
+    }
+  },
+  "heavenly_shield": {
+    "name": "Thiên Khải Hộ Thể",
+    "desc": "Thân thể như được che chở, tăng giáp phép và hút năng lượng.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_def": 27,
+      "manasteal_percent": 0.05
+    }
+  },
+  "spear_focus": {
+    "name": "Định Thần Thương Ý",
+    "desc": "Tinh thần tập trung giúp đánh chính xác và gây chí mạng cao hơn.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 10,
+      "crit_dmg": 0.015
+    }
+  },
+  "vital_pulse": {
+    "name": "Khí Huyết Lưu Thông",
+    "desc": "Tu luyện thể nội, giúp hồi phục nhanh và phòng ngự cao.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 120,
+      "magic_barrier": 40
+    }
+  },
+  "will_of_war": {
+    "name": "Chiến Ý Bất Diệt",
+    "desc": "Tinh thần không khuất phục giúp tăng sát thương mọi loại.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 22,
+      "magic_atk": 12
+    }
+  },
+  "war_dance": {
+    "name": "Chiến Vũ Trường Phong",
+    "desc": "Thân pháp lả lướt giữa chiến trường giúp tăng né tránh và tốc độ.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 12,
+      "speed": 0.5
+    }
+  },
+  "soul_harmony": {
+    "name": "Tâm Hồn Hòa Nhất",
+    "desc": "Thân – tâm – khí hợp nhất giúp hồi phục và chống khống chế.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "lifesteal_percent": 0.05,
+      "effect_res": 0.5
+    }
+  },
+  "piercing_will": {
+    "name": "Ý Chí Xuyên Tâm",
+    "desc": "Sát thương của thương xuyên qua mọi phòng ngự.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 24,
+      "crit_rate": 0.4
+    }
+  },
+  "unyielding_soul": {
+    "name": "Chiến Hồn Bất Diệt",
+    "desc": "Tinh thần kiên cường, tăng sức chịu đựng và sinh tồn khi bị dồn ép.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 16,
+      "magic_def": 16,
+      "counter_resist": 56
+    }
+  },
+  "jade_dragon_core": {
+    "name": "Ngọc Long Tâm Mạch",
+    "desc": "Huyết mạch chiến long truyền thừa, tăng nội lực và hồi năng lượng.",
+    "class": "jiangwu",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 220,
+      "manasteal_percent": 0.05
+    }
+  },
+  "swift_steps": {
+    "name": "Bước Chân Nhanh Nhẹn",
+    "desc": "Tăng tốc độ di chuyển và né tránh trong mọi tình huống.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 0.6,
+      "evasion": 12,
+      "dex": 2
+    }
+  },
+  "graceful_presence": {
+    "name": "Phong Thái Duyên Dáng",
+    "desc": "Tăng khả năng giảm sát thương nhận vào và tăng hồi phục nhỏ.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 22,
+      "max_hp": 150
+    }
+  },
+  "mana_flow": {
+    "name": "Dòng Chảy Nội Năng",
+    "desc": "Tăng tốc độ hồi phục mana và tăng năng lượng tối đa.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "manasteal_percent": 0.02,
+      "mana": 280
+    }
+  },
+  "serene_focus": {
+    "name": "Tâm Thái Thanh Tịnh",
+    "desc": "Giảm thời gian hiệu ứng khống chế.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 0.4
+    }
+  },
+  "piercing_rhythm": {
+    "name": "Nhịp Điệu Xuyên Thấu",
+    "desc": "Tăng sát thương vật lý và khả năng xuyên giáp cho các kỹ năng vũ đạo.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 18,
+      "phys_pen": 15
+    }
+  },
+  "combat_elegance": {
+    "name": "Thanh Lịch Chiến Đấu",
+    "desc": "Tăng sát thương vật lý và tỷ lệ chí mạng trong khi duy trì vũ đạo.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 15,
+      "crit_rate": 0.35
+    }
+  },
+  "harmonious_aura": {
+    "name": "Quầng Ánh Hòa Hợp",
+    "desc": "Tăng hiệu ứng hồi phục và tấn công.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "lifesteal_percent": 0.1,
+      "phys_atk": 15
+    }
+  },
+  "unwavering_grace": {
+    "name": "Duyên Dáng Vững Vàng",
+    "desc": "Tăng sức chịu đựng và giảm sát thương.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 18,
+      "magic_def": 18,
+      "max_hp": 180
+    }
+  },
+  "energizing_dance": {
+    "name": "Vũ Điệu Tiếp Năng",
+    "desc": "Mỗi đòn đánh có cơ hội hồi lại mana và hp.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "manasteal_percent": 0.05,
+      "lifesteal_percent": 0.05
+    }
+  },
+  "fluid_movement": {
+    "name": "Chuyển Động Linh Hoạt",
+    "desc": "Tăng khả năng né tránh và phản đòn sau mỗi lần né tránh thành công.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 15,
+      "counter": 40
+    }
+  },
+  "fleet_foot": {
+    "name": "Bước Chân Nhanh Nhẹn",
+    "desc": "Tăng tốc độ và né tránh dựa trên độ nhanh nhẹn.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "evasion": 12,
+      "dex": 2
+    }
+  },
+  "precise_strike": {
+    "name": "Đòn Đánh Chính Xác",
+    "desc": "Tăng chính xác và tỷ lệ chí mạng.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 8,
+      "crit_rate": 0.3
+    }
+  },
+  "graceful_movement": {
+    "name": "Di Chuyển Duyên Dáng",
+    "desc": "Tăng né tránh và tốc độ dựa trên sự khéo léo.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 4,
+      "speed": 1.5,
+      "dex": 2
+    }
+  },
+  "keen_eyes": {
+    "name": "Đôi Mắt Sắc Bén",
+    "desc": "Tăng khả năng xuyên giáp và chính xác cao.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 12,
+      "accuracy": 7
+    }
+  },
+  "agile_body": {
+    "name": "Thân Thể Linh Hoạt",
+    "desc": "Tăng khả năng né tránh và sức chịu đựng",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 8,
+      "vit": 2,
+      "dex": 2
+    }
+  },
+  "dexterous_flow": {
+    "name": "Dòng Chảy Khéo Léo",
+    "desc": "Tăng tốc độ đánh và sát thương vật lý phụ thuộc vào DEX.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1.5,
+      "phys_atk": 17
+    }
+  },
+  "critical_dance": {
+    "name": "Vũ Điệu Chí Mạng",
+    "desc": "Tăng sát thương chí mạng và tỷ lệ chí mạng.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.015,
+      "crit_rate": 0.3,
+      "dex": 2,
+      "str": 2
+    }
+  },
+  "nimble_defense": {
+    "name": "Phòng Thủ Linh Hoạt",
+    "desc": "Tăng phòng thủ và phản đòn dựa trên sự nhanh nhẹn.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 10,
+      "counter": 42
+    }
+  },
+  "lucky_steps": {
+    "name": "Bước Chân May Mắn",
+    "desc": "Tăng tỷ lệ vàng rơi và kinh nghiệm.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "gold_bonus": 0.1,
+      "xp_bonus": 0.1,
+      "lck": 2
+    }
+  },
+  "harmonious_spirit": {
+    "name": "Tinh Thần Hòa Hợp",
+    "desc": "Tăng hồi phục mana và kháng hiệu ứng tiêu cực.",
+    "class": "dancer",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 310,
+      "effect_res": 0.3,
+      "dex": 2,
+      "sen": 2
+    }
+  },
+  "sniper_focus": {
+    "name": "Tập Trung Thiện Xạ",
+    "desc": "Tăng mạnh sát thương và độ chính xác.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 11,
+      "accuracy": 7
+    }
+  },
+  "ambush_expert": {
+    "name": "Chuyên Gia Phục Kích",
+    "desc": "Tăng sát thương chí mạng và chính xác khi tấn công trước.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.1,
+      "accuracy": 12
+    }
+  },
+  "reload_mastery": {
+    "name": "Tinh Thông Nạp Đạn",
+    "desc": "Tăng tốc độ và hồi mana mỗi lượt.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 1,
+      "mana_regen": 10
+    }
+  },
+  "silent_kill": {
+    "name": "Ám Sát Im Lặng",
+    "desc": "Tăng chí mạng và giảm aggro.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_rate": 0.7,
+      "aggro": -3
+    }
+  },
+  "weakspot_targeting": {
+    "name": "Nhắm Điểm Yếu",
+    "desc": "Tăng damage xuyên giáp.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 37
+    }
+  },
+  "lone_stalker": {
+    "name": "Kẻ Rình Rập Đơn Độc",
+    "desc": "Khi không bị tấn công, tăng dần sức mạnh.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 12,
+      "crit_rate": 0.3
+    }
+  },
+  "hunter_reflexes": {
+    "name": "Phản Xạ Thợ Săn",
+    "desc": "Tăng né tránh và tốc độ tấn công.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 11,
+      "speed": 1
+    }
+  },
+  "perfect_aim": {
+    "name": "Ngắm Chuẩn Tuyệt Đối",
+    "desc": "Tăng chính xác và sát thương xuyên giáp.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 9,
+      "phys_pen": 24
+    }
+  },
+  "lethal_precision": {
+    "name": "Chính Xác Chí Mạng",
+    "desc": "Tăng sát thương bạo kích.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "crit_dmg": 0.1
+    }
+  },
+  "serpent_agility": {
+    "name": "Thân Pháp Rắn",
+    "desc": "Tăng tốc độ và né tránh mạnh.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "speed": 2,
+      "evasion": 7
+    }
+  },
+  "tracking_sense": {
+    "name": "Cảm Quan Truy Dấu",
+    "desc": "Tăng chính xác và crit rate khi mục tiêu có debuff.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 10,
+      "crit_rate": 0.3
+    }
+  },
+  "chain_killer": {
+    "name": "Sát Thủ Liên Hoàn",
+    "desc": "Tăng sát thương khi tiêu diệt kẻ địch.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_atk": 12,
+      "crit_dmg": 0.01
+    }
+  },
+  "night_eye": {
+    "name": "Mắt Đêm",
+    "desc": "Tăng khả năng tấn công trong điều kiện tầm nhìn thấp.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 7,
+      "speed": 1
+    }
+  },
+  "keen_eye": {
+    "name": "Mắt Tinh Anh",
+    "desc": "Tăng dex và accuracy.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "accuracy": 7
+    }
+  },
+  "will_of_the_wild": {
+    "name": "Ý Chí Hoang Dã",
+    "desc": "Tăng vit và kháng trạng thái xấu.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "effect_res": 0.5
+    }
+  },
+  "hunter_luck": {
+    "name": "May Mắn Thợ Săn",
+    "desc": "Tăng lck và tỉ lệ rơi đồ hiếm.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "lck": 2,
+      "drop_rate": 0.1
+    }
+  },
+  "arcane_awareness": {
+    "name": "Cảm Nhận Phép Thuật",
+    "desc": "Tăng int và kháng phép.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_def": 20
+    }
+  },
+  "focus_training": {
+    "name": "Rèn Luyện Tập Trung",
+    "desc": "Tăng dex và mana.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "dex": 2,
+      "mana": 210
+    }
+  },
+  "mental_clarity": {
+    "name": "Tâm Trí Sáng Suốt",
+    "desc": "Tăng hồi mana mỗi lượt và trí lực.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana_regen": 20,
+      "int": 2,
+      "mana": 250
+    }
+  },
+  "natural_grit": {
+    "name": "Thể Chất Tự Nhiên",
+    "desc": "Tăng vit và máu nhẹ.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "vit": 2,
+      "max_hp": 150
+    }
+  },
+  "piercing_instinct": {
+    "name": "Bản Năng Xuyên Thấu",
+    "desc": "Tăng khả năng xuyên giáp vật lý và phép.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_pen": 15,
+      "magic_pen": 15
+    }
+  },
+  "silent_walker": {
+    "name": "Bước Chân Thầm Lặng",
+    "desc": "Tăng né tránh và giảm aggro mạnh.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 6,
+      "aggro": -7
+    }
+  },
+  "balanced_body": {
+    "name": "Cơ Thể Cân Bằng",
+    "desc": "Tăng đồng thời str, dex.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "str": 2,
+      "dex": 2
+    }
+  },
+  "arcane_precision": {
+    "name": "Chuẩn Xác Ma Thuật",
+    "desc": "Tăng chính xác và xuyên kháng phép.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "accuracy": 6,
+      "magic_pen": 14
+    }
+  },
+  "mental_flow": {
+    "name": "Dòng Chảy Tâm Trí",
+    "desc": "Tăng hồi mana mỗi lượt và cả mana.",
+    "class": "hunter",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana_regen": 15,
+      "mana": 150
+    }
+  },
+  "holy_resolve": {
+    "name": "Ý Chí Thánh Thần",
+    "desc": "Tăng kháng hiệu ứng và phòng thủ phép.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "effect_res": 0.8,
+      "magic_def": 12
+    }
+  },
+  "blessed_aura": {
+    "name": "Hào Quang Ban Phước",
+    "desc": "Tăng hồi HP và mana mỗi lượt.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "hp_regen": 20,
+      "mana_regen": 15
+    }
+  },
+  "divine_blood": {
+    "name": "Dòng Máu Thần Thánh",
+    "desc": "Tăng HP tối đa và thể lực.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 300,
+      "stamina": 3
+    }
+  },
+  "faith_fury": {
+    "name": "Cơn Thịnh Nộ của Đức Tin",
+    "desc": "Tăng tấn công phép và kháng vật lý.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 11,
+      "phys_def": 11
+    }
+  },
+  "spirit_channel": {
+    "name": "Kênh Linh Hồn",
+    "desc": "Tăng mana và tốc độ hồi mana.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 100,
+      "mana_regen": 12
+    }
+  },
+  "resonant_will": {
+    "name": "Ý Chí Cộng Hưởng",
+    "desc": "Tăng cảm nhận và xuyên hiệu ứng.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "sen": 3,
+      "effect_pierce": 1
+    }
+  },
+  "divine_reflex": {
+    "name": "Phản Ứng Linh Thiêng",
+    "desc": "Tăng né tránh và tốc độ.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "evasion": 10,
+      "speed": 2
+    }
+  },
+  "angelic_focus": {
+    "name": "Tập Trung Thiên Thần",
+    "desc": "Tăng INT và hiệu quả phép thuật.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "int": 2,
+      "magic_atk": 12
+    }
+  },
+  "serenity_mind": {
+    "name": "Tâm Trí Tĩnh Lặng",
+    "desc": "Tăng kháng phản kích và hồi MP.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "counter_resist": 45,
+      "mana_regen": 12
+    }
+  },
+  "vow_of_light": {
+    "name": "Lời Thề Ánh Sáng",
+    "desc": "Tăng HP và hồi máu theo lượt.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 250,
+      "hp_regen": 20
+    }
+  },
+  "sacred_shielding": {
+    "name": "Lá Chắn Thánh Thiện",
+    "desc": "Tăng lớp khiên phép và kháng phép mỗi cấp.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_barrier": 30,
+      "effect_res": 0.5
+    }
+  },
+  "pillar_of_faith": {
+    "name": "Trụ Cột Đức Tin",
+    "desc": "Tăng phòng thủ vật lý và HP tối đa khi ở gần đồng minh.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "phys_def": 12,
+      "max_hp": 180,
+      "magic_def": 12
+    }
+  },
+  "radiant_retribution": {
+    "name": "Báo Thù Rực Sáng",
+    "desc": "Khi chịu sát thương, bắn lại một lượng sát thương phép nhỏ.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 12,
+      "counter": 54,
+      "vit": 2
+    }
+  },
+  "heavenly_grace": {
+    "name": "Ân Sủng Thiên Đàng",
+    "desc": "Tăng hiệu quả hồi HP của kỹ năng support.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "hp_regen": 20,
+      "mana_regen": 10
+    }
+  },
+  "divine_command": {
+    "name": "Mệnh Lệnh Thần Thánh",
+    "desc": "Tăng sát thương phép cho bản thân mỗi lượt tiếp theo sau khi support đồng minh.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_atk": 13,
+      "speed": 0.5
+    }
+  },
+  "seraphic_vigor": {
+    "name": "Sinh Lực Thiên Thần",
+    "desc": "Tăng thể lực và hồi máu khi sử dụng kỹ năng support.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "stamina": 4,
+      "hp_regen": 18
+    }
+  },
+  "guardian_psalm": {
+    "name": "Thánh Ca Bảo Hộ",
+    "desc": "Tăng aggro lên bản thân để bảo vệ đồng minh, đồng thời tăng counter_resist.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "aggro": -3,
+      "counter_resist": 52
+    }
+  },
+  "blessing_of_vitality": {
+    "name": "Phép Làm Sống Lại",
+    "desc": "Tăng lượng HP tối đa và hồi HP tỷ lệ phần trăm.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "max_hp": 250,
+      "hp_regen": 20,
+      "lifesteal_percent": 0.02,
+      "vit": 1
+    }
+  },
+  "arcane_salvation": {
+    "name": "Giải Cứu Huyền Thuật",
+    "desc": "Tăng xuyên kháng phép và sức mạnh phép thuật.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "magic_pen": 12,
+      "magic_atk": 12
+    }
+  },
+  "unceasing_prayer": {
+    "name": "Cầu Nguyện Vô Tận",
+    "desc": "Tăng mana tối đa và giảm tiêu hao mana khi cast support.",
+    "class": "cleric",
+    "max_level": 22,
+    "effects_per_level": {
+      "mana": 150,
+      "manasteal_percent": 0.02
+    }
+  }
+}

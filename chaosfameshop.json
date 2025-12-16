@@ -1,0 +1,24 @@
+{
+    "phantom_crossbow": {
+        "type": "equip",
+        "slot": "weapon",
+        "price": 72,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "dex": 50,
+            "str": 50
+        }
+    },
+    "nightmare_doomblade": {
+        "type": "equip",
+        "slot": "weapon",
+        "price": 72,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "int": 50,
+            "sen": 70
+        }
+    }
+}

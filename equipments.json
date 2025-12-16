@@ -1,0 +1,2708 @@
+{
+  "sword": {
+    "slot": "weapon",
+    "name": "Kiếm Sắt",
+    "description": "Một thanh kiếm sắt cơ bản, dễ sử dụng.",
+    "attack_type": "physical",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "common": 50,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "dex",
+      "lifesteal_percent"
+    ]
+  },
+  "greatsword": {
+    "slot": "weapon",
+    "name": "Đại Kiếm",
+    "description": "Thanh đại kiếm gây sát thương cao nhưng chậm.",
+    "attack_type": "physical",
+    "weapon_type": "greatsword",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "attack_count",
+      "counter"
+    ]
+  },
+  "staff": {
+    "slot": "weapon",
+    "name": "Trượng Gỗ",
+    "description": "Trượng ma pháp cho pháp sư, tăng sát thương phép.",
+    "attack_type": "magic",
+    "weapon_type": "staff",
+    "rarity_weights": {
+      "common": 45,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "attack_count",
+      "magic_atk"
+    ]
+  },
+  "bow": {
+    "slot": "weapon",
+    "name": "Cung Dài",
+    "description": "Tăng chí mạng, tốc độ và tầm đánh.",
+    "attack_type": "physical",
+    "weapon_type": "bow",
+    "rarity_weights": {
+      "common": 50,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "phys_pen",
+      "vit"
+    ]
+  },
+  "armor": {
+    "slot": "armor",
+    "name": "Giáp Da",
+    "description": "Giáp nhẹ bảo vệ cơ bản.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "sen",
+      "max_hp"
+    ]
+  },
+  "helmet": {
+    "slot": "helmet",
+    "name": "Mũ Sắt",
+    "description": "Tăng máu tối đa và phòng thủ.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "stamina_regen",
+      "magic_def"
+    ]
+  },
+  "glove": {
+    "slot": "glove",
+    "name": "Găng Tay",
+    "description": "Tăng tỉ lệ chí mạng.",
+    "rarity_weights": {
+      "common": 45,
+      "uncommon": 30,
+      "rare": 15
+    },
+    "locked_stats": [
+      "str",
+      "int"
+    ]
+  },
+  "boots": {
+    "slot": "boots",
+    "name": "Giày Da",
+    "description": "Tăng tốc độ di chuyển và né tránh.",
+    "rarity_weights": {
+      "common": 50,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "stamina",
+      "speed"
+    ]
+  },
+  "ring": {
+    "slot": "ring",
+    "name": "Nhẫn Phép",
+    "description": "Tăng hồi mana và kháng hiệu ứng.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 15
+    },
+    "stat": [
+      "mana",
+      "magic_def",
+      "manasteal_percent",
+      "magic_barrier"
+    ]
+  },
+  "amulet": {
+    "slot": "ring",
+    "name": "Bùa Hộ Mệnh",
+    "description": "Tăng máu và phòng thủ phép.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 15
+    },
+    "stat": [
+      "max_hp",
+      "magic_def",
+      "magic_barrier"
+    ]
+  },
+  "dagger": {
+    "slot": "weapon",
+    "name": "Dao Găm Tàng Hình",
+    "description": "Tăng tốc đánh và sát thương chí mạng.",
+    "attack_type": "physical",
+    "weapon_type": "dagger",
+    "rarity_weights": {
+      "common": 45,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "dex",
+      "vit"
+    ]
+  },
+  "axe": {
+    "slot": "weapon",
+    "name": "Rìu Chiến",
+    "description": "Gây sát thương lớn, chậm nhưng mạnh.",
+    "attack_type": "physical",
+    "weapon_type": "axe",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20,
+      "epic": 2
+    },
+    "locked_stats": [
+      "attack_count",
+      "lifesteal_percent"
+    ]
+  },
+  "wand": {
+    "slot": "weapon",
+    "name": "Gậy Phép",
+    "description": "Gia tăng sát thương phép và tốc độ thi triển.",
+    "attack_type": "magic",
+    "weapon_type": "wand",
+    "rarity_weights": {
+      "common": 45,
+      "uncommon": 25,
+      "rare": 15
+    },
+    "locked_stats": [
+      "magic_atk",
+      "sen"
+    ]
+  },
+  "robe": {
+    "slot": "armor",
+    "name": "Áo Choàng Phép Thuật",
+    "description": "Tăng trí lực và hồi mana.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "stamina",
+      "sen"
+    ]
+  },
+  "shield": {
+    "slot": "glove",
+    "name": "Khiên Sắt",
+    "description": "Tăng phòng thủ và kháng phép.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "accuracy",
+      "stamina_regen"
+    ]
+  },
+  "earring": {
+    "slot": "ring",
+    "name": "Khuyên Tai Tinh Linh",
+    "description": "Tăng tốc độ và né tránh.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "stat": [
+      "speed",
+      "evasion"
+    ]
+  },
+  "crown": {
+    "slot": "helmet",
+    "name": "Vương Miện Rồng",
+    "description": "Tăng máu tối đa và trí lực.",
+    "rarity_weights": {
+      "common": 30,
+      "uncommon": 30,
+      "rare": 20,
+      "epic": 15
+    },
+    "locked_stats": [
+      "mana_regen",
+      "magic_def"
+    ]
+  },
+  "spiked_glove": {
+    "slot": "glove",
+    "name": "Găng Gai",
+    "description": "Tăng chí mạng và sức mạnh.",
+    "rarity_weights": {
+      "common": 45,
+      "uncommon": 25,
+      "rare": 20,
+      "epic": 7
+    },
+    "locked_stats": [
+      "phys_pen",
+      "accuracy"
+    ]
+  },
+  "phantom_boots": {
+    "slot": "boots",
+    "name": "Giày Bóng Ma",
+    "description": "Tăng tốc độ và né tránh.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "locked_stats": [
+      "dex",
+      "stamina_regen"
+    ]
+  },
+  "blood_ring": {
+    "slot": "ring",
+    "name": "Nhẫn Hút Máu",
+    "description": "Tăng hút máu và kháng hiệu ứng.",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 30,
+      "rare": 20
+    },
+    "stat": [
+      "lifesteal_percent"
+    ]
+  },
+  "magic_amulet": {
+    "slot": "ring",
+    "name": "Bùa Phép Cổ",
+    "description": "Tăng mana và phòng thủ phép.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 15
+    },
+    "stat": [
+      "mana",
+      "magic_def"
+    ]
+  },
+  "darkblade": {
+    "slot": "weapon",
+    "name": "Hắc Kiếm Tuyệt Vọng",
+    "description": "Một thanh kiếm bị nguyền rủa, mạnh mẽ nhưng hút sinh lực.",
+    "attack_type": "physical",
+    "weapon_type": "greatsword",
+    "rarity_weights": {
+      "epic": 80,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "str",
+      "phys_atk"
+    ]
+  },
+  "cursed_armor": {
+    "slot": "armor",
+    "name": "Giáp Bóng Tối",
+    "description": "Hấp thụ sát thương và phản đòn.",
+    "rarity_weights": {
+      "epic": 90,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "counter",
+      "vit"
+    ]
+  },
+  "mask_of_void": {
+    "slot": "helmet",
+    "name": "Mặt Nạ Hư Không",
+    "description": "Tăng kháng phép và né tránh cao.",
+    "rarity_weights": {
+      "epic": 80,
+      "legendary": 10
+    },
+    "locked_stats": [
+      "magic_barrier",
+      "mana_regen"
+    ]
+  },
+  "gauntlet_of_wrath": {
+    "slot": "glove",
+    "name": "Găng Thịnh Nộ",
+    "description": "Tăng mạnh tấn công chí mạng.",
+    "rarity_weights": {
+      "epic": 90,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "stamina_regen",
+      "phys_pen"
+    ]
+  },
+  "boots_of_shadow": {
+    "slot": "boots",
+    "name": "Giày Bóng Đêm",
+    "description": "Tăng tốc độ và khả năng tránh né.",
+    "rarity_weights": {
+      "epic": 70,
+      "legendary": 10
+    },
+    "locked_stats": [
+      "speed",
+      "counter_resist"
+    ]
+  },
+  "ring_of_revenge": {
+    "slot": "ring",
+    "name": "Nhẫn Phản Kích",
+    "description": "Tăng khả năng phản kích.",
+    "rarity_weights": {
+      "epic": 70,
+      "legendary": 10
+    },
+    "stat": [
+      "counter"
+    ]
+  },
+  "amulet_of_abyss": {
+    "slot": "ring",
+    "name": "Bùa Vực Thẳm",
+    "description": "Tăng kháng phép và mana tối đa.",
+    "rarity_weights": {
+      "epic": 90,
+      "legendary": 5
+    },
+    "stat": [
+      "magic_def",
+      "mana"
+    ]
+  },
+  "crimson_axe": {
+    "slot": "weapon",
+    "name": "Rìu Huyết Chiến",
+    "weapon_type": "axe",
+    "description": "Rìu chiến khổng lồ thấm máu kẻ thù, gây sát thương mạnh.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "uncommon": 25,
+      "rare": 20,
+      "epic": 9
+    },
+    "locked_stats": [
+      "accuracy",
+      "str"
+    ]
+  },
+  "celestial_blade": {
+    "slot": "weapon",
+    "name": "Kiếm Thiên Giới",
+    "weapon_type": "sword",
+    "description": "Thanh kiếm tỏa ánh sáng thiêng liêng, xuyên thủng bóng tối.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "uncommon": 25,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "dex",
+      "accuracy",
+      "str"
+    ]
+  },
+  "obsidian_greatsword": {
+    "slot": "weapon",
+    "name": "Đại Kiếm Hắc Thạch",
+    "weapon_type": "greatsword",
+    "description": "Nặng nề nhưng cực kỳ sát thương, rèn từ đá hắc ám.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "rare": 80,
+      "epic": 10
+    },
+    "locked_stats": [
+      "phys_pen",
+      "counter"
+    ]
+  },
+  "arcane_staff": {
+    "slot": "weapon",
+    "name": "Trượng Huyền Ảo",
+    "weapon_type": "staff",
+    "description": "Trượng ma pháp chứa tinh hoa của vũ trụ, tăng sát thương phép.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 39,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "accuracy",
+      "sen"
+    ]
+  },
+  "storm_bow": {
+    "slot": "weapon",
+    "name": "Cung Bão Tố",
+    "weapon_type": "bow",
+    "description": "Phóng ra mũi tên mang sức mạnh của bão tố.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "rare": 90,
+      "epic": 9,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "counter",
+      "accuracy"
+    ]
+  },
+  "sniper_crossbow": {
+    "slot": "weapon",
+    "name": "Nỏ Bắn Tỉa",
+    "weapon_type": "crossbow",
+    "description": "Nỏ chính xác cao, tấn công chí mạng ở cự ly xa.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "rare": 80,
+      "epic": 9,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "phys_atk",
+      "phys_pen"
+    ]
+  },
+  "dragon_claw": {
+    "slot": "weapon",
+    "name": "Vuốt Rồng",
+    "weapon_type": "dagger",
+    "description": "Vuốt sắc bén của rồng cổ, tăng tốc đánh và chí mạng.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "attack_count",
+      "vit"
+    ]
+  },
+  "soul_staff": {
+    "slot": "weapon",
+    "name": "Trượng Hấp Hồn",
+    "weapon_type": "staff",
+    "description": "Hút lấy sinh lực và năng lượng phép từ kẻ địch.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "mana_regen",
+      "magic_pen"
+    ]
+  },
+  "phoenix_bow": {
+    "slot": "weapon",
+    "name": "Cung Phượng Hoàng",
+    "weapon_type": "bow",
+    "description": "Bắn ra mũi tên lửa gây cháy lan.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "counter",
+      "lifesteal_percent"
+    ]
+  },
+  "chaos_helmet": {
+    "slot": "helmet",
+    "name": "Mũ Hỗn Mang",
+    "description": "Tăng kháng phép cao nhưng dễ bị choáng khi nhận đòn.",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "evasion",
+      "stamina_regen"
+    ]
+  },
+  "phantom_ring": {
+    "slot": "ring",
+    "name": "Nhẫn Ảo Ảnh",
+    "description": "Tăng tốc độ và né tránh",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 30,
+      "rare": 30
+    },
+    "stat": [
+      "evasion",
+      "speed"
+    ]
+  },
+  "blazing_armor": {
+    "slot": "armor",
+    "name": "Giáp Rực Lửa",
+    "description": "Gây sát thương đốt cho kẻ tấn công cận chiến.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20,
+      "epic": 10
+    },
+    "locked_stats": [
+      "counter",
+      "evasion"
+    ]
+  },
+  "divine_aegis": {
+    "slot": "weapon",
+    "name": "Thuẫn Thần Thánh",
+    "weapon_type": "shield",
+    "description": "Tỏa ánh sáng bảo vệ người dùng khỏi mọi sát thương.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "epic": 98,
+      "legendary": 2
+    },
+    "locked_stats": [
+      "phys_pen",
+      "dex"
+    ]
+  },
+  "bonewall_shield": {
+    "slot": "weapon",
+    "name": "Khiên Xương Cổ",
+    "weapon_type": "shield",
+    "description": "Được làm từ xương quái vật cổ đại, mang lại sự kháng phép cao.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 37,
+      "legendary": 3
+    },
+    "locked_stats": [
+      "vit",
+      "phys_pen"
+    ]
+  },
+  "abyssal_armor": {
+    "slot": "armor",
+    "name": "Giáp Vực Thẳm",
+    "description": "Một bộ giáp tà ác hấp thụ sát thương.",
+    "rarity_weights": {
+      "rare": 30,
+      "epic": 20,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "evasion",
+      "sen"
+    ]
+  },
+  "crimson_glove": {
+    "slot": "glove",
+    "name": "Găng Máu Đỏ",
+    "description": "Tăng sát thương chí mạng và hút máu.",
+    "rarity_weights": {
+      "epic": 10,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "speed",
+      "int"
+    ]
+  },
+  "blackthorn_bow": {
+    "slot": "weapon",
+    "name": "Cung Gai Đen",
+    "weapon_type": "bow",
+    "attack_type": "physical",
+    "description": "Bắn ra mũi tên gây chảy máu theo thời gian.",
+    "rarity_weights": {
+      "uncommon": 20,
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "attack_count",
+      "str"
+    ]
+  },
+  "storm_crossbow": {
+    "slot": "weapon",
+    "name": "Nỏ Bão Tố",
+    "weapon_type": "crossbow",
+    "attack_type": "physical",
+    "description": "Tạo sát thương lan diện rộng.",
+    "rarity_weights": {
+      "epic": 10,
+      "legendary": 2
+    },
+    "locked_stats": [
+      "str",
+      "lifesteal_percent"
+    ]
+  },
+  "lava_axe": {
+    "slot": "weapon",
+    "name": "Rìu Dung Nham",
+    "weapon_type": "axe",
+    "attack_type": "physical",
+    "description": "Tạo sát thương đốt theo thời gian.",
+    "rarity_weights": {
+      "rare": 30,
+      "epic": 15,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "str",
+      "accuracy"
+    ]
+  },
+  "guardian_shield": {
+    "slot": "weapon",
+    "name": "Khiên Hộ Vệ",
+    "weapon_type": "shield",
+    "attack_type": "physical",
+    "description": "Tăng thủ và có cơ hội phản đòn.",
+    "rarity_weights": {
+      "uncommon": 30,
+      "rare": 40
+    },
+    "locked_stats": [
+      "vit",
+      "dex"
+    ]
+  },
+  "celestial_sword": {
+    "slot": "weapon",
+    "name": "Kiếm Thiên Không",
+    "weapon_type": "sword",
+    "attack_type": "physical",
+    "description": "Tăng sát thương lên kẻ địch bóng tối.",
+    "rarity_weights": {
+      "epic": 20,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "counter",
+      "lifesteal_percent"
+    ]
+  },
+  "ring_of_fury": {
+    "slot": "ring",
+    "name": "Nhẫn Cuồng Nộ",
+    "description": "Tăng sát thương vật lý và tốc độ đánh.",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 30,
+      "legendary": 5
+    },
+    "stat": [
+      "phys_atk",
+      "speed"
+    ]
+  },
+  "ring_of_grace": {
+    "slot": "ring",
+    "name": "Nhẫn Duyên Dáng",
+    "description": "Tăng né tránh và tỉ lệ chí mạng.",
+    "rarity_weights": {
+      "uncommon": 50,
+      "rare": 25,
+      "epic": 5
+    },
+    "stat": [
+      "evasion",
+      "crit_rate"
+    ]
+  },
+  "ring_of_thorns": {
+    "slot": "ring",
+    "name": "Nhẫn Gai Máu",
+    "description": "Tăng hút máu và sát thương phản đòn.",
+    "rarity_weights": {
+      "epic": 60,
+      "legendary": 10
+    },
+    "stat": [
+      "lifesteal_percent",
+      "counter"
+    ]
+  },
+  "ring_of_focus": {
+    "slot": "ring",
+    "name": "Nhẫn Tập Trung",
+    "description": "Tăng trí tuệ và kháng phép.",
+    "rarity_weights": {
+      "common": 30,
+      "uncommon": 40,
+      "rare": 20
+    },
+    "stat": [
+      "int",
+      "magic_def"
+    ]
+  },
+  "shadow_dagger": {
+    "slot": "weapon",
+    "name": "Dao Găm Bóng Tối",
+    "weapon_type": "dagger",
+    "attack_type": "physical",
+    "description": "Tăng tốc đánh và chí mạng từ phía sau.",
+    "rarity_weights": {
+      "epic": 10,
+      "legendary": 2
+    },
+    "locked_stats": [
+      "attack_count",
+      "lifesteal_percent"
+    ]
+  },
+  "dragon_spear": {
+    "slot": "weapon",
+    "name": "Thương Long",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Thương mang sức mạnh long tộc, phá giáp.",
+    "rarity_weights": {
+      "epic": 20,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "counter",
+      "phys_atk"
+    ]
+  },
+  "shadow_armor": {
+    "slot": "armor",
+    "name": "Giáp Bóng Tối",
+    "description": "Tăng né tránh và giảm sát thương phép.",
+    "rarity_weights": {
+      "rare": 30,
+      "epic": 15
+    },
+    "locked_stats": [
+      "sen",
+      "counter",
+      "max_hp"
+    ]
+  },
+  "frost_helmet": {
+    "slot": "helmet",
+    "name": "Mũ Băng Hàn",
+    "description": "Kháng hiệu ứng đóng băng và tăng mana.",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "mana_regen",
+      "magic_barrier"
+    ]
+  },
+  "iron_boots": {
+    "slot": "boots",
+    "name": "Giày Sắt",
+    "description": "Tăng sức chống chịu và giảm đẩy lùi.",
+    "rarity_weights": {
+      "common": 50,
+      "uncommon": 30
+    },
+    "locked_stats": [
+      "stamina",
+      "evasion"
+    ]
+  },
+  "shadow_glove": {
+    "slot": "glove",
+    "name": "Găng Tay Bóng Tối",
+    "description": "Tăng khả năng đánh lén và sát thương sau lưng.",
+    "rarity_weights": {
+      "epic": 15,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "dex",
+      "phys_pen"
+    ]
+  },
+  "storm_spear": {
+    "slot": "weapon",
+    "name": "Thương Sấm Sét",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Triệu hồi sét giáng xuống kẻ địch.",
+    "rarity_weights": {
+      "epic": 10,
+      "legendary": 2
+    },
+    "locked_stats": [
+      "accuracy",
+      "dex"
+    ]
+  },
+  "sunfire_robe": {
+    "slot": "armor",
+    "name": "Áo Choàng Mặt Trời",
+    "description": "Phát sáng và thiêu đốt kẻ địch gần.",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "magic_def",
+      "aggro"
+    ]
+  },
+  "vampire_glove": {
+    "slot": "glove",
+    "name": "Găng Tay Ma Cà Rồng",
+    "description": "Tăng hút máu theo sát thương gây ra.",
+    "rarity_weights": {
+      "rare": 25,
+      "epic": 10,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "dex",
+      "stamina_regen"
+    ]
+  },
+  "ring_of_strength": {
+    "slot": "ring",
+    "name": "Nhẫn Sức Mạnh",
+    "description": "Tăng sức mạnh vật lý.",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 35,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "stat": [
+      "str"
+    ]
+  },
+  "ring_of_dexterity": {
+    "slot": "ring",
+    "name": "Nhẫn Nhanh Nhẹn",
+    "description": "Tăng tốc độ và chính xác.",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 35,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "stat": [
+      "dex"
+    ]
+  },
+  "ring_of_intellect": {
+    "slot": "ring",
+    "name": "Nhẫn Trí Tuệ",
+    "description": "Tăng sát thương phép và rào chắn phép.",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 35,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "stat": [
+      "int"
+    ]
+  },
+  "ring_of_vitality": {
+    "slot": "ring",
+    "name": "Nhẫn Sinh Lực",
+    "description": "Tăng máu và phòng thủ vật lý.",
+    "rarity_weights": {
+      "common": 35,
+      "uncommon": 35,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "stat": [
+      "vit"
+    ]
+  },
+  "lucky_ring": {
+    "slot": "ring",
+    "name": "Nhẫn May Mắn",
+    "description": "May mắn lắm mới tìm thấy nhẫn này",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 29,
+      "legendary": 11
+    },
+    "stat": [
+      "lck"
+    ]
+  },
+  "extreme_ring": {
+    "slot": "ring",
+    "name": "Nhẫn Cực Hạn",
+    "description": "Đeo nhẫn vào để tăng mạnh sự cảm giác",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 29,
+      "legendary": 11
+    },
+    "stat": [
+      "sen"
+    ]
+  },
+  "book": {
+    "slot": "weapon",
+    "name": "Sách Tri Thức",
+    "description": "Một quyển sách chứa năng lượng huyền bí.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 20,
+      "epic": 9,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "magic_atk",
+      "manasteal_percent"
+    ]
+  },
+  "beginner_codex": {
+    "slot": "weapon",
+    "name": "Sách Phép Nhập Môn",
+    "description": "Một cuốn sách cũ kỹ nhưng hữu dụng cho người mới học phép.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "common": 60,
+      "uncommon": 30,
+      "rare": 10
+    },
+    "locked_stats": [
+      "magic_atk",
+      "accuracy"
+    ]
+  },
+  "book_of_silence": {
+    "slot": "weapon",
+    "name": "Sách Câm Lặng",
+    "description": "Trang sách không có chữ, nhưng chứa sức mạnh ma thuật nguyên bản.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 50,
+      "legendary": 10
+    },
+    "locked_stats": [
+      "sen",
+      "int"
+    ]
+  },
+  "book_of_prophecy": {
+    "slot": "weapon",
+    "name": "Sách Tiên Tri",
+    "description": "Ghi chép những lời tiên tri cổ xưa giúp người dùng nhìn thấy tương lai.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "epic": 60,
+      "legendary": 40
+    },
+    "locked_stats": [
+      "sen",
+      "attack_count"
+    ]
+  },
+  "book_of_manaflow": {
+    "slot": "weapon",
+    "name": "Sách Lưu Chuyển Mana",
+    "description": "Tối ưu hóa quá trình hấp thụ và luân chuyển mana.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "uncommon": 50,
+      "rare": 30,
+      "epic": 20
+    },
+    "locked_stats": [
+      "accuracy",
+      "magic_pen"
+    ]
+  },
+  "book_of_heavenly_wrath": {
+    "slot": "weapon",
+    "name": "Sách Thịnh Nộ Thiên Giới",
+    "description": "Phóng thích những tia chớp thần thánh từ cõi cao.",
+    "attack_type": "magic",
+    "weapon_type": "book",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "sen",
+      "magic_pen",
+      "sen"
+    ]
+  },
+  "blade_of_divine_judgment": {
+    "slot": "weapon",
+    "name": "Kiếm Phán Xét Thần Linh",
+    "description": "Một thanh kiếm ánh vàng, mang theo quyền năng trừng phạt kẻ tội lỗi.",
+    "attack_type": "physical",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "phys_pen",
+      "phys_atk",
+      "accuracy"
+    ]
+  },
+  "bow_of_celestial_harmony": {
+    "slot": "weapon",
+    "name": "Cung Hòa Ca Thiên Giới",
+    "description": "Khi mỗi mũi tên rời dây, âm vang của thiên giới vọng lại.",
+    "attack_type": "magic",
+    "weapon_type": "bow",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "manasteal_percent",
+      "sen",
+      "int",
+      "attack_count"
+    ]
+  },
+  "spear_of_starlight": {
+    "slot": "weapon",
+    "name": "Thương Tinh Quang",
+    "description": "Đâm xuyên màn đêm bằng ánh sáng của muôn vàn vì sao.",
+    "attack_type": "physical",
+    "weapon_type": "spear",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "phys_atk",
+      "attack_count",
+      "phys_pen",
+      "dex"
+    ]
+  },
+  "shield_of_sacred_oath": {
+    "slot": "weapon",
+    "name": "Khiên Lời Thề Thánh",
+    "description": "Khiên của những hiệp sĩ đã thề bảo vệ ánh sáng bằng mọi giá.",
+    "attack_type": "magic",
+    "weapon_type": "shield",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_atk",
+      "sen",
+      "magic_def",
+      "max_hp"
+    ]
+  },
+  "dagger_of_moonlight_vengeance": {
+    "slot": "weapon",
+    "name": "Nguyệt Thù",
+    "description": "Nhát đâm từ bóng tối, được chiếu sáng bởi ánh trăng đầy oán hận.",
+    "attack_type": "physical",
+    "weapon_type": "dagger",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "attack_count",
+      "counter",
+      "accuracy",
+      "dex"
+    ]
+  },
+  "shadow_fang": {
+    "slot": "weapon",
+    "name": "Shadow Fang",
+    "description": "Thanh đoản đao ẩn trong bóng tối, cắt xuyên cả áo giáp.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "common": 30,
+      "uncommon": 30,
+      "rare": 40
+    },
+    "locked_stats": [
+      "dex",
+      "phys_atk"
+    ]
+  },
+  "blade": {
+    "slot": "weapon",
+    "name": "Blade",
+    "description": "Thanh đao sắc bén.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 30,
+      "epic": 30
+    },
+    "locked_stats": [
+      "attack_count",
+      "accuracy"
+    ]
+  },
+  "moonlight_slicer": {
+    "slot": "weapon",
+    "name": "Moonlight Slicer",
+    "description": "Lưỡi đao mỏng như ánh trăng, tỏa sáng trong đêm tối.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 30,
+      "epic": 30
+    },
+    "locked_stats": [
+      "accuracy",
+      "phys_atk"
+    ]
+  },
+  "crimson_wind": {
+    "slot": "weapon",
+    "name": "Crimson Wind",
+    "description": "Mỗi đường đao tạo nên một cơn gió đỏ rực, sắc lẹm như lửa.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "rare": 70,
+      "epic": 25,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "accuracy",
+      "attack_count",
+      "phys_pen"
+    ]
+  },
+  "ethereal_edge": {
+    "slot": "weapon",
+    "name": "Ethereal Edge",
+    "description": "Lưỡi đao gần như vô hình, nhẹ như sương mù và khó đoán định.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "rare": 49,
+      "epic": 50,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "lifesteal_percent",
+      "dex"
+    ]
+  },
+  "soulfang": {
+    "slot": "weapon",
+    "name": "Soulfang",
+    "description": "Được rèn từ linh hồn của chiến binh cổ xưa, mỗi nhát chém chứa đựng oán khí.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "epic": 99,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "dex",
+      "accuracy"
+    ]
+  },
+  "shadow_edge": {
+    "slot": "weapon",
+    "name": "Ảnh Ảnh Đao",
+    "description": "Lưỡi đao đen như bóng đêm, nhanh như cơn gió lướt.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "common": 30,
+      "uncommon": 30,
+      "rare": 25,
+      "epic": 10
+    },
+    "locked_stats": [
+      "vit",
+      "lifesteal_percent"
+    ]
+  },
+  "flowing_sabre": {
+    "slot": "weapon",
+    "name": "Lưu Thủy Đao",
+    "description": "Lưỡi đao uốn lượn, tấn công như nước chảy không ngừng.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "common": 20,
+      "uncommon": 30,
+      "rare": 30,
+      "epic": 15
+    },
+    "locked_stats": [
+      "vit",
+      "phys_atk"
+    ]
+  },
+  "heaven_cut": {
+    "slot": "weapon",
+    "name": "Thiên Trảm",
+    "description": "Đao pháp truyền thuyết, một nhát chém rẽ cả bầu trời.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "epic": 60,
+      "legendary": 40
+    },
+    "locked_stats": [
+      "counter",
+      "attack_count"
+    ]
+  },
+  "jade_saber": {
+    "slot": "weapon",
+    "name": "Ngọc Đao",
+    "description": "Lưỡi đao chế từ ngọc linh, nhẹ mà sắc bén vô song.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 35,
+      "epic": 20
+    },
+    "locked_stats": [
+      "counter",
+      "attack_count"
+    ]
+  },
+  "bloodfang_blade": {
+    "slot": "weapon",
+    "name": "Huyết Nha Đao",
+    "description": "Đao đỏ như máu, tỏa ra sát khí khủng khiếp.",
+    "attack_type": "physical",
+    "weapon_type": "blade",
+    "rarity_weights": {
+      "rare": 59,
+      "epic": 40,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "phys_pen",
+      "vit"
+    ]
+  },
+  "spiritwood_sword": {
+    "slot": "weapon",
+    "name": "Linh Mộc Kiếm",
+    "description": "Thanh kiếm làm từ cốt linh mộc cổ thụ, ẩn chứa khí tức ôn hòa.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 35,
+      "rare": 25
+    },
+    "locked_stats": [
+      "manasteal_percent",
+      "int"
+    ]
+  },
+  "moonmist_blade": {
+    "slot": "weapon",
+    "name": "Nguyệt Vụ Kiếm",
+    "description": "Kiếm mỏng như sương đêm, ánh bạc tỏa ra như trăng mờ.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "uncommon": 30,
+      "rare": 40,
+      "epic": 30
+    },
+    "locked_stats": [
+      "sen",
+      "magic_pen"
+    ]
+  },
+  "frostvein": {
+    "slot": "weapon",
+    "name": "Băng Mạch Kiếm",
+    "description": "Lưỡi kiếm lạnh giá như băng tuyết phương Bắc, khiến kẻ địch tê liệt.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 39,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "magic_pen",
+      "magic_atk"
+    ]
+  },
+  "voidsong": {
+    "slot": "weapon",
+    "name": "Hư Không Ca",
+    "description": "Khi múa kiếm, tiếng ngân vang khiến linh hồn đối thủ chao đảo.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "mana_regen",
+      "accuracy"
+    ]
+  },
+  "immortal_flare": {
+    "slot": "weapon",
+    "name": "Bất Diệt Diễm",
+    "description": "Kiếm hóa từ chân hỏa bất diệt của Thái Dương Tông, đốt cháy cả linh hồn.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "accuracy",
+      "sen",
+      "evasion",
+      "sen"
+    ]
+  },
+  "jade_light_sword": {
+    "slot": "weapon",
+    "name": "Ngọc Quang Kiếm",
+    "description": "Thanh kiếm phát sáng nhẹ như ánh ngọc, thích hợp với pháp tu sơ cấp.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "common": 30,
+      "uncommon": 40,
+      "rare": 30
+    },
+    "locked_stats": [
+      "accuracy",
+      "magic_atk"
+    ]
+  },
+  "mistheart_blade": {
+    "slot": "weapon",
+    "name": "Vụ Tâm Kiếm",
+    "description": "Tỏa ra làn sương mờ mê hoặc, kiếm khí gây rối tâm trí đối phương.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "uncommon": 30,
+      "rare": 40,
+      "epic": 30
+    },
+    "locked_stats": [
+      "attack_count",
+      "manasteal_percent"
+    ]
+  },
+  "celestial_ice": {
+    "slot": "weapon",
+    "name": "Thiên Băng Kiếm",
+    "description": "Tụ linh khí băng hàn từ trời cao, mỗi nhát kiếm mang theo băng hồn.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "rare": 50,
+      "epic": 40,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "attack_count",
+      "magic_pen"
+    ]
+  },
+  "willow_arc": {
+    "slot": "weapon",
+    "name": "Liễu Thần Cung",
+    "description": "Cung làm từ gỗ liễu cổ linh, bắn ra những mũi tên linh khí tinh tế.",
+    "attack_type": "magic",
+    "weapon_type": "bow",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 35,
+      "rare": 25
+    },
+    "locked_stats": [
+      "accuracy",
+      "sen"
+    ]
+  },
+  "phantomstring_bow": {
+    "slot": "weapon",
+    "name": "Ảo Tuyến Cung",
+    "description": "Dây cung làm từ linh tơ vô hình, mỗi mũi tên đều như ảo ảnh không thể tránh.",
+    "attack_type": "magic",
+    "weapon_type": "bow",
+    "rarity_weights": {
+      "uncommon": 30,
+      "rare": 50,
+      "epic": 20
+    },
+    "locked_stats": [
+      "magic_atk",
+      "attack_count"
+    ]
+  },
+  "starfall_rain": {
+    "slot": "weapon",
+    "name": "Tinh Vũ Cung",
+    "description": "Mỗi phát bắn rơi xuống như sao băng, gây nổ linh lực trên diện rộng.",
+    "attack_type": "magic",
+    "weapon_type": "bow",
+    "rarity_weights": {
+      "rare": 30,
+      "epic": 69,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "accuracy",
+      "attack_count"
+    ]
+  },
+  "celestial_bloodsword": {
+    "slot": "weapon",
+    "name": "Huyết Kiếm Thiên Không",
+    "description": "Thanh kiếm phép đỏ rực như máu, được sinh ra từ linh khí trời đất và thù hận vạn năm.",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_atk",
+      "mana_regen",
+      "attack_count",
+      "attack_count"
+    ]
+  },
+  "spear": {
+    "slot": "weapon",
+    "name": "Thiết Thương",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Thương sắt nặng nề, thích hợp cho đòn đánh mạnh mẽ.",
+    "rarity_weights": {
+      "common": 40,
+      "uncommon": 30,
+      "rare": 15,
+      "epic": 5
+    },
+    "locked_stats": [
+      "attack_count",
+      "str"
+    ]
+  },
+  "storm_fang": {
+    "slot": "weapon",
+    "name": "Nanh Bão",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Mũi thương sắc bén như gió lốc, gây thương tích sâu.",
+    "rarity_weights": {
+      "uncommon": 35,
+      "rare": 25,
+      "epic": 5
+    },
+    "locked_stats": [
+      "vit",
+      "str"
+    ]
+  },
+  "jade_spear": {
+    "slot": "weapon",
+    "name": "Ngọc Thương",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Thương làm từ ngọc cổ, toả ra khí chất huyền bí.",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "phys_pen",
+      "dex"
+    ]
+  },
+  "shadow_pike": {
+    "slot": "weapon",
+    "name": "Ảnh Thương",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Một cây thương nhẹ, tấn công nhanh và linh hoạt.",
+    "rarity_weights": {
+      "common": 25,
+      "uncommon": 35,
+      "rare": 25,
+      "epic": 5
+    },
+    "locked_stats": [
+      "dex",
+      "phys_pen"
+    ]
+  },
+  "bloodspike": {
+    "slot": "weapon",
+    "name": "Huyết Thích",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Mỗi đòn đánh đều có thể khiến kẻ thù chảy máu.",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 30,
+      "epic": 10
+    },
+    "locked_stats": [
+      "vit",
+      "lifesteal_percent"
+    ]
+  },
+  "dragon_helmet": {
+    "name": "Mũ Rồng Thiêng",
+    "description": "Chiếc mũ được khảm vảy rồng cổ đại, tỏa ra khí thế áp đảo.",
+    "slot": "helmet",
+    "type": "equip",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 30,
+      "legendary": 10
+    },
+    "set": "dragon",
+    "locked_stats": [
+      "evasion",
+      "mana_regen"
+    ]
+  },
+  "dragon_armor": {
+    "name": "Giáp Vảy Rồng",
+    "description": "Bộ giáp dày với lớp vảy rồng cứng như thép, bảo vệ tối đa.",
+    "slot": "armor",
+    "type": "equip",
+    "rarity_weights": {
+      "rare": 50,
+      "epic": 40,
+      "legendary": 10
+    },
+    "set": "dragon",
+    "locked_stats": [
+      "phys_def",
+      "magic_def",
+      "hp_regen"
+    ]
+  },
+  "dragon_glove": {
+    "name": "Găng Vuốt Rồng",
+    "description": "Găng tay mang hình dáng vuốt rồng, tăng sức mạnh và độ chính xác.",
+    "slot": "glove",
+    "type": "equip",
+    "rarity_weights": {
+      "rare": 70,
+      "epic": 25,
+      "legendary": 5
+    },
+    "set": "dragon",
+    "locked_stats": [
+      "dex",
+      "accuracy"
+    ]
+  },
+  "dragon_boots": {
+    "name": "Giày Vảy Rồng",
+    "description": "Đôi giày nhẹ nhưng chắc chắn từ vảy rồng, giúp di chuyển linh hoạt.",
+    "slot": "boots",
+    "type": "equip",
+    "rarity_weights": {
+      "rare": 65,
+      "epic": 30,
+      "legendary": 5
+    },
+    "set": "dragon",
+    "locked_stats": [
+      "evasion",
+      "speed"
+    ]
+  },
+  "chakram": {
+    "slot": "weapon",
+    "name": "Chakram",
+    "description": "Chiếc chakram cơ bản, dễ sử dụng, phù hợp với chiến đấu linh hoạt.",
+    "attack_type": "physical",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "common": 50,
+      "uncommon": 30,
+      "rare": 15,
+      "epic": 5
+    },
+    "locked_stats": [
+      "phys_atk",
+      "dex"
+    ]
+  },
+  "chakram_windblade": {
+    "slot": "weapon",
+    "name": "Lưỡi Gió",
+    "description": "Chakram bén như gió, tấn công nhanh, tạo sát thương liên tục.",
+    "attack_type": "physical",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 35,
+      "epic": 20,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "vit",
+      "lifesteal_percent"
+    ]
+  },
+  "chakram_shadowdance": {
+    "slot": "weapon",
+    "name": "Nhảy Bóng",
+    "description": "Vũ khí của những sát thủ bóng đêm, gây sát thương chí mạng cao.",
+    "attack_type": "physical",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "rare": 50,
+      "epic": 35,
+      "legendary": 2
+    },
+    "locked_stats": [
+      "dex",
+      "phys_pen"
+    ]
+  },
+  "chakram_stormring": {
+    "slot": "weapon",
+    "name": "Nhẫn Bão",
+    "description": "Chakram tạo ra cơn bão xoáy, gây sát thương diện rộng mạnh mẽ.",
+    "attack_type": "magic",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "rare": 40,
+      "epic": 45,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "magic_atk",
+      "attack_count"
+    ]
+  },
+  "chakram_soulpiercer": {
+    "slot": "weapon",
+    "name": "Xuyên Hồn",
+    "description": "Vũ khí phép thuật, có thể xuyên thủng lá chắn kẻ địch.",
+    "attack_type": "magic",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "magic_pen",
+      "mana_regen"
+    ]
+  },
+  "chakram_dragonfang": {
+    "slot": "weapon",
+    "name": "Nanh Rồng",
+    "description": "Chakram huyền thoại với sức mạnh rồng, sát thương khủng khiếp và hiệu ứng đốt cháy.",
+    "attack_type": "magic",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_atk",
+      "evasion",
+      "attack_count",
+      "int"
+    ]
+  },
+  "chakram_iron_disc": {
+    "slot": "weapon",
+    "name": "Đĩa Sắt",
+    "description": "Chakram làm từ sắt thường, bền bỉ và dễ sử dụng.",
+    "attack_type": "physical",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "common": 60,
+      "uncommon": 30,
+      "rare": 10
+    },
+    "locked_stats": [
+      "attack_count",
+      "counter"
+    ]
+  },
+  "chakram_silver_ring": {
+    "slot": "weapon",
+    "name": "Nhẫn Bạc",
+    "description": "Chakram bạc sáng, tăng sát thương chí mạng và độ chính xác.",
+    "attack_type": "physical",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "uncommon": 50,
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "lifesteal_percent",
+      "accuracy"
+    ]
+  },
+  "chakram_frost_blade": {
+    "slot": "weapon",
+    "name": "Lưỡi Băng",
+    "description": "Chakram lạnh giá.",
+    "attack_type": "magic",
+    "weapon_type": "chakram",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 40
+    },
+    "locked_stats": [
+      "magic_pen",
+      "sen"
+    ]
+  },
+  "rev_rusty": {
+    "slot": "weapon",
+    "name": "Súng Gỉ Sét",
+    "description": "Một khẩu súng lục cũ kỹ, đôi khi bị kẹt đạn.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "common": 60,
+      "uncommon": 30,
+      "rare": 10
+    },
+    "locked_stats": [
+      "attack_count",
+      "phys_pen"
+    ]
+  },
+  "rev_bandit": {
+    "slot": "weapon",
+    "name": "Tên Cướp",
+    "description": "Từng được dùng bởi lũ cướp, có sát thương khá ổn định.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "uncommon": 50,
+      "rare": 40,
+      "epic": 10
+    },
+    "locked_stats": [
+      "accuracy",
+      "lifesteal_percent"
+    ]
+  },
+  "rev_blacksteel": {
+    "slot": "weapon",
+    "name": "Thép Đen",
+    "description": "Một khẩu súng chế tác tốt, nòng súng bằng hợp kim đen.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 30,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "attack_count",
+      "accuracy"
+    ]
+  },
+  "revolver": {
+    "slot": "weapon",
+    "name": "Súng Côn",
+    "description": "Khẩu súng tiêu chuẩn dành cho thợ săn chuyên nghiệp.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "uncommon": 30,
+      "rare": 35,
+      "epic": 35
+    },
+    "locked_stats": [
+      "str",
+      "phys_atk"
+    ]
+  },
+  "rev_snakebite": {
+    "slot": "weapon",
+    "name": "Nọc Rắn",
+    "description": "Súng lục bắn nhanh với hiệu ứng độc, gây sát thương theo thời gian.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "rare": 50,
+      "epic": 40,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "phys_pen",
+      "str"
+    ]
+  },
+  "rev_hellfire": {
+    "slot": "weapon",
+    "name": "Lửa Địa Ngục",
+    "description": "Revolver đặc biệt gây cháy, gây thêm sát thương ma thuật.",
+    "attack_type": "magic",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "mana_regen",
+      "sen"
+    ]
+  },
+  "rev_phantom": {
+    "slot": "weapon",
+    "name": "Ảnh Kích",
+    "description": "Bắn ra đạn ảo gây sát thương phép và làm giảm né tránh.",
+    "attack_type": "magic",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "epic": 95,
+      "legendary": 5
+    },
+    "locked_stats": [
+      "manasteal_percent",
+      "magic_atk"
+    ]
+  },
+  "rev_twinfang": {
+    "slot": "weapon",
+    "name": "Song Nanh",
+    "description": "Revolver có khả năng bắn đôi, tăng sát thương bạo kích.",
+    "attack_type": "physical",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "epic": 100
+    },
+    "locked_stats": [
+      "dex",
+      "str"
+    ]
+  },
+  "rev_silverfang": {
+    "slot": "weapon",
+    "name": "Nanh Bạc",
+    "description": "Revolver huyền thoại dùng diệt ác quỷ, xuyên thủng phòng ngự phép.",
+    "attack_type": "magic",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_pen",
+      "int",
+      "accuracy"
+    ]
+  },
+  "rev_dragonsoul": {
+    "slot": "weapon",
+    "name": "Hồn Rồng",
+    "description": "Khẩu súng thần thoại chứa linh hồn rồng, bắn ra hỏa tiễn ma thuật.",
+    "attack_type": "magic",
+    "weapon_type": "revolver",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_atk",
+      "mana_regen",
+      "magic_pen",
+      "magic_pen"
+    ]
+  },
+  "archmage_hat": {
+    "name": "Mũ Trùm Cổ Ngữ",
+    "description": "Chiếc mũ từng được đội bởi pháp sư đầu tiên, khắc đầy cổ ngữ của sức mạnh nguyên tố.",
+    "slot": "helmet",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "archmage",
+    "locked_stats": [
+      "magic_def",
+      "sen",
+      "evasion"
+    ]
+  },
+  "archmage_robe": {
+    "name": "Pháp Bào U Linh",
+    "description": "Tấm áo choàng lấp lánh ánh tím, được dệt từ sợi bóng tối và ánh sáng tinh khiết.",
+    "slot": "armor",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "archmage",
+    "locked_stats": [
+      "sen",
+      "hp_regen",
+      "magic_def",
+      "max_hp"
+    ]
+  },
+  "archmage_glove": {
+    "name": "Găng Phép Vĩnh Cửu",
+    "description": "Găng tay chứa lõi ma thuật bất diệt, giúp kiểm soát năng lượng tinh linh với độ chính xác tuyệt đối.",
+    "slot": "glove",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "archmage",
+    "locked_stats": [
+      "accuracy",
+      "attack_count",
+      "int",
+      "int"
+    ]
+  },
+  "archmage_boots": {
+    "name": "Giày Bay Lượn",
+    "description": "Đôi giày nhẹ đến mức người dùng có thể lướt trên mặt đất như đang bay, phù hợp với pháp sư du hành.",
+    "slot": "boots",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "archmage",
+    "locked_stats": [
+      "speed",
+      "dex",
+      "evasion",
+      "int"
+    ]
+  },
+  "heaven_spear": {
+    "slot": "weapon",
+    "name": "Thiên Thương",
+    "weapon_type": "spear",
+    "attack_type": "physical",
+    "description": "Cây thương thần thoại từng được đúc tại đỉnh trời, hội tụ tinh hoa của cả bầu trời và sấm sét. Nó không thuộc về bất kỳ ai... chỉ chọn chủ nhân xứng đáng.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "phys_atk",
+      "attack_count",
+      "attack_count",
+      "str"
+    ]
+  },
+  "ruinknight_helmet": {
+    "name": "Mũ Hiệp Sĩ Tàn Tích",
+    "description": "Chiếc mũ sứt mẻ của một hiệp sĩ thất trận, vẫn tỏa ra hào quang chiến đấu.",
+    "slot": "helmet",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "ruinknight",
+    "locked_stats": [
+      "counter_resist",
+      "phys_def",
+      "vit",
+      "str"
+    ]
+  },
+  "ruinknight_armor": {
+    "name": "Giáp Hiệp Sĩ Tàn Tích",
+    "description": "Bộ giáp gỉ sét nhưng rắn chắc, đã từng bảo vệ một chiến binh không thể gục ngã.",
+    "slot": "armor",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "ruinknight",
+    "locked_stats": [
+      "max_hp",
+      "phys_def",
+      "counter",
+      "phys_def",
+      "str"
+    ]
+  },
+  "ruinknight_glove": {
+    "name": "Găng Hiệp Sĩ Tàn Tích",
+    "description": "Găng tay nặng trịch giúp tăng lực đánh và khả năng chịu đòn.",
+    "slot": "glove",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "ruinknight",
+    "locked_stats": [
+      "str",
+      "dex",
+      "str",
+      "lifesteal_percent"
+    ]
+  },
+  "ruinknight_boots": {
+    "name": "Giày Hiệp Sĩ Tàn Tích",
+    "description": "Đôi giày nặng nề nhưng ổn định, bước chân như đập tan sàn đất.",
+    "slot": "boots",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "ruinknight",
+    "locked_stats": [
+      "stamina",
+      "dex",
+      "dex"
+    ]
+  },
+  "spiritmaster_hat": {
+    "name": "Trán Bảo Linh Hạc",
+    "description": "Chiếc mũ nhẹ như hơi sương, từng thuộc về một tông chủ linh khí, hỗ trợ tập trung linh lực.",
+    "slot": "helmet",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "spiritmaster",
+    "locked_stats": [
+      "magic_def",
+      "mana_regen",
+      "sen"
+    ]
+  },
+  "spiritmaster_robe": {
+    "name": "Đạo Bào Linh Vân",
+    "description": "Áo choàng dệt từ mây linh, giúp cơ thể điều hòa khí tức và gia tăng khả năng hấp thụ linh lực.",
+    "slot": "armor",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "spiritmaster",
+    "locked_stats": [
+      "counter",
+      "vit",
+      "sen",
+      "evasion"
+    ]
+  },
+  "spiritmaster_glove": {
+    "name": "Thủ Hộ Pháp Ấn",
+    "description": "Găng tay khắc ấn pháp bảo vệ bản mệnh, giúp xuất chiêu mượt mà và mạnh mẽ hơn.",
+    "slot": "glove",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "spiritmaster",
+    "locked_stats": [
+      "mana",
+      "stamina_regen",
+      "sen",
+      "attack_count"
+    ]
+  },
+  "spiritmaster_boots": {
+    "name": "Hành Vân Bộ",
+    "description": "Giày nhẹ như khói sương, cho phép người mang di chuyển tựa như cưỡi gió đạp mây.",
+    "slot": "boots",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "spiritmaster",
+    "locked_stats": [
+      "speed",
+      "evasion",
+      "sen",
+      "magic_barrier"
+    ]
+  },
+  "heavenly_light_sword": {
+    "name": "Thiên Quang Kiếm",
+    "description": "Thanh kiếm luyện từ tinh hoa nhật nguyệt, mang trong mình linh vận của thiên đạo. Mỗi nhát chém như có thể rạch toạc thiên không.",
+    "slot": "weapon",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "unique_skill_id": "heavenly_sword_manifest",
+    "locked_stats": [
+      "magic_pen",
+      "mana_regen",
+      "sen",
+      "attack_count"
+    ]
+  },
+  "deathreaper_helmet": {
+    "name": "Mũ Trùm Tử Thần",
+    "description": "Chiếc mũ đen như màn đêm, tỏa ra khí tức tử vong khiến kẻ thù lạnh gáy.",
+    "slot": "helmet",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "deathreaper",
+    "locked_stats": [
+      "crit_rate",
+      "evasion",
+      "dex"
+    ]
+  },
+  "deathreaper_armor": {
+    "name": "Áo Choàng Tử Thần",
+    "description": "Áo choàng phấp phới như khói đen, giúp người mặc luồn lách như bóng ma.",
+    "slot": "armor",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "deathreaper",
+    "locked_stats": [
+      "evasion",
+      "lifesteal_percent",
+      "dex",
+      "speed"
+    ]
+  },
+  "deathreaper_glove": {
+    "name": "Găng Bóng Tối",
+    "description": "Găng tay mềm dẻo được thấm đẫm bóng tối, khiến đòn tấn công trở nên hiểm hóc hơn.",
+    "slot": "glove",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "deathreaper",
+    "locked_stats": [
+      "attack_count",
+      "crit_dmg",
+      "dex",
+      "str"
+    ]
+  },
+  "deathreaper_boots": {
+    "name": "Giày Tử Thần",
+    "description": "Giày nhẹ đến mức di chuyển không tạo tiếng động, để lại bóng đen lờ mờ sau mỗi bước chân.",
+    "slot": "boots",
+    "type": "equip",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "deathreaper",
+    "locked_stats": [
+      "speed",
+      "evasion",
+      "dex",
+      "crit_rate"
+    ]
+  },
+  "silent_dagger": {
+    "name": "Ảnh Đao Vô Thinh",
+    "description": "Thanh dao găm được tôi luyện từ bóng tối tinh khiết. Mỗi nhát đâm như xé toạc không gian mà không phát ra âm thanh.",
+    "slot": "weapon",
+    "weapon_type": "dagger",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "attack_count",
+      "crit_rate",
+      "evasion",
+      "dex"
+    ]
+  },
+  "eternal_staff": {
+    "slot": "weapon",
+    "name": "Trượng Vĩnh Hằng",
+    "description": "Pháp trượng được ngưng tụ từ tinh thể hư vô, phát ra sức mạnh bất diệt.",
+    "attack_type": "magic",
+    "weapon_type": "staff",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "magic_atk",
+      "mana_regen",
+      "attack_count",
+      "accuracy"
+    ]
+  },
+  "voidrobe_helmet": {
+    "slot": "helmet",
+    "name": "Mũ Hư Vô",
+    "description": "Chiếc mũ của kẻ thao túng hư không, giúp tăng cường phòng ngự phép.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "voidrobe",
+    "locked_stats": [
+      "magic_def",
+      "magic_def",
+      "sen",
+      "magic_barrier"
+    ]
+  },
+  "voidrobe_armor": {
+    "slot": "armor",
+    "name": "Áo Choàng Hư Vô",
+    "description": "Tấm áo tỏa ra làn khí đen huyền bí, như hấp thụ cả ánh sáng.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "voidrobe",
+    "locked_stats": [
+      "magic_def",
+      "magic_barrier",
+      "mana_regen",
+      "sen"
+    ]
+  },
+  "voidrobe_glove": {
+    "slot": "glove",
+    "name": "Găng Hư Vô",
+    "description": "Găng tay làm từ sợi bóng tối tinh khiết, hỗ trợ điều khiển phép thuật.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "voidrobe",
+    "locked_stats": [
+      "sen",
+      "magic_barrier",
+      "accuracy",
+      "magic_atk"
+    ]
+  },
+  "voidrobe_boots": {
+    "slot": "boots",
+    "name": "Giày Hư Vô",
+    "description": "Đôi giày bước đi không phát ra tiếng động, khiến bạn như tan vào không gian.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "voidrobe",
+    "locked_stats": [
+      "evasion",
+      "mana_regen",
+      "magic_barrier",
+      "speed"
+    ]
+  },
+  "moonlightdancer_helmet": {
+    "slot": "helmet",
+    "name": "Mặt Nạ Nguyệt Ảnh",
+    "description": "Chiếc mặt nạ mỏng như tơ, phản chiếu ánh trăng mờ ảo, giúp ẩn mình giữa đêm tối.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "moonlightdancer",
+    "locked_stats": [
+      "evasion",
+      "dex",
+      "crit_rate",
+      "sen"
+    ]
+  },
+  "moonlightdancer_armor": {
+    "slot": "armor",
+    "name": "Y Phục Dạ Vũ",
+    "description": "Trang phục mềm mại dành cho những vũ điệu chết chóc trong ánh trăng.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "moonlightdancer",
+    "locked_stats": [
+      "evasion",
+      "speed",
+      "dex",
+      "crit_dmg"
+    ]
+  },
+  "moonlightdancer_glove": {
+    "slot": "glove",
+    "name": "Găng Tay Bóng Trăng",
+    "description": "Mỗi cú vung tay như hòa lẫn với ánh sáng của trăng, ảo diệu và chí mạng.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "moonlightdancer",
+    "locked_stats": [
+      "attack_count",
+      "crit_dmg",
+      "dex",
+      "str",
+      "accuracy"
+    ]
+  },
+  "moonlightdancer_boots": {
+    "slot": "boots",
+    "name": "Giày Vũ Nguyệt",
+    "description": "Đôi giày nhẹ như không khí, giúp người mang nhảy múa không tiếng động giữa màn đêm.",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "set": "moonlightdancer",
+    "locked_stats": [
+      "evasion",
+      "speed",
+      "crit_rate",
+      "dex"
+    ]
+  },
+  "moonveil_chakram": {
+    "name": "Luân Nguyệt Ảnh",
+    "description": "Một chakram mỏng nhẹ như trăng lưỡi liềm, phản chiếu ánh sáng mờ ảo khi xoay. Vũ khí của những kẻ ra tay trong im lặng.",
+    "slot": "weapon",
+    "weapon_type": "chakram",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "attack_count",
+      "evasion",
+      "sen",
+      "phys_atk",
+      "dex",
+      "speed"
+    ]
+  },
+  "pendant_of_echoes": {
+    "slot": "weapon",
+    "name": "Dây Chuyền Vọng Âm",
+    "weapon_type": "pendant",
+    "description": "Cộng hưởng với linh hồn cổ xưa, tăng sát thương phép và khả năng hồi mana.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 85,
+      "legendary": 15
+    },
+    "locked_stats": [
+      "magic_atk",
+      "mana_regen"
+    ]
+  },
+  "twilight_prayer": {
+    "slot": "weapon",
+    "name": "Lời Nguyện Chạng Vạng",
+    "weapon_type": "pendant",
+    "description": "Tăng hồi máu và hồi phục từ kỹ năng hỗ trợ.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "rare": 70,
+      "epic": 30
+    },
+    "locked_stats": [
+      "hp_regen",
+      "magic_barrier"
+    ]
+  },
+  "chaos_eye": {
+    "slot": "weapon",
+    "name": "Mắt Hỗn Mang",
+    "weapon_type": "pendant",
+    "description": "Mở ra con mắt thứ ba, tăng cảm nhận và xuyên phép.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 90,
+      "legendary": 10
+    },
+    "locked_stats": [
+      "sen",
+      "magic_pen"
+    ]
+  },
+  "fatebind_chain": {
+    "slot": "weapon",
+    "name": "Dây Xích Định Mệnh",
+    "weapon_type": "pendant",
+    "description": "Liên kết với số phận, tăng độ chính xác và hiệu ứng xuyên kháng.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "rare": 60,
+      "epic": 40
+    },
+    "locked_stats": [
+      "accuracy",
+      "effect_pierce"
+    ]
+  },
+  "blessed_charm": {
+    "slot": "weapon",
+    "name": "Bùa May Phúc Lành",
+    "weapon_type": "pendant",
+    "description": "Được ban phước từ linh hồn tổ tiên, tăng may mắn và sức mạnh phép.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "uncommon": 40,
+      "rare": 50,
+      "epic": 10
+    },
+    "locked_stats": [
+      "lck",
+      "magic_atk"
+    ]
+  },
+  "suntear_amulet": {
+    "slot": "weapon",
+    "name": "Mặt Dây Nước Mắt Mặt Trời",
+    "weapon_type": "pendant",
+    "description": "Tăng sức chống chịu và khả năng tái sinh.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "rare": 80,
+      "epic": 20
+    },
+    "locked_stats": [
+      "max_hp",
+      "hp_regen"
+    ]
+  },
+  "silencer_token": {
+    "slot": "weapon",
+    "name": "Phù Hiệu Im Lặng",
+    "weapon_type": "pendant",
+    "description": "Kẻ đeo nó trở nên khó bị phát hiện và phản kháng hiệu quả.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "uncommon": 50,
+      "rare": 50
+    },
+    "locked_stats": [
+      "evasion",
+      "counter_resist"
+    ]
+  },
+  "voidpendant": {
+    "slot": "weapon",
+    "name": "Dây Chuyền Hư Vô",
+    "weapon_type": "pendant",
+    "description": "Rút lấy năng lượng từ khoảng không, tăng hút mana và kháng phép.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 70,
+      "legendary": 30
+    },
+    "locked_stats": [
+      "manasteal_percent",
+      "magic_def"
+    ]
+  },
+  "ancient_oath": {
+    "slot": "weapon",
+    "name": "Lời Thệ Cổ Đại",
+    "weapon_type": "pendant",
+    "description": "Tín vật của một giáo phái lãng quên, tăng sức mạnh tinh thần và hồi mana.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 80,
+      "legendary": 20
+    },
+    "locked_stats": [
+      "int",
+      "mana_regen"
+    ]
+  },
+  "seer_orb": {
+    "slot": "weapon",
+    "name": "Ngọc Tiên Tri",
+    "weapon_type": "pendant",
+    "description": "Của hồi môn của các tiên tri cổ, tăng khả năng cảm nhận và kháng hiệu ứng.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "rare": 65,
+      "epic": 35
+    },
+    "locked_stats": [
+      "sen",
+      "effect_pierce"
+    ]
+  },
+  "pendant": {
+    "slot": "weapon",
+    "name": "Dây Chuyền",
+    "weapon_type": "pendant",
+    "description": "Chiếc dây chuyền mang sức mạnh thần thánh nhỏ nhoi.",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "common": 24,
+      "uncommon": 30,
+      "rare": 30,
+      "epic": 15,
+      "legendary": 1
+    },
+    "locked_stats": [
+      "sen",
+      "mana_regen",
+      "int"
+    ]
+  },
+  "pendant_sainttear": {
+    "slot": "weapon",
+    "name": "Nước Mắt Thánh Nữ",
+    "weapon_type": "pendant",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "description": "Tương truyền khi Thánh Nữ cuối cùng hy sinh để bảo vệ giáo phái khỏi sự diệt vong, một giọt nước mắt của bà hóa thành viên pha lê này. Người đeo cảm nhận được lòng vị tha và ánh sáng dẫn lối.",
+    "locked_stats": [
+      "faith",
+      "magic_def",
+      "magic_barrier",
+      "sen",
+      "sen"
+    ]
+  },
+  "pendant_soulbell": {
+    "slot": "weapon",
+    "name": "Chuông Hồn Thiêng",
+    "weapon_type": "pendant",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 50,
+      "legendary": 50
+    },
+    "description": "Một vật linh thiêng từng được sử dụng để dẫn dắt các linh hồn lạc lối đến cõi bình yên. Âm vang của nó dội vào tim người đeo, khiến đức tin không thể lung lay.",
+    "locked_stats": [
+      "faith",
+      "mana",
+      "magic_def"
+    ]
+  },
+  "pendant_ashes": {
+    "slot": "weapon",
+    "name": "Tro Tàn Của Đức Tin",
+    "weapon_type": "pendant",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "description": "Từ tro cốt của một vị giáo hoàng đã thiêu rụi bản thân để phong ấn Ma Vương, chiếc dây chuyền này mang theo hơi ấm linh hồn và niềm tin bất diệt.",
+    "locked_stats": [
+      "faith",
+      "magic_power",
+      "vit",
+      "sen",
+      "attack_count"
+    ]
+  },
+  "pendant_omen": {
+    "slot": "weapon",
+    "name": "Điềm Thánh Cổ Xưa",
+    "weapon_type": "pendant",
+    "attack_type": "magic",
+    "rarity_weights": {
+      "epic": 30,
+      "legendary": 70
+    },
+    "description": "Một cổ vật từ thời đại thần linh, từng được ghi trong kinh thư cấm. Người đeo có thể nghe thấy lời thì thầm của các đấng tối cao, khơi dậy đức tin sâu thẳm.",
+    "locked_stats": [
+      "faith",
+      "int",
+      "magic_pen"
+    ]
+  },
+  "phantom_crossbow": {
+    "slot": "weapon",
+    "name": "Nỏ Huyền Ảnh",
+    "weapon_type": "crossbow",
+    "description": "Nỏ bắn ra tia nỏ xuyên qua thực tại, tạo ra ảo ảnh tấn công kẻ địch.",
+    "attack_type": "physical",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "unique_skill_id": "fading_move",
+    "locked_stats": [
+      "evasion",
+      "attack_count",
+      "accuracy",
+      "attack_count"
+    ]
+  },
+  "nightmare_doomblade": {
+    "name": "Ma Kiếm Ác Mộng",
+    "description": "Thanh kiếm trỗi dậy từ vực sâu vô minh, rỉ máu và thì thầm những tiếng gào thét của linh hồn bị nguyền rủa. Mỗi nhát chém gieo rắc sự điên loạn và hủy diệt.",
+    "slot": "weapon",
+    "attack_type": "magic",
+    "weapon_type": "sword",
+    "rarity_weights": {
+      "legendary": 100
+    },
+    "locked_stats": [
+      "mana_regen",
+      "effect_pierce",
+      "effect_pierce",
+      "accuracy",
+      "sen"
+    ],
+    "unique_skill_id": "nightmare_destruction"
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "purple_eyed_slime",
+    "name": "Slime Mắt Tím",
+    "class": "Sage",
+    "desc": "Một sinh vật nhầy nhớt kỳ lạ, dường như rất thông minh.",
+    "unique_skill_id": "mystic_blast",
+    "damage_scale": 2.9,
+    "attack_count": 2
+  },
+  {
+    "id": "graveyard_hound",
+    "name": "Chó Gác Mộ",
+    "class": "Guardian",
+    "desc": "Trung thành, lặng lẽ, và không bao giờ rời mộ chủ.",
+    "unique_skill_id": "guardian_roar",
+    "damage_scale": 2.0,
+    "attack_count": 3
+  },
+  {
+    "id": "dark_fairy",
+    "name": "Tinh Linh Bóng Tối",
+    "class": "Sage",
+    "desc": "Tinh linh sống trong màn đêm, sở hữu tri thức cổ xưa.",
+    "unique_skill_id": "arcane_surge",
+    "damage_scale": 3.05,
+    "attack_count": 2
+  },
+  {
+    "id": "one_eyed_raven",
+    "name": "Quạ Một Mắt",
+    "class": "Striker",
+    "desc": "Một con quạ từng nhìn thấy tận cùng của thế giới.",
+    "unique_skill_id": "quick_slash",
+    "damage_scale": 1.6,
+    "attack_count": 4
+  },
+  {
+    "id": "cracked_golem",
+    "name": "Golem Đá Vỡ",
+    "class": "Guardian",
+    "desc": "Một golem cũ kỹ, nhưng bền bỉ và đáng tin cậy.",
+    "unique_skill_id": "spirit_barrier",
+    "damage_scale": 1.8,
+    "attack_count": 3
+  },
+  {
+    "id": "soul_butterfly",
+    "name": "Bướm Linh Hồn",
+    "class": "Sage",
+    "desc": "Bay lượn trong giấc mơ, mang theo linh hồn bị lãng quên.",
+    "unique_skill_id": "soul_fang",
+    "damage_scale": 2.96,
+    "attack_count": 2
+  },
+  {
+    "id": "trickster_ghost",
+    "name": "Hồn Ma Tinh Quái",
+    "class": "Striker",
+    "desc": "Luôn cười khúc khích, trốn trong bóng tối.",
+    "unique_skill_id": "shadow_pounce",
+    "damage_scale": 1.6,
+    "attack_count": 4
+  },
+  {
+    "id": "hellcat",
+    "name": "Mèo Địa Ngục",
+    "class": "Striker",
+    "desc": "Mắt đỏ rực, móng vuốt bén nhọn, và tốc độ khó tin.",
+    "unique_skill_id": "feral_strike",
+    "damage_scale": 1.54,
+    "attack_count": 4
+  },
+  {
+    "id": "broken_blade_knight",
+    "name": "Hiệp Sĩ Gãy Kiếm",
+    "class": "Guardian",
+    "desc": "Từng là một anh hùng, giờ phục vụ dưới hình hài bóng tối.",
+    "unique_skill_id": "last_bite",
+    "damage_scale": 1.92,
+    "attack_count": 3
+  },
+  {
+    "id": "ancient_arcane_spirit",
+    "name": "Pháp Linh Cổ Đại",
+    "class": "Sage",
+    "desc": "Một tinh linh vĩnh hằng, mang theo tri thức hàng thiên niên kỷ.",
+    "unique_skill_id": "howl_of_war",
+    "damage_scale": 3.1,
+    "attack_count": 2
+  },
+  {
+    "id": "mind_watcher",
+    "name": "Kẻ Dò Tâm Trí",
+    "class": "Sensate",
+    "desc": "Một sinh vật đến từ chiều không gian khác, có thể nghe được suy nghĩ.",
+    "unique_skill_id": "psi_wave",
+    "damage_scale": 2.7,
+    "attack_count": 2
+  },
+  {
+    "id": "aether_cat",
+    "name": "Mèo Hư Không",
+    "class": "Sensate",
+    "desc": "Lặng lẽ bước qua màn sương, nó cảm nhận mọi chuyển động vô hình.",
+    "unique_skill_id": "ghost_step",
+    "damage_scale": 2.82,
+    "attack_count": 2
+  },
+  {
+    "id": "whispering_skull",
+    "name": "Đầu Lâu Thì Thầm",
+    "class": "Sensate",
+    "desc": "Luôn thì thầm điều gì đó bằng thứ ngôn ngữ không ai hiểu.",
+    "unique_skill_id": "soul_scream",
+    "damage_scale": 2.83,
+    "attack_count": 2
+  },
+  {
+    "id": "moonlight_witch",
+    "name": "Phù Thủy Ánh Trăng",
+    "class": "Sage",
+    "desc": "Đúng như tên gọi ánh trăng, phép thuật của cô ấy trông rất đẹp.",
+    "unique_skill_id": "moonlight_barrier",
+    "damage_scale": 3.1,
+    "attack_count": 2
+  },
+  {
+    "id": "robert_maid",
+    "name": "Nữ Bộc Robert",
+    "class": "Guardian",
+    "desc": "Cô ấy là một hầu nữ làm việc rất chăm chỉ, nhưng có vẻ rất thích đánh nhau.",
+    "unique_skill_id": "robert_smash",
+    "damage_scale": 0.58,
+    "attack_count": 6
+  },
+  {
+    "id": "forest_pixie",
+    "name": "Rừng Tinh Linh",
+    "class": "Sensate",
+    "desc": "Tinh linh bé nhỏ cầu nguyện cho mọi điều tốt đẹp luôn diễn ra với bạn.",
+    "unique_skill_id": "forest_blessing",
+    "damage_scale": 2.55,
+    "attack_count": 2
+  }
+]

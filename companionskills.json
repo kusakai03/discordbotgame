@@ -1,0 +1,199 @@
+{
+  "brutal_cleave": {
+    "name": "Cú Chém Tàn Bạo",
+    "desc": "Chém ngang tàn bạo, gây 250% sát thương vật lý và giảm phòng thủ vật lý.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 2.5,
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": -400,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 36000
+  },
+  "arcane_wave": {
+    "name": "Sóng Ma Thuật",
+    "desc": "Phóng làn sóng ma pháp, gây 220% sát thương phép và giảm kháng phép.",
+    "type": "magic",
+    "mana_cost": 320,
+    "scale": 2.2,
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -500,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "price": 34000
+  },
+  "vital_shield": {
+    "name": "Khiên Sinh Lực",
+    "desc": "Tăng máu tối đa và kháng phép trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 220,
+    "support": [
+      {
+        "stat": "max_hp",
+        "amount": 5000,
+        "is_percent": 0,
+        "duration": 3
+      },
+      {
+        "stat": "magic_barrier",
+        "amount": 1500,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "price": 33000
+  },
+  "precision_stab": {
+    "name": "Đâm Chính Xác",
+    "desc": "Đâm chính xác vào điểm yếu, tăng sát thương chí mạng và độ chính xác.",
+    "type": "phys",
+    "stamina_cost": 60,
+    "scale": 1.8,
+    "support": [
+      {
+        "stat": "crit_dmg",
+        "amount": 1,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "accuracy",
+        "amount": 150,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 31500
+  },
+  "mana_infusion": {
+    "name": "Truyền Ma Năng",
+    "desc": "Truyền năng lượng, hồi mana và tăng hiệu quả xuyên phép.",
+    "type": "support",
+    "mana_cost": 0,
+    "support": [
+      {
+        "stat": "mana",
+        "amount": 300,
+        "is_percent": 0,
+        "duration": 0
+      },
+      {
+        "stat": "magic_pen",
+        "amount": 500,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "price": 29000
+  },
+  "phantom_dance": {
+    "name": "Vũ Điệu Bóng Ma",
+    "desc": "Chuyển động như bóng ma, tăng tốc độ và né tránh.",
+    "type": "support",
+    "stamina_cost": 60,
+    "support": [
+      {
+        "stat": "speed",
+        "amount": 150,
+        "is_percent": 0,
+        "duration": 3
+      },
+      {
+        "stat": "evasion",
+        "amount": 200,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "price": 30000
+  },
+  "crushing_arrow": {
+    "name": "Mũi Tên Xuyên Phá",
+    "desc": "Bắn mũi tên xuyên giáp, gây 200% sát thương vật lý và tăng xuyên giáp.",
+    "type": "phys",
+    "stamina_cost": 70,
+    "scale": 2.0,
+    "support": [
+      {
+        "stat": "phys_pen",
+        "amount": 900,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 32500
+  },
+  "spellbreak_field": {
+    "name": "Trường Cấm Phép",
+    "desc": "Tạo vùng cấm ma, giảm kháng phép và hiệu ứng kháng của kẻ địch.",
+    "type": "magic",
+    "mana_cost": 950,
+    "scale": 1.0,
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -1200,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "effect_res",
+        "amount": -100,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 34000
+  },
+  "counter_stance": {
+    "name": "Thế Phản Đòn",
+    "desc": "Tăng phản đòn và kháng phản đòn trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 170,
+    "support": [
+      {
+        "stat": "counter",
+        "amount": 700,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "counter_resist",
+        "amount": 500,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 31000
+  },
+  "energy_surge": {
+    "name": "Dòng Năng Lượng",
+    "desc": "Kích hoạt sức mạnh bên trong, tăng cả công vật lý và phép trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 200,
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 500,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 500,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "price": 35000
+  }
+}

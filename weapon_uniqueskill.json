@@ -1,0 +1,74 @@
+{
+    "fading_move": {
+        "name": "Bước Đi Ẩn Mình",
+        "desc": "Di chuyển nhẹ nhàng, tạo ảo ảnh và tăng số lần tấn công.",
+        "type": "support",
+        "stamina_cost": 130,
+        "weapon_type": "crossbow",
+        "support": [
+            {
+                "stat": "illusion",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+            },
+            {
+                "stat": "attack_count",
+                "amount": 3,
+                "is_percent": false,
+                "duration": 3
+            }
+        ]
+    },
+    "heavenly_sword_manifest": {
+        "name": "Thiên Kiếm Hiển Thánh",
+        "desc": "Vận chuyển chân khí, khiến thanh kiếm hóa hình thần linh, giáng xuống mặt đất, đảo lộn thiên địa.",
+        "type": "magic",
+        "mana_cost": 2190,
+        "weapon_type": "sword",
+        "scale": 2.0,
+        "aoe": true,
+        "support": [
+            {
+                "stat": "accuracy",
+                "amount": 5000,
+                "is_percent": false,
+                "duration": 1
+            },
+            {
+                "stat": "attack_count",
+                "amount": 3,
+                "is_percent": false,
+                "duration": 1
+            }
+        ]
+    },
+    "nightmare_destruction": {
+        "name": "Ác Mộng Phá Diệt",
+        "desc": "Giải phóng tà niệm từ Ma Kiếm, gây bùng nổ sát thương phép lên tất cả kẻ địch. Địch nhân trúng chiêu rơi vào trạng thái hoảng loạn, mất kiểm soát bản thân.",
+        "type": "magic",
+        "mana_cost": 2220,
+        "weapon_type": "sword",
+        "scale": 1.2,
+        "debuff": [
+            {
+                "stat": "silence",
+                "amount": 1,
+                "is_percent": false,
+                "duration": 3
+            },
+            {
+                "stat": "effect_res",
+                "amount": -50,
+                "is_percent": false,
+                "duration": 2
+            },
+            {
+                "stat": "hp",
+                "amount": -5,
+                "is_percent": true,
+                "duration": 3
+            }
+        ]
+    }
+}

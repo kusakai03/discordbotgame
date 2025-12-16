@@ -1,0 +1,133 @@
+{
+    "appraisal": {
+        "name": "Cuộn Giám Định",
+        "desc": "Kích hoạt thuộc tính ẩn giấu trong trang bị.",
+        "price": 5,
+        "type": "scroll",
+        "effect": "scroll",
+        "amount": 1
+    },
+    "enchant_scroll": {
+        "name": "Vé Cường Hóa",
+        "desc": "Tăng xác suất thành công cường hóa.",
+        "price": 5,
+        "type": "consumable",
+        "effect": "enchant",
+        "amount": 1
+    },
+    "training_companion": {
+        "name": "Vé Huấn Luyện Đồng Hành",
+        "desc": "Khi dùng cho đồng hành đang ra trận, tăng 200000 xp cho đồng hành.",
+        "price": 30,
+        "type": "scroll",
+        "effect": "training_companion",
+        "amount": 1
+    },
+    "summon_scroll_90": {
+        "name": "Cuộn Triệu Hồi Boss Lv. 90",
+        "desc": "Triệu hồi boss cấp 90 cho tổ đội hiện tại.",
+        "price": 300,
+        "type": "scroll",
+        "effect": "summon_boss_90",
+        "level": 90
+    },
+    "summon_scroll_120": {
+        "name": "Cuộn Triệu Hồi Boss Lv. 120",
+        "desc": "Triệu hồi boss cấp 120 cho tổ đội hiện tại.",
+        "price": 400,
+        "type": "scroll",
+        "effect": "summon_boss_120",
+        "level": 120
+    },
+    "dragon_helmet": {
+        "type": "equip",
+        "slot": "helmet",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "str": 230
+        }
+    },
+    "dragon_armor": {
+        "type": "equip",
+        "slot": "armor",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "str": 230
+        }
+    },
+    "dragon_glove": {
+        "type": "equip",
+        "slot": "glove",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "str": 230
+        }
+    },
+    "dragon_boots": {
+        "type": "equip",
+        "slot": "boots",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "str": 230
+        }
+    },
+    "archmage_hat": {
+        "type": "equip",
+        "slot": "helmet",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "int": 230
+        }
+    },
+    "archmage_robe": {
+        "type": "equip",
+        "slot": "armor",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "int": 230
+        }
+    },
+    "archmage_glove": {
+        "type": "equip",
+        "slot": "glove",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "int": 230
+        }
+    },
+    "archmage_boots": {
+        "type": "equip",
+        "slot": "boots",
+        "price": 1240,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "int": 230
+        }
+    },
+    "heaven_spear": {
+        "type": "equip",
+        "slot": "weapon",
+        "price": 1870,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "str": 120,
+            "dex": 110
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "123456789012345678": {
+    "boss_channel_id": 987654321098765432,
+    "ultimate_boss_channel_id": 987654321012345678
+  },
+  "1388924007180669008": {
+    "boss_channel_id": 1389235744240832604,
+    "ultimate_boss_channel_id": 1391176536673095771,
+    "boss_thread_id": 1393960898825027695,
+    "ultimate_boss_thread_id": 1393960898825027695
+  },
+  "924189706483277844": {
+    "boss_channel_id": 1386552884014874674,
+    "ultimate_boss_channel_id": 1318575917249069096,
+    "boss_thread_id": 1394174665336815686,
+    "ultimate_boss_thread_id": 1394175421129429012
+  }
+}

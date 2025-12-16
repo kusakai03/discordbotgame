@@ -1,0 +1,98 @@
+{
+    "levels": {
+        "10": [
+            {
+                "item_id": "gold",
+                "amount": 50000
+            },
+            {
+                "item_id": "gem",
+                "amount": 5
+            }
+        ],
+        "20": [
+            {
+                "item_id": "gold",
+                "amount": 50000
+            },
+            {
+                "item_id": "gem",
+                "amount": 10
+            },
+            {
+                "item_id": "appraisal",
+                "amount": 5
+            }
+        ],
+        "40": [
+            {
+                "item_id": "gem",
+                "amount": 50
+            },
+            {
+                "item_id": "training_companion",
+                "amount": 2
+            },
+            {
+                "item_id": "appraisal",
+                "amount": 12
+            }
+        ],
+        "60": [
+            {
+                "item_id": "gem",
+                "amount": 100
+            },
+            {
+                "item_id": "gold",
+                "amount": 2000000
+            },
+            {
+                "item_id": "training_companion",
+                "amount": 4
+            },
+            {
+                "item_id": "training_class",
+                "amount": 4
+            },
+            {
+                "item_id": "appraisal",
+                "amount": 20
+            },
+            {
+                "item_id": "enchant_scroll",
+                "amount": 15
+            }
+        ],
+        "90": [
+            {
+                "item_id": "gem",
+                "amount": 400
+            },
+            {
+                "item_id": "training_companion",
+                "amount": 8
+            },
+            {
+                "item_id": "training_class",
+                "amount": 8
+            },
+            {
+                "item_id": "appraisal",
+                "amount": 30
+            },
+            {
+                "item_id": "enchant_scroll",
+                "amount": 30
+            },
+            {
+                "item_id": "lost_soul",
+                "amount": 30
+            },
+            {
+                "item_id": "weapon_box",
+                "amount": 30
+            }
+        ]
+    }
+}

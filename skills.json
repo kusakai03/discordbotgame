@@ -1,0 +1,1523 @@
+{
+  "power_strike": {
+    "name": "Cường Kích",
+    "desc": "Gây 100% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 15,
+    "scale": 1.0,
+    "weapon_type": "any",
+    "price": 50
+  },
+  "fireball": {
+    "name": "Hỏa Cầu",
+    "desc": "Gây 120% sát thương phép.",
+    "type": "magic",
+    "mana_cost": 15,
+    "scale": 1.2,
+    "weapon_type": "any",
+    "price": 60
+  },
+  "heal": {
+    "name": "Trị Liệu",
+    "desc": "Hồi 30% HP tối đa.",
+    "type": "support",
+    "mana_cost": 12,
+    "support": [
+      {
+        "stat": "hp",
+        "amount": 30,
+        "is_percent": 1,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "any",
+    "price": 40
+  },
+  "shield_bash": {
+    "name": "Khiên Kích",
+    "desc": "Gây 200% sát thương vật lý và làm choáng.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 2.0,
+    "weapon_type": "shield",
+    "debuff": [
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "price": 18000
+  },
+  "meditation": {
+    "name": "Tịnh Tâm",
+    "desc": "Hồi 1000 mana.",
+    "type": "support",
+    "mana_cost": 0,
+    "support": [
+      {
+        "stat": "mana",
+        "amount": 1000,
+        "is_percent": 0,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "any",
+    "price": 30
+  },
+  "piercing_thrust": {
+    "name": "Xuyên Tâm Kích",
+    "desc": "Đâm sâu vào kẻ địch, gây 190% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 70,
+    "scale": 1.9,
+    "weapon_type": "spear",
+    "price": 24000
+  },
+  "quick_stab": {
+    "name": "Đâm Nhanh",
+    "desc": "Tấn công chớp nhoáng gây 150% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 15,
+    "scale": 1.5,
+    "weapon_type": "dagger",
+    "price": 18000
+  },
+  "ice_spike": {
+    "name": "Gai Băng",
+    "desc": "Triệu hồi gai băng gây 190% sát thương phép.",
+    "type": "magic",
+    "mana_cost": 240,
+    "scale": 1.9,
+    "weapon_type": "staff",
+    "price": 18500
+  },
+  "lightning_bolt": {
+    "name": "Lôi Kích",
+    "desc": "Tạo ra tia sét đánh vào kẻ thù, gây 200% sát thương phép.",
+    "type": "magic",
+    "mana_cost": 300,
+    "scale": 2.0,
+    "weapon_type": "staff",
+    "price": 21000
+  },
+  "focus": {
+    "name": "Tâm Nhãn",
+    "desc": "Tập trung tinh thần, tăng chính xác trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 100,
+    "support": [
+      {
+        "stat": "accuracy",
+        "amount": 400,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "any",
+    "price": 14000
+  },
+  "iron_skin": {
+    "name": "Giáp Sắt",
+    "desc": "Làm cứng da, tăng phòng thủ trong 4 lượt.",
+    "type": "support",
+    "mana_cost": 220,
+    "support": [
+      {
+        "stat": "phys_def",
+        "amount": 400,
+        "is_percent": 1,
+        "duration": 4
+      },
+      {
+        "stat": "magic_def",
+        "amount": 400,
+        "is_percent": 1,
+        "duration": 4
+      }
+    ],
+    "weapon_type": "any",
+    "price": 13200
+  },
+  "blessing": {
+    "name": "Thần Phúc",
+    "desc": "Ban phước giúp tăng sát thương phép và vật lý trong 4 lượt.",
+    "type": "support",
+    "mana_cost": 350,
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 550,
+        "is_percent": 0,
+        "duration": 4
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 550,
+        "is_percent": 0,
+        "duration": 4
+      }
+    ],
+    "weapon_type": "any",
+    "price": 15000
+  },
+  "quick_step": {
+    "name": "Ảnh Bộ",
+    "desc": "Tăng tốc độ và né tránh trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 80,
+    "support": [
+      {
+        "stat": "speed",
+        "amount": 150,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "evasion",
+        "amount": 320,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "weapon_type": "dagger",
+    "price": 7000
+  },
+  "guardian_shield": {
+    "name": "Khiên Hộ Vệ",
+    "desc": "Tăng phòng thủ và kháng phản kích trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 150,
+    "support": [
+      {
+        "stat": "phys_def",
+        "amount": 750,
+        "is_percent": 0,
+        "duration": 3
+      },
+      {
+        "stat": "counter_resist",
+        "amount": 10000,
+        "is_percent": 0,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "shield",
+    "price": 9000
+  },
+  "cleaving_strike": {
+    "name": "Trảm Kích",
+    "desc": "Vung đại kiếm chém mạnh, gây 170% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 80,
+    "scale": 1.7,
+    "weapon_type": "greatsword",
+    "price": 14000
+  },
+  "shadow_slash": {
+    "name": "Ảnh Trảm",
+    "desc": "Tấn công từ trong bóng tối, gây 140% sát thương vật lý và tăng né tránh.",
+    "type": "phys",
+    "stamina_cost": 30,
+    "scale": 1.4,
+    "support": [
+      {
+        "stat": "evasion",
+        "amount": 350,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "weapon_type": "dagger",
+    "price": 13050
+  },
+  "arcane_bolt": {
+    "name": "Pháp Tiễn",
+    "desc": "Phóng tia phép mạnh mẽ, gây 210% sát thương phép.",
+    "type": "magic",
+    "mana_cost": 620,
+    "scale": 2.1,
+    "weapon_type": "staff",
+    "price": 29000
+  },
+  "crushing_blow": {
+    "name": "Lực Trảm",
+    "desc": "Dùng kiếm đập mạnh vào đối thủ, gây 170% sát thương vật lý đồng thời tăng lực tấn công trong 4 lượt.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 1.7,
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 500,
+        "is_percent": 0,
+        "duration": 4
+      }
+    ],
+    "weapon_type": "greatsword",
+    "price": 32000
+  },
+  "sword_dance": {
+    "name": "Kiếm Vũ",
+    "desc": "Múa kiếm liên hoàn, gây sát thương vật lý 4 lần và tăng tốc độ trong 2 lượt.",
+    "type": "phys",
+    "stamina_cost": 85,
+    "scale": 0.7,
+    "support": [
+      {
+        "stat": "speed",
+        "amount": 100,
+        "is_percent": 0,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 4,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "sword",
+    "price": 15000
+  },
+  "explosive_bolt": {
+    "name": "Nổ Tiễn",
+    "desc": "Bắn mũi tên nổ gây 140% sát thương.",
+    "type": "phys",
+    "stamina_cost": 80,
+    "scale": 1.4,
+    "weapon_type": "crossbow",
+    "price": 18000
+  },
+  "multi_shot": {
+    "name": "Liên Tiễn",
+    "desc": "Bắn liên tiếp 3 mũi tên, mỗi mũi gây 70% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 70,
+    "support": [
+      {
+        "stat": "attack_count",
+        "amount": 3,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "scale": 0.7,
+    "weapon_type": "bow",
+    "price": 20000
+  },
+  "decimate": {
+    "name": "Trảm Phá Giáp",
+    "desc": "Vung rìu mạnh mẽ, gây 160% sát thương vật lý và giảm phòng thủ đối thủ.",
+    "type": "phys",
+    "stamina_cost": 120,
+    "scale": 1.6,
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": 1000,
+        "is_percent": 1,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "axe",
+    "price": 24000
+  },
+  "battle_focus": {
+    "name": "Chiến Ý ",
+    "desc": "Tăng sát thương vật lý và tốc độ trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 240,
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 1000,
+        "is_percent": 1,
+        "duration": 2
+      },
+      {
+        "stat": "speed",
+        "amount": 100,
+        "is_percent": 0,
+        "duration": 2
+      }
+    ],
+    "weapon_type": "any",
+    "price": 12000
+  },
+  "healing_light": {
+    "name": "Quang Trị Liệu",
+    "desc": "Hồi máu cho một mục tiêu đồng minh.",
+    "type": "support",
+    "mana_cost": 100,
+    "support": [
+      {
+        "stat": "hp",
+        "amount": 5000,
+        "is_percent": false,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "book",
+    "has_target": true,
+    "price": 6000
+  },
+  "arcane_surge": {
+    "name": "Pháp Lực Dâng Trào",
+    "desc": "Tăng mạnh sức mạnh phép cho một mục tiêu trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 320,
+    "support": [
+      {
+        "stat": "magic_atk",
+        "amount": 900,
+        "is_percent": true,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "book",
+    "has_target": true,
+    "price": 8500
+  },
+  "divine_barrier": {
+    "name": "Thần Thuẫn",
+    "desc": "Tạo một lá chắn phép bảo vệ cho bản thân trong 3 lượt.",
+    "type": "support",
+    "mana_cost": 100,
+    "support": [
+      {
+        "stat": "magic_barrier",
+        "amount": 2000,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "any",
+    "has_target": false,
+    "price": 8000
+  },
+  "focus_mind": {
+    "name": "Định Tâm",
+    "desc": "Tăng tốc độ và chí mạng cho một đồng minh trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 230,
+    "support": [
+      {
+        "stat": "speed",
+        "amount": 30,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "crit_rate",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "weapon_type": "any",
+    "has_target": true,
+    "price": 7200
+  },
+  "clarity": {
+    "name": "Tinh Tâm",
+    "desc": "Hồi 20% mana cho một mục tiêu.",
+    "type": "support",
+    "mana_cost": 80,
+    "support": [
+      {
+        "stat": "mana",
+        "amount": 20,
+        "is_percent": true,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "book",
+    "has_target": true,
+    "price": 16500
+  },
+  "aura_wave": {
+    "name": "Sóng Linh Lực",
+    "desc": "Gây sát thương phép lớn lên một kẻ địch. Có cơ hội gây hỗn loạn.",
+    "mana_cost": 120,
+    "type": "magic",
+    "scale": 1.8,
+    "weapon_type": "book",
+    "debuff": [
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 17000
+  },
+  "ice_spear": {
+    "name": "Băng Thương",
+    "desc": "Đâm xuyên bằng mũi giáo băng, làm chậm mục tiêu.",
+    "mana_cost": 400,
+    "type": "magic",
+    "scale": 1.6,
+    "weapon_type": "book",
+    "debuff": [
+      {
+        "stat": "speed",
+        "amount": -30,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 16500
+  },
+  "shadow_bolt": {
+    "name": "Ảnh Lôi",
+    "desc": "Tấn công bằng ma thuật bóng tối, làm yếu phép của mục tiêu.",
+    "mana_cost": 510,
+    "type": "magic",
+    "scale": 1.7,
+    "weapon_type": "book",
+    "debuff": [
+      {
+        "stat": "magic_atk",
+        "amount": -25,
+        "is_percent": true,
+        "duration": 3
+      }
+    ],
+    "price": 17500
+  },
+  "arcane_spike": {
+    "name": "Pháp Châm",
+    "desc": "Phóng một mũi nhọn năng lượng thuần khiết gây sát thương cao.",
+    "mana_cost": 420,
+    "type": "magic",
+    "scale": 2.0,
+    "weapon_type": "book",
+    "debuff": [],
+    "price": 17200
+  },
+  "mind_crack": {
+    "name": "Tâm Phá",
+    "desc": "Đòn tấn công tinh thần làm mục tiêu mất tập trung, giảm chính xác trong 2 lượt.",
+    "mana_cost": 430,
+    "type": "magic",
+    "scale": 1.6,
+    "weapon_type": "book",
+    "debuff": [
+      {
+        "stat": "accuracy",
+        "amount": -600,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 7800
+  },
+  "crippling_stab": {
+    "name": "Đâm Tê Liệt",
+    "desc": "Đâm vào điểm yếu khiến mục tiêu bị giảm tốc độ và né tránh.",
+    "stamina_cost": 70,
+    "type": "phys",
+    "scale": 1.4,
+    "weapon_type": "dagger",
+    "debuff": [
+      {
+        "stat": "speed",
+        "amount": -20,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "evasion",
+        "amount": -250,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "phys_def",
+        "amount": -500,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 16000
+  },
+  "sunder_armor": {
+    "name": "Phá Khôi",
+    "desc": "Bổ mạnh làm vỡ giáp, giảm phòng thủ vật lý.",
+    "stamina_cost": 90,
+    "type": "phys",
+    "scale": 1.6,
+    "weapon_type": "axe",
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": -1200,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 17500
+  },
+  "poison_arrow": {
+    "name": "Độc Tiễn",
+    "desc": "Bắn mũi tên độc gây sát thương và đầu độc mục tiêu.",
+    "stamina_cost": 55,
+    "type": "phys",
+    "scale": 1.4,
+    "weapon_type": "bow",
+    "debuff": [
+      {
+        "stat": "hp",
+        "amount": 2,
+        "is_percent": true,
+        "duration": 4
+      }
+    ],
+    "price": 17000
+  },
+  "arrow_rain": {
+    "name": "Vũ Tiễn",
+    "desc": "Bắn mưa tên nhiều lần với 6 mũi tên, gây 40% sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 0.4,
+    "support": [
+      {
+        "stat": "attack_count",
+        "amount": 6,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "bow",
+    "price": 22000
+  },
+  "cripple_shot": {
+    "name": "Phế Tiễn",
+    "desc": "Bắn vào chân mục tiêu, gây sát thương và giảm tốc độ.",
+    "type": "phys",
+    "stamina_cost": 60,
+    "scale": 1.4,
+    "weapon_type": "bow",
+    "debuff": [
+      {
+        "stat": "speed",
+        "amount": -40,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 15000
+  },
+  "eagle_eye": {
+    "name": "Ưng Nhãn",
+    "desc": "Tăng mạnh chính xác và tỉ lệ chí mạng trong 2 lượt.",
+    "type": "support",
+    "mana_cost": 250,
+    "support": [
+      {
+        "stat": "accuracy",
+        "amount": 400,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "crit_rate",
+        "amount": 25,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "weapon_type": "bow",
+    "price": 13000
+  },
+  "piercing_bolt": {
+    "name": "Xuyên Tiễn",
+    "desc": "Bắn mũi tên xuyên phá, bỏ qua phòng thủ vật lý.",
+    "type": "phys",
+    "stamina_cost": 120,
+    "scale": 1.4,
+    "weapon_type": "crossbow",
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": 1500,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 21000
+  },
+  "shock_bolt": {
+    "name": "Lôi Tiễn",
+    "desc": "Bắn tên điện gây ảo giác kẻ địch trong 2 lượt.",
+    "type": "phys",
+    "stamina_cost": 70,
+    "scale": 1.4,
+    "weapon_type": "crossbow",
+    "debuff": [
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 20000
+  },
+  "reload": {
+    "name": "Tái Kích",
+    "desc": "Tái nạp nỏ, hồi 300 thể lực.",
+    "type": "support",
+    "mana_cost": 0,
+    "support": [
+      {
+        "stat": "stamina_regen",
+        "amount": 300,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "crossbow",
+    "price": 9500
+  },
+  "ghost_weapon": {
+    "name": "Ma Vũ Khí",
+    "desc": "Sức mạnh ma thuật truyền vào vũ khí, tăng sát thương và 2 lần tấn công.",
+    "type": "support",
+    "mana_cost": 520,
+    "support": [
+      {
+        "stat": "weapon_damage",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "attack_count",
+        "amount": 2,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "weapon_type": "any",
+    "price": 49500
+  },
+  "blood_conversion": {
+    "name": "Huyết Chuyển",
+    "desc": "Hy sinh sinh lực để chuyển hóa thành năng lượng.",
+    "type": "support",
+    "mana_cost": 0,
+    "support": [
+      {
+        "stat": "hp",
+        "amount": -20,
+        "is_percent": true,
+        "duration": 0
+      },
+      {
+        "stat": "mana",
+        "amount": 20,
+        "is_percent": true,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "any",
+    "price": 28000
+  },
+  "revive_light": {
+    "name": "Ánh Sáng Hồi Sinh",
+    "desc": "Hồi sinh một người chơi đã ngã xuống.",
+    "type": "support",
+    "mana_cost": 3500,
+    "has_target": true,
+    "support": [
+      {
+        "stat": "revive",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 0
+      }
+    ],
+    "weapon_type": "any",
+    "price": 52000
+  },
+  "lumen_arrow": {
+    "name": "Huyễn Quang Tiễn",
+    "desc": "Bắn ra một mũi tên ánh sáng bay xuyên mọi địa hình, đánh trúng mục tiêu dù đang ẩn nấp và khiến tâm trí chúng rối loạn.",
+    "type": "magic",
+    "mana_cost": 820,
+    "scale": 1.8,
+    "weapon_type": "bow",
+    "debuff": [
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "price": 32000
+  },
+  "absolute_counter": {
+    "name": "Tuyệt Ảnh Phản Kích",
+    "desc": "Sẵn sàng tư thế, tăng sát thương phản kích bằng 2000% công vật lý (+40000), miễn nhiễm vật lý trong 1 lượt, đồng thời khiêu khích mục tiêu và không thể né tránh.",
+    "type": "support",
+    "mana_cost": 340,
+    "weapon_type": "shield",
+    "support": [
+      {
+        "stat": "perfect_counter",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "counter",
+        "amount": 40000,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "evasion",
+        "amount": -100,
+        "is_percent": true,
+        "duration": 1
+      },
+      {
+        "stat": "aggro",
+        "amount": 100,
+        "is_percent": true,
+        "duration": 1
+      }
+    ],
+    "price": 32000
+  },
+  "phantom_blade": {
+    "name": "Ảnh Kiếm",
+    "desc": "Tấn công cực nhanh khiến kẻ địch không thể phản ứng, tăng né tránh trong 1 lượt.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 1.5,
+    "weapon_type": "blade",
+    "support": [
+      {
+        "stat": "evasion",
+        "amount": 400,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 27000
+  },
+  "soul_reap": {
+    "name": "Đoạt Mệnh",
+    "desc": "Một nhát chém chí mạng vào linh hồn kẻ địch, liền trở nên hưng phấn.",
+    "type": "phys",
+    "stamina_cost": 210,
+    "scale": 1.4,
+    "weapon_type": "blade",
+    "support": [
+      {
+        "stat": "berserker",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "crit_rate",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 34000
+  },
+  "flowing_edge": {
+    "name": "Kiếm Lưu Thủy",
+    "desc": "Kỹ thuật kiếm uyển chuyển khiến đòn đánh dễ xuyên giáp và khó đỡ.",
+    "type": "phys",
+    "stamina_cost": 100,
+    "scale": 1.4,
+    "weapon_type": "blade",
+    "support": [
+      {
+        "stat": "phys_pen",
+        "amount": 1500,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 29000
+  },
+  "sword_rain": {
+    "name": "Vạn Kiếm Quy Tông",
+    "desc": "Gọi xuống mưa kiếm từ trời, 17 thanh kiếm gây sát thương phép diện rộng.",
+    "type": "magic",
+    "aoe": true,
+    "mana_cost": 1950,
+    "scale": 0.22,
+    "support": [
+      {
+        "stat": "attack_count",
+        "amount": 17,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "accuracy",
+        "amount": 1200,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "debuff": [
+      {
+        "stat": "counter",
+        "amount": -21000,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "sword",
+    "price": 40000
+  },
+  "spirit_sever": {
+    "name": "Đoạn Hồn Kiếm",
+    "desc": "Nhát chém xé rách linh hồn, gây sát thương và giảm kháng phép của mục tiêu đồng thời giảm kháng hiệu ứng.",
+    "type": "magic",
+    "mana_cost": 1750,
+    "scale": 1.8,
+    "weapon_type": "sword",
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -600,
+        "is_percent": false,
+        "duration": 5
+      },
+      {
+        "stat": "effect_res",
+        "amount": -50,
+        "is_percent": false,
+        "duration": 5
+      }
+    ],
+    "price": 38000
+  },
+  "soul_bind_slash": {
+    "name": "Kiếm Phong Trói Hồn",
+    "desc": "Một chiêu kiếm trói chặt linh hồn mục tiêu, khiến chúng không thể thi triển kỹ năng.",
+    "type": "magic",
+    "mana_cost": 1280,
+    "scale": 1.7,
+    "weapon_type": "sword",
+    "debuff": [
+      {
+        "stat": "blindness",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 32000
+  },
+  "samadhi_flame": {
+    "name": "Tam Muội Chân Hỏa",
+    "desc": "Thi triển chân hỏa tinh thuần, thiêu rụi thân xác và linh hồn mục tiêu. Gây sát thương lớn và đốt cháy liên tục, bỏ qua kháng phép.",
+    "type": "magic",
+    "mana_cost": 2470,
+    "aoe": true,
+    "scale": 1.2,
+    "weapon_type": "sword",
+    "debuff": [
+      {
+        "stat": "hp",
+        "amount": -5,
+        "is_percent": true,
+        "duration": 4
+      }
+    ],
+    "price": 55000
+  },
+  "spiritual_focus": {
+    "name": "Linh Giác Tập Trung",
+    "desc": "Tập trung tinh thần cao độ, nâng cao khả năng cảm nhận và tấn công chính xác.",
+    "type": "support",
+    "mana_cost": 850,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "accuracy",
+        "amount": 1000,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 26000
+  },
+  "spiritual_cycle": {
+    "name": "Linh Khí Vận Chuyển",
+    "desc": "Kích hoạt dòng chảy linh khí, hồi máu và mana mỗi lượt trong thời gian ngắn.",
+    "type": "support",
+    "weapon_type": "any",
+    "mana_cost": 630,
+    "support": [
+      {
+        "stat": "hp",
+        "amount": 5,
+        "is_percent": true,
+        "duration": 5
+      },
+      {
+        "stat": "mana_regen_percent",
+        "amount": 5,
+        "is_percent": false,
+        "duration": 5
+      }
+    ],
+    "price": 35000
+  },
+  "dragon_pierce": {
+    "name": "Long Thương Phá Trận",
+    "desc": "Xuyên phá trận địa bằng thương ảnh như rồng, gây sát thương lớn và xuyên giáp.",
+    "type": "phys",
+    "stamina_cost": 130,
+    "scale": 1.7,
+    "weapon_type": "spear",
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": -1200,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 25000
+  },
+  "soul_sunder_thrust": {
+    "name": "Hồn Phá Nhất Kích",
+    "desc": "Đâm thương chí mạng vào tâm mạch kẻ địch, khiến chúng bị cấm hồi máu trong thời gian ngắn.",
+    "type": "phys",
+    "stamina_cost": 90,
+    "scale": 1.6,
+    "weapon_type": "spear",
+    "debuff": [
+      {
+        "stat": "senseless",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 27000
+  },
+  "shadow_piercer": {
+    "name": "Ảnh Kích Liên Hoàn",
+    "desc": "Liên tục đâm thương tạo ảnh, gây sát thương 8 đợt lên kẻ địch. Có xác suất gây choáng.",
+    "type": "phys",
+    "stamina_cost": 140,
+    "scale": 0.35,
+    "weapon_type": "spear",
+    "support": [
+      {
+        "stat": "attack_count",
+        "amount": 8,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "debuff": [
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1,
+        "chance": 30
+      }
+    ],
+    "price": 29000
+  },
+  "spear_emperor": {
+    "name": "Bá Vương Thương",
+    "desc": "Sức mạnh võ tướng hoàn toàn trong tầm tay bạn, nhận khả năng xuyên phá bất kỳ lớp giáp nào.",
+    "type": "support",
+    "mana_cost": 130,
+    "weapon_type": "spear",
+    "support": [
+      {
+        "stat": "accuracy",
+        "amount": 300,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "armor_break",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 30000
+  },
+  "fury_focus": {
+    "name": "Tập Trung Bạo Nộ",
+    "desc": "Tập trung toàn bộ sức mạnh để tung đòn chí mạng hủy diệt. Tăng 100% sát thương chí mạng trong lượt này.",
+    "type": "support",
+    "mana_cost": 430,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "crit_dmg",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ]
+  },
+  "inner_force_unleash": {
+    "name": "Bộc Phát Nội Lực",
+    "desc": "Giải phóng nội lực tiềm ẩn, tăng mạnh sát thương vật lý và tốc độ ra đòn.",
+    "type": "support",
+    "mana_cost": 185,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "phys_atk",
+        "amount": 900,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "hp",
+        "amount": -1000,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "speed",
+        "amount": 50,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 37000
+  },
+  "whirlwind": {
+    "name": "Xoáy Lốc",
+    "desc": "Quay vũ khí tạo cơn lốc, gây 10 lần sát thương vật lý.",
+    "type": "phys",
+    "stamina_cost": 140,
+    "scale": 0.3,
+    "support": [
+      {
+        "stat": "attack_count",
+        "amount": 10,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "chakram",
+    "price": 28000
+  },
+  "cresent_moon": {
+    "name": "Trăng Lưỡi Liềm",
+    "desc": "Chém một đường cong như mặt trăng lưỡi liềm trong chớp nhoáng.",
+    "type": "magic",
+    "mana_cost": 340,
+    "scale": 2.1,
+    "support": [
+      {
+        "stat": "supernatural",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "weapon_type": "chakram",
+    "price": 38000
+  },
+  "chain_strike": {
+    "name": "Chuỗi Đòn",
+    "desc": "Ném liên tiếp, gây sát thương nhiều đợt, có xác suất làm chậm kẻ địch.",
+    "type": "phys",
+    "stamina_cost": 120,
+    "scale": 0.5,
+    "weapon_type": "chakram",
+    "debuff": [
+      {
+        "stat": "speed",
+        "amount": -60,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "hp",
+        "amount": -1500,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 5,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "price": 32000
+  },
+  "spirit_slash": {
+    "name": "Phong Thần",
+    "desc": "Tung vũ khí linh khí và di chuyển liên tục, tạo ảo ảnh.",
+    "type": "phys",
+    "scale": 1.6,
+    "stamina_cost": 180,
+    "weapon_type": "chakram",
+    "support": [
+      {
+        "stat": "illusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 35000
+  },
+  "graceful_dance": {
+    "name": "Điệu Nhảy Duyên Dáng",
+    "desc": "Tăng tốc độ di chuyển và né tránh cho bản thân và đồng minh trong 4 hiệp.",
+    "type": "support",
+    "mana_cost": 100,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "speed",
+        "amount": 40,
+        "is_percent": false,
+        "duration": 4
+      },
+      {
+        "stat": "evasion",
+        "amount": 30,
+        "is_percent": true,
+        "duration": 4
+      }
+    ],
+    "price": 25000
+  },
+  "melodic_inspiration": {
+    "name": "Cảm Hứng Giai Điệu",
+    "desc": "Hồi phục mana và thể lực cho bản thân và tăng khả năng kháng hiệu ứng tiêu cực trong 3 hiệp.",
+    "type": "support",
+    "mana_cost": 120,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "mana",
+        "amount": 1500,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "stamina_regen",
+        "amount": 150,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "effect_res",
+        "amount": 50,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 27000
+  },
+  "mana_drain": {
+    "name": "Hút Cạn Năng Lượng",
+    "desc": "Tấn công bằng luồng năng lượng đen tối, gây sát thương phép và hút mana từ kẻ địch.",
+    "type": "magic",
+    "mana_cost": 880,
+    "scale": 1.2,
+    "weapon_type": "any",
+    "debuff": [
+      {
+        "stat": "mana",
+        "amount": -25,
+        "is_percent": true,
+        "duration": 2
+      },
+      {
+        "stat": "manasteal_percent",
+        "amount": -50,
+        "is_percent": true,
+        "duration": 2
+      }
+    ],
+    "price": 30000
+  },
+  "ammo_reload": {
+    "name": "Nạp Đạn",
+    "desc": "Tăng lượng đạn của revolver lên 6 viên, sau đó viên đạn sẽ chứa cả mana xuyên thủng tất cả mọi thứ.",
+    "type": "support",
+    "mana_cost": 3670,
+    "support": [
+      {
+        "stat": "ammo_refill",
+        "amount": 6,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "supernatural",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 7
+      },
+      {
+        "stat": "mana",
+        "amount": -100,
+        "is_percent": true,
+        "duration": 0
+      },
+      {
+        "stat": "armor_break",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 7
+      }
+    ],
+    "weapon_type": "any",
+    "price": 1000
+  },
+  "deadeye_shot": {
+    "name": "Xuyên Tâm",
+    "desc": "Nhắm chính xác vào tim kẻ địch, gây sát thương cực lớn và tăng tỉ lệ chí mạng.",
+    "type": "phys",
+    "stamina_cost": 0,
+    "scale": 1.6,
+    "weapon_type": "revolver",
+    "support": [
+      {
+        "stat": "crit_rate",
+        "amount": 25,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 36000
+  },
+  "hellflare": {
+    "name": "Đạn Lửa Địa Ngục",
+    "desc": "Bắn ra viên đạn bốc cháy, gây sát thương phép lớn và đốt cháy mục tiêu.",
+    "type": "magic",
+    "mana_cost": 0,
+    "scale": 1.7,
+    "weapon_type": "revolver",
+    "debuff": [
+      {
+        "stat": "hp",
+        "amount": -2,
+        "is_percent": true,
+        "duration": 3
+      }
+    ],
+    "price": 42000
+  },
+  "silent_execution": {
+    "name": "Xử Bắn",
+    "desc": "Phát bắn kết liễu lạnh lùng, gây sát thương vật lý cực lớn, bỏ qua một phần phòng thủ.",
+    "type": "phys",
+    "stamina_cost": 0,
+    "scale": 1.5,
+    "weapon_type": "revolver",
+    "debuff": [
+      {
+        "stat": "phys_def",
+        "amount": -400,
+        "is_percent": false,
+        "duration": 4
+      }
+    ],
+    "price": 45000
+  },
+  "self_destruct": {
+    "name": "Tự Hủy",
+    "desc": "Đồng Quy Vu Tận.",
+    "type": "magic",
+    "mana_cost": 1,
+    "scale": 3.1,
+    "weapon_type": "any",
+    "support": [
+      {
+        "stat": "hp",
+        "amount": -100,
+        "is_percent": true,
+        "duration": 1
+      },
+      {
+        "stat": "mana",
+        "amount": -100,
+        "is_percent": true,
+        "duration": 1
+      },
+      {
+        "stat": "phys_atk",
+        "amount": 100,
+        "is_percent": true,
+        "duration": 1
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 100,
+        "is_percent": true,
+        "duration": 1
+      },
+      {
+        "stat": "supernatural",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      },
+      {
+        "stat": "senseless",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 1
+      }
+    ],
+    "price": 28000
+  },
+  "soulrupture": {
+    "name": "Đạn Phá Hồn",
+    "desc": "Một viên đạn ma thuật phá vỡ tinh thần mục tiêu, giảm kháng phép và gây hỗn loạn.",
+    "type": "magic",
+    "mana_cost": 0,
+    "scale": 1.7,
+    "weapon_type": "revolver",
+    "debuff": [
+      {
+        "stat": "magic_def",
+        "amount": -800,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "confusion",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 47000
+  },
+  "healing_hymn": {
+    "name": "Thánh Ca Hồi Phục",
+    "desc": "Ngân lên bài thánh ca hồi phục, giúp toàn đội hồi phần trăm máu.",
+    "type": "support",
+    "mana_cost": 4860,
+    "weapon_type": "pendant",
+    "has_target": true,
+    "aoe": true,
+    "support": [
+      {
+        "stat": "hp",
+        "amount": 25,
+        "is_percent": true,
+        "duration": 1
+      }
+    ],
+    "price": 38000
+  },
+  "divine_shield": {
+    "name": "Khiên Thần Thánh",
+    "desc": "Triệu hồi lá chắn ánh sáng cho cả đội trong thời gian ngắn.",
+    "type": "support",
+    "mana_cost": 4980,
+    "weapon_type": "pendant",
+    "has_target": true,
+    "aoe": true,
+    "support": [
+      {
+        "stat": "magic_barrier",
+        "amount": 15000,
+        "is_percent": false,
+        "duration": 3
+      },
+      {
+        "stat": "mana",
+        "amount": 15000,
+        "is_percent": false,
+        "duration": 3
+      }
+    ],
+    "price": 42000
+  },
+  "blessing_of_faith": {
+    "name": "Phúc Lành Đức Tin",
+    "desc": "Tăng chỉ số tấn công cho cả đội trong thời gian ngắn, củng cố niềm tin và sức mạnh thánh.",
+    "type": "support",
+    "mana_cost": 5400,
+    "weapon_type": "pendant",
+    "aoe": true,
+    "has_target": true,
+    "support": [
+      {
+        "stat": "supernatural",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      },
+      {
+        "stat": "phys_atk",
+        "amount": 30,
+        "is_percent": true,
+        "duration": 2
+      },
+      {
+        "stat": "magic_atk",
+        "amount": 30,
+        "is_percent": true,
+        "duration": 2
+      },
+      {
+        "stat": "attack_count",
+        "amount": 1,
+        "is_percent": false,
+        "duration": 2
+      }
+    ],
+    "price": 36000
+  },
+  "angelic_prayer": {
+    "name": "Lời Nguyện Thiên Thần",
+    "desc": "Phúc lành Thánh Nữ thanh tẩy tà ác với lòng tin đủ mạnh.",
+    "type": "true",
+    "mana_cost": 450,
+    "weapon_type": "pendant",
+    "scale": 2.8,
+    "aoe": true,
+    "price": 9000
+  },
+  "judex_aurelia": {
+    "name": "Judex Aurelia",
+    "desc": "Thanh kiếm thiêng giáng xuống phán quyết công lý kẻ mang tội lỗi.",
+    "type": "true",
+    "mana_cost": 290,
+    "weapon_type": "sword",
+    "scale": 2.0,
+    "price": 8000
+  },
+  "eclis_mortis": {
+    "name": "Eclis Mortis",
+    "desc": "Vũ khí truyền thuyết hút cạn linh hồn kẻ địch bằng một cú chém tàn khốc.",
+    "type": "true",
+    "mana_cost": 320,
+    "weapon_type": "greatsword",
+    "scale": 2.6,
+    "price": 9500
+  }
+}

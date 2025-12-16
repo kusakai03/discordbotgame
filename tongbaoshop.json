@@ -1,0 +1,100 @@
+{
+    "appraisal": {
+        "name": "Cuộn Giám Định",
+        "desc": "Kích hoạt thuộc tính ẩn giấu trong trang bị.",
+        "price": 10,
+        "type": "scroll",
+        "effect": "scroll",
+        "amount": 1
+    },
+    "enchant_scroll": {
+        "name": "Vé Cường Hóa",
+        "desc": "Tăng xác suất thành công cường hóa.",
+        "price": 10,
+        "type": "consumable",
+        "effect": "enchant",
+        "amount": 1
+    },
+    "training_companion": {
+        "name": "Vé Huấn Luyện Đồng Hành",
+        "desc": "Khi dùng cho đồng hành đang ra trận, tăng 200000 xp cho đồng hành.",
+        "price": 42,
+        "type": "scroll",
+        "effect": "training_companion",
+        "amount": 1
+    },
+    "talent_reset_stone": {
+        "name": "Đá Tẩy Tủy",
+        "desc": "Dùng để tẩy tủy, random lại chỉ số Thiên Phú (Talent) của đồng hành, đồng thời trở về level 1 và xóa mọi kỹ năng.",
+        "type": "consumable",
+        "price": 100,
+        "effect": "reset_talent",
+        "amount": 1
+    },
+    "rename_stone": {
+        "name": "Đá Khắc Tên",
+        "desc": "Dùng để đổi tên đồng hành của bạn.",
+        "type": "consumable",
+        "price": 200,
+        "effect": "rename_companion",
+        "amount": 1
+    },
+    "weapon_box": {
+        "type": "consumable",
+        "name": "Hộp Vũ Khí Bí Ẩn",
+        "effect": "random_weapon",
+        "desc": "Mở ra một vũ khí ngẫu nhiên phù hợp với class của bạn.",
+        "price": 20
+    },
+    "spiritmaster_hat": {
+        "type": "equip",
+        "slot": "helmet",
+        "price": 842,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "sen": 230
+        }
+    },
+    "spiritmaster_robe": {
+        "type": "equip",
+        "slot": "armor",
+        "price": 842,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "sen": 230
+        }
+    },
+    "spiritmaster_glove": {
+        "type": "equip",
+        "slot": "glove",
+        "price": 842,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "sen": 230
+        }
+    },
+    "spiritmaster_boots": {
+        "type": "equip",
+        "slot": "boots",
+        "price": 842,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "sen": 230
+        }
+    },
+    "heavenly_light_sword": {
+        "type": "equip",
+        "slot": "weapon",
+        "price": 1020,
+        "rarity": "legendary",
+        "power": 5,
+        "bonus": {
+            "sen": 70,
+            "int": 50
+        }
+    }
+}

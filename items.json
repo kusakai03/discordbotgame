@@ -1,0 +1,210 @@
+{
+  "health_potion": {
+    "name": "Bình Máu",
+    "desc": "Hồi lại lượng máu nhất định.",
+    "price": 1000,
+    "type": "consumable",
+    "effect": "heal",
+    "amount": 2000
+  },
+  "mana_potion": {
+    "name": "Bình Mana",
+    "desc": "Hồi lại mana.",
+    "price": 1200,
+    "type": "consumable",
+    "effect": "mana",
+    "amount": 1200
+  },
+  "stamina_potion": {
+    "name": "Bình Stamina",
+    "desc": "Hồi lại stamina.",
+    "price": 800,
+    "type": "consumable",
+    "effect": "stamina",
+    "amount": 200
+  },
+  "power_scroll": {
+    "name": "Cuộn Sức Mạnh",
+    "desc": "Tăng 20% sát thương vật lý lượt kế tiếp.",
+    "price": 1500,
+    "type": "consumable",
+    "effect": "buff_patk",
+    "amount": 1.2
+  },
+  "respec_ticket": {
+    "name": "Vé Trùng Sinh",
+    "desc": "Hoàn lại toàn bộ điểm thuộc tính để phân phối lại.",
+    "price": 1000000,
+    "type": "consumable",
+    "effect": "respec",
+    "amount": 1
+  },
+  "armor": {
+    "name": "Giáp Da",
+    "desc": "Một bộ giáp cơ bản giúp tăng phòng thủ.",
+    "type": "equip",
+    "price": 300
+  },
+  "helmet": {
+    "name": "Mũ Sắt",
+    "desc": "Chiếc mũ cơ bản cho người mới.",
+    "type": "equip",
+    "price": 300
+  },
+  "boots": {
+    "name": "Giày Da",
+    "desc": "Giúp chạy nhanh và né đòn tốt hơn.",
+    "type": "equip",
+    "price": 300
+  },
+  "glove": {
+    "name": "Găng Tay Sắt",
+    "desc": "Găng tay giúp tăng sức mạnh.",
+    "type": "equip",
+    "price": 300
+  },
+  "appraisal": {
+    "name": "Cuộn Giám Định",
+    "desc": "Kích hoạt thuộc tính ẩn giấu trong trang bị.",
+    "price": 5,
+    "gem": true,
+    "type": "scroll",
+    "effect": "scroll",
+    "amount": 1
+  },
+  "enchant_scroll": {
+    "name": "Cuộn Phép Cường Hóa",
+    "desc": "Dùng để cường hóa trang bị. 50% tỉ lệ thành công, tăng 1 cấp.",
+    "type": "consumable",
+    "effect": "enchant",
+    "price": 5,
+    "gem": true,
+    "amount": 1
+  },
+  "lost_soul": {
+    "name": "Linh hồn lạc lối",
+    "desc": "Sử dụng để triệu hồi một companion ngẫu nhiên.",
+    "price": 10,
+    "gem": true,
+    "type": "summon",
+    "effect": "summon"
+  },
+  "weapon_box": {
+    "type": "consumable",
+    "name": "Hộp Vũ Khí Bí Ẩn",
+    "effect": "random_weapon",
+    "desc": "Mở ra một vũ khí ngẫu nhiên phù hợp với class của bạn.",
+    "price": 10,
+    "gem": true
+  },
+  "potion_str": {
+    "name": "Thuốc Cường Lực",
+    "desc": "Tăng vĩnh viễn 2 điểm sức mạnh (STR).",
+    "type": "consumable",
+    "effect": "perm_str",
+    "amount": 1
+  },
+  "potion_dex": {
+    "name": "Thuốc Linh Hoạt",
+    "desc": "Tăng vĩnh viễn 2 điểm nhanh nhẹn (DEX).",
+    "type": "consumable",
+    "effect": "perm_dex",
+    "amount": 1
+  },
+  "potion_int": {
+    "name": "Thuốc Trí Tuệ",
+    "desc": "Tăng vĩnh viễn 2 điểm trí tuệ (INT).",
+    "type": "consumable",
+    "effect": "perm_int",
+    "amount": 1
+  },
+  "potion_vit": {
+    "name": "Thuốc Bền Bỉ",
+    "desc": "Tăng vĩnh viễn 2 điểm thể chất (VIT).",
+    "type": "consumable",
+    "effect": "perm_vit",
+    "amount": 1
+  },
+  "potion_lck": {
+    "name": "Thuốc May Mắn",
+    "desc": "Tăng vĩnh viễn 2 điểm may mắn (LCK).",
+    "type": "consumable",
+    "effect": "perm_lck",
+    "amount": 1
+  },
+  "potion_sen": {
+    "name": "Thuốc Cảm Nhận",
+    "desc": "Tăng vĩnh viễn 2 điểm cảm nhận (SEN).",
+    "type": "consumable",
+    "effect": "perm_sen",
+    "amount": 1
+  },
+  "summon_scroll_90": {
+    "name": "Cuộn Triệu Hồi Boss Lv. 90",
+    "desc": "Triệu hồi boss cấp 90 cho tổ đội hiện tại.",
+    "type": "scroll",
+    "effect": "summon_boss_90",
+    "level": 90
+  },
+  "summon_scroll_120": {
+    "name": "Cuộn Triệu Hồi Boss Lv. 120",
+    "desc": "Triệu hồi boss cấp 120 cho tổ đội hiện tại.",
+    "type": "scroll",
+    "effect": "summon_boss_120",
+    "level": 120
+  },
+  "training_class": {
+    "name": "Vé Huấn Luyện Nhân Vật",
+    "desc": "Khi dùng sẽ tăng 200000 xp cho nhân vật.",
+    "type": "consumable",
+    "effect": "training_class",
+    "amount": 1
+  },
+  "training_companion": {
+    "name": "Vé Huấn Luyện Đồng Hành",
+    "desc": "Khi dùng cho đồng hành đang ra trận, tăng 200000 xp cho đồng hành.",
+    "type": "scroll",
+    "effect": "training_companion",
+    "amount": 1
+  },
+  "tongbao": {
+    "name": "Thông Bảo",
+    "desc": "Đồng xu cổ đại có lỗ vuông, từng được lưu hành rộng rãi trong thiên hạ.",
+    "type": "currency"
+  },
+  "talent_reset_stone": {
+    "name": "Đá Tẩy Tủy",
+    "desc": "Dùng để tẩy tủy, random lại chỉ số Thiên Phú (Talent) của đồng hành, đồng thời trở về level 1 và xóa mọi kỹ năng.",
+    "type": "consumable",
+    "effect": "reset_talent",
+    "amount": 1
+  },
+  "rename_stone": {
+    "name": "Đá Khắc Tên",
+    "desc": "Dùng để đổi tên đồng hành của bạn.",
+    "type": "consumable",
+    "effect": "rename_companion",
+    "amount": 1
+  },
+  "death_seal": {
+    "name": "Ấn Tử Thần",
+    "desc": "Một ấn chú cổ xưa chứa sức mạnh chết chóc. Dùng để mở khóa thử thách đặc biệt.",
+    "type": "consumable",
+    "effect": "death_seal",
+    "amount": 1
+  },
+  "companion_memoryshard": {
+    "name": "Mảnh Ký Ức Đồng Hành",
+    "desc": "Tất cả hồi ức của đồng hành cùng bạn đều nằm trong mảnh ký ức này.",
+    "type": "material",
+    "effect": "companion_rarity_up",
+    "amount": 1
+  },
+  "chaos_fame": {
+    "name": "Danh Vọng Hỗn Chiến",
+    "desc": "Phần thưởng dành cho người chiến thắng cuộc hỗn chiến.",
+    "type": "currency",
+    "effect": "chaos_fameshop",
+    "amount": 1
+  }
+}

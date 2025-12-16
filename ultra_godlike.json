@@ -1,0 +1,269 @@
+[
+    {
+        "level": 90,
+        "name": "Thống Khổ Vô Tận",
+        "xp": 580000,
+        "gold": 500000,
+        "str": 1800,
+        "dex": 1200,
+        "int": 3000,
+        "vit": 10000,
+        "atk_type": "magic",
+        "drops": [
+            {
+                "item_id": "potion_str",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_dex",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_int",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_vit",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_lck",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_sen",
+                "chance": 0.1
+            },
+            {
+                "item_id": "ruinknight_helmet",
+                "chance": 0.1
+            },
+            {
+                "item_id": "ruinknight_armor",
+                "chance": 0.1
+            },
+            {
+                "item_id": "ruinknight_glove",
+                "chance": 0.1
+            },
+            {
+                "item_id": "ruinknight_boots",
+                "chance": 0.1
+            }
+        ],
+        "buffs": [
+            {
+                "stat": "magic_def",
+                "amount": 1000,
+                "duration": 3
+            },
+            {
+                "stat": "status_immune",
+                "amount": 1,
+                "duration": 1
+            }
+        ],
+        "debuffs": [
+            {
+                "stat": "confusion",
+                "amount": 1,
+                "duration": 2
+            },
+            {
+                "stat": "magic_def",
+                "amount": -600,
+                "duration": 2
+            }
+        ],
+        "id": "godlike01"
+    },
+    {
+        "level": 100,
+        "name": "Tử Thần",
+        "xp": 630000,
+        "gold": 600000,
+        "str": 2800,
+        "dex": 6200,
+        "int": 2000,
+        "vit": 8200,
+        "atk_type": "physical",
+        "drops": [
+            {
+                "item_id": "potion_str",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_dex",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_int",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_vit",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_lck",
+                "chance": 0.1
+            },
+            {
+                "item_id": "potion_sen",
+                "chance": 0.1
+            },
+            {
+                "item_id": "deathreaper_helmet",
+                "chance": 0.05
+            },
+            {
+                "item_id": "deathreaper_armor",
+                "chance": 0.05
+            },
+            {
+                "item_id": "deathreaper_glove",
+                "chance": 0.05
+            },
+            {
+                "item_id": "deathreaper_boots",
+                "chance": 0.05
+            },
+            {
+                "item_id": "silent_dagger",
+                "chance": 0.03
+            }
+        ],
+        "buffs": [
+            {
+                "stat": "evasion",
+                "amount": 1000,
+                "duration": 3
+            },
+            {
+                "stat": "status_immune",
+                "amount": 1,
+                "duration": 1
+            }
+        ],
+        "debuffs": [
+            {
+                "stat": "blindness",
+                "amount": 1,
+                "duration": 2
+            },
+            {
+                "stat": "evasion",
+                "amount": -1000,
+                "duration": 2
+            }
+        ],
+        "id": "godlike02"
+    },
+    {
+        "level": 120,
+        "name": "Hư Vô Vĩnh Hằng",
+        "xp": 750000,
+        "gold": 800000,
+        "str": 4000,
+        "dex": 3000,
+        "int": 12000,
+        "vit": 5000,
+        "atk_type": "magic",
+        "drops": [
+            {
+                "item_id": "potion_str",
+                "chance": 0.15
+            },
+            {
+                "item_id": "potion_dex",
+                "chance": 0.15
+            },
+            {
+                "item_id": "potion_int",
+                "chance": 0.15
+            },
+            {
+                "item_id": "potion_vit",
+                "chance": 0.15
+            },
+            {
+                "item_id": "potion_lck",
+                "chance": 0.15
+            },
+            {
+                "item_id": "potion_sen",
+                "chance": 0.15
+            },
+            {
+                "item_id": "voidrobe_helmet",
+                "chance": 0.09
+            },
+            {
+                "item_id": "voidrobe_armor",
+                "chance": 0.09
+            },
+            {
+                "item_id": "voidrobe_glove",
+                "chance": 0.09
+            },
+            {
+                "item_id": "voidrobe_boots",
+                "chance": 0.09
+            },
+            {
+                "item_id": "eternal_staff",
+                "chance": 0.05
+            },
+            {
+                "item_id": "moonlightdancer_helmet",
+                "chance": 0.09
+            },
+            {
+                "item_id": "moonlightdancer_armor",
+                "chance": 0.09
+            },
+            {
+                "item_id": "moonlightdancer_glove",
+                "chance": 0.09
+            },
+            {
+                "item_id": "moonlightdancer_boots",
+                "chance": 0.09
+            },
+            {
+                "item_id": "moonveil_chakram",
+                "chance": 0.05
+            }
+        ],
+        "buffs": [
+            {
+                "stat": "magic_def",
+                "amount": 1500,
+                "duration": 3
+            },
+            {
+                "stat": "status_immune",
+                "amount": 1,
+                "duration": 2
+            },
+            {
+                "stat": "magic_barrier",
+                "amount": 30000,
+                "duration": 3
+            }
+        ],
+        "debuffs": [
+            {
+                "stat": "senseless",
+                "amount": 1,
+                "duration": 2
+            },
+            {
+                "stat": "magic_atk",
+                "amount": -3800,
+                "duration": 2
+            }
+        ],
+        "id": "godlike03"
+    }
+]

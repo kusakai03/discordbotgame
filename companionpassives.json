@@ -1,0 +1,761 @@
+{
+    "nimble_steps": {
+        "name": "Bước Chân Linh Hoạt",
+        "desc": "Tăng tốc độ và né tránh theo mỗi cấp.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "speed": 1,
+            "evasion": 23
+        }
+    },
+    "vital_focus": {
+        "name": "Tập Trung Sinh Tồn",
+        "desc": "Tăng tỷ lệ né tránh và khả năng phản kháng khi máu thấp.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "evasion": 17,
+            "counter": 31
+        }
+    },
+    "ghost_trace": {
+        "name": "Tàn Ảnh",
+        "desc": "Tăng khả năng né tránh và giảm tỉ lệ bị phản kích.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "evasion": 15,
+            "counter_resist": 18,
+            "aggro": -3
+        }
+    },
+    "blade_dancer": {
+        "name": "Vũ Điệu Lưỡi Dao",
+        "desc": "Tăng tỉ lệ chí mạng và tốc độ tấn công.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "crit_rate": 0.5,
+            "speed": 2
+        }
+    },
+    "slippery_skin": {
+        "name": "Làn Da Trơn Trượt",
+        "desc": "Tăng mạnh khả năng né tránh và kháng phản đòn.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "evasion": 25,
+            "counter_resist": 10
+        }
+    },
+    "blink_strike": {
+        "name": "Đòn Tấn Công Chớp Nhoáng",
+        "desc": "Tăng sát thương vật lý và tỷ lệ phản đòn.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 42,
+            "counter": 15
+        }
+    },
+    "swift_soul": {
+        "name": "Linh Hồn Nhanh Nhẹn",
+        "desc": "Tăng tốc độ, né tránh và chỉ số chính xác.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "speed": 1,
+            "evasion": 12,
+            "accuracy": 9
+        }
+    },
+    "razor_instincts": {
+        "name": "Bản Năng Dao Cạo",
+        "desc": "Tăng tỷ lệ và sát thương chí mạng.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "crit_rate": 0.5,
+            "crit_dmg": 0.02
+        }
+    },
+    "ambush_ready": {
+        "name": "Sẵn Sàng Mai Phục",
+        "desc": "Tăng sát thương và tỉ lệ chí mạng trong lượt đầu tiên.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 38,
+            "crit_rate": 0.4
+        }
+    },
+    "cat_balance": {
+        "name": "Thăng Bằng Mèo",
+        "desc": "Tăng né tránh và khả năng phản kháng khi kẻ địch ra đòn hụt.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "evasion": 20,
+            "counter": 10
+        }
+    },
+    "battle_fury": {
+        "name": "Cuồng Nộ Chiến Trận",
+        "desc": "Tăng STR và sát thương vật lý đáng kể.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 4,
+            "phys_atk": 30
+        }
+    },
+    "unstoppable": {
+        "name": "Không Thể Ngăn Cản",
+        "desc": "Tăng STR và tốc độ để áp sát mục tiêu.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 4,
+            "speed": 2
+        }
+    },
+    "berserker_drive": {
+        "name": "Thú Điên",
+        "desc": "Tăng sát thương và tỉ lệ chí mạng.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 25,
+            "crit_rate": 0.4
+        }
+    },
+    "vital_surge": {
+        "name": "Bộc Phát Sinh Lực",
+        "desc": "Tăng VIT và tối đa HP.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "max_hp": 420
+        }
+    },
+    "reflex_killer": {
+        "name": "Phản Xạ Sát Thủ",
+        "desc": "Tăng DEX và phản đòn.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "dex": 4,
+            "counter": 21
+        }
+    },
+    "iron_skin": {
+        "name": "Làn Da Sắt Đá",
+        "desc": "Tăng VIT, giáp vật lý và kháng phản đòn.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "phys_def": 80,
+            "counter_resist": 21
+        }
+    },
+    "speed_fighter": {
+        "name": "Chiến Binh Tốc Độ",
+        "desc": "Tăng DEX, tốc độ và né tránh.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "dex": 4,
+            "speed": 2,
+            "evasion": 13
+        }
+    },
+    "predator_focus": {
+        "name": "Tập Trung Săn Mồi",
+        "desc": "Tăng DEX và độ chính xác.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "dex": 4,
+            "accuracy": 15
+        }
+    },
+    "relentless_engine": {
+        "name": "Máy Chiến Không Ngừng",
+        "desc": "Tăng STR và thể lực để tiếp tục tấn công liên tục.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 4,
+            "stamina": 16
+        }
+    },
+    "wampire": {
+        "name": "Ma Cà Rồng",
+        "desc": "Tăng hút máu và hút mana.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "lifesteal_percent": 0.1,
+            "manasteal_percent": 0.05
+        }
+    },
+    "wisdom_fountain": {
+        "name": "Suối Nguồn Trí Tuệ",
+        "desc": "Tăng INT và lượng mana tối đa.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "mana": 300
+        }
+    },
+    "arcane_resonance": {
+        "name": "Cộng Hưởng Phép Thuật",
+        "desc": "Tăng INT và sát thương phép.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "magic_atk": 60
+        }
+    },
+    "mental_shield": {
+        "name": "Khiên Tinh Thần",
+        "desc": "Tăng INT và hàng rào phép (magic barrier).",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "magic_barrier": 20
+        }
+    },
+    "divine_reflex": {
+        "name": "Phản Xạ Thần Thánh",
+        "desc": "Tăng DEX và né tránh để tự bảo vệ trước sát thương.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "dex": 4,
+            "evasion": 12
+        }
+    },
+    "enlightened_mind": {
+        "name": "Tâm Trí Giác Ngộ",
+        "desc": "Tăng INT và độ chính xác để thi triển phép chính xác hơn.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "accuracy": 10
+        }
+    },
+    "arcane_skin": {
+        "name": "Làn Da Ma Pháp",
+        "desc": "Tăng VIT và kháng phép (magic defense).",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "magic_def": 32
+        }
+    },
+    "magic_momentum": {
+        "name": "Xung Lực Phép Thuật",
+        "desc": "Tăng INT và tốc độ thi triển kỹ năng.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "speed": 2
+        }
+    },
+    "energy_cycle": {
+        "name": "Chu Trình Năng Lượng",
+        "desc": "Tăng lượng mana và hồi phục thể lực.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "mana": 300,
+            "stamina": 15
+        }
+    },
+    "sage_barrier": {
+        "name": "Rào Cản Hiền Giả",
+        "desc": "Tăng INT, VIT và toàn bộ phòng thủ phép.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "vit": 1,
+            "magic_def": 28,
+            "magic_barrier": 42
+        }
+    },
+    "unshaken_faith": {
+        "name": "Niềm Tin Vững Chắc",
+        "desc": "Tăng VIT và khả năng chống phản đòn.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "counter_resist": 27
+        }
+    },
+    "veil_of_mist": {
+        "name": "Làn Sương Mờ",
+        "desc": "Tăng INT và tránh bị chú ý.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "aggro": -3
+        }
+    },
+    "clarity_wave": {
+        "name": "Sóng Sáng Suốt",
+        "desc": "Tăng INT và tốc độ để thi triển phép nhanh hơn.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "int": 4,
+            "speed": 2
+        }
+    },
+    "mana_barrier": {
+        "name": "Lá Chắn Mana",
+        "desc": "Dùng mana để tạo lá chắn chống sát thương phép.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "mana": 200,
+            "magic_barrier": 25
+        }
+    },
+    "aether_sight": {
+        "name": "Thần Nhãn Aether",
+        "desc": "Tăng chính xác và sát thương phép để đối phó kẻ địch nhanh nhẹn.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "accuracy": 15,
+            "magic_atk": 49
+        }
+    },
+    "serene_heart": {
+        "name": "Tâm Hồn Tĩnh Lặng",
+        "desc": "Tăng né tránh và kháng phản đòn, giúp sống sót tốt hơn.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "evasion": 20,
+            "counter_resist": 10
+        }
+    },
+    "earths_embrace": {
+        "name": "Cái Ôm Của Đất",
+        "desc": "Tăng HP tối đa và phòng thủ vật lý.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "max_hp": 150,
+            "phys_def": 27
+        }
+    },
+    "divine_fortitude": {
+        "name": "Kiên Cường Thiêng Liêng",
+        "desc": "Tăng sức sống và kháng phép để giữ vững tinh thần.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "magic_def": 24
+        }
+    },
+    "guardian_focus": {
+        "name": "Tập Trung Hộ Vệ",
+        "desc": "Tăng chính xác và kháng phản đòn, giúp không bị gián đoạn khi bảo vệ đồng đội.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "accuracy": 10,
+            "counter_resist": 25
+        }
+    },
+    "unbreakable_body": {
+        "name": "Thân Xác Bất Hoại",
+        "desc": "Tăng VIT và sát thương vật lý để đảm bảo vẫn có thể phản công.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 3,
+            "phys_atk": 30
+        }
+    },
+    "spiked_armor": {
+        "name": "Giáp Gai",
+        "desc": "Tăng phản đòn và sát thương mỗi khi bị tấn công.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "counter": 15,
+            "phys_atk": 25
+        }
+    },
+    "sacred_oath": {
+        "name": "Lời Thề Thánh",
+        "desc": "Tăng HP và magic barrier như một khiên tâm linh.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "max_hp": 200,
+            "magic_barrier": 70
+        }
+    },
+    "shield_mastery": {
+        "name": "Tinh Thông Khiên Thuẫn",
+        "desc": "Tăng stamina và phòng thủ phép – kỹ năng nền tảng của hộ vệ.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "stamina": 10,
+            "magic_def": 20
+        }
+    },
+    "provoking_roar": {
+        "name": "Gầm Gừ Khiêu Khích",
+        "desc": "Tăng aggro vừa phải, buộc địch phải tập trung vào bạn.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "aggro": 5
+        }
+    },
+    "immovable_will": {
+        "name": "Ý Chí Bất Động",
+        "desc": "Tăng kháng phép và kháng phản đòn, không bị lung lay trong chiến trận.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 15,
+            "counter_resist": 10
+        }
+    },
+    "armor_instinct": {
+        "name": "Bản Năng Giáp Sĩ",
+        "desc": "Tăng VIT và aggro – chỉ dành cho những kẻ thật sự muốn bảo vệ đồng đội.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "aggro": 4
+        }
+    },
+    "iron_retribution": {
+        "name": "Báo Thù Sắt Đá",
+        "desc": "Tăng giáp và phản đòn để trả lại sát thương cho kẻ tấn công.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_def": 10,
+            "counter": 12
+        }
+    },
+    "stone_wrath": {
+        "name": "Phẫn Nộ Đá Tảng",
+        "desc": "Tăng STR và phản đòn để Guardian không còn là tấm bia đỡ đạn.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 4,
+            "counter": 18
+        }
+    },
+    "guardians_instinct": {
+        "name": "Bản Năng Hộ Vệ",
+        "desc": "Tăng VIT và sức tấn công vật lý để Guardian sống lâu, đánh khỏe.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "vit": 4,
+            "phys_atk": 20
+        }
+    },
+    "battle_will": {
+        "name": "Ý Chí Chiến Trận",
+        "desc": "Tăng thể lực và khả năng chống phản đòn, giữ vững vị trí đầu hàng.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "stamina": 8,
+            "counter_resist": 17
+        }
+    },
+    "brutal_guard": {
+        "name": "Hộ Vệ Tàn Bạo",
+        "desc": "Tăng sát thương vật lý và HP – chiến đấu không khoan nhượng.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 30,
+            "max_hp": 300
+        }
+    },
+    "deflect_and_crush": {
+        "name": "Gạt Đòn, Đập Trả",
+        "desc": "Tăng khả năng phản đòn và giáp vật lý để vừa đỡ, vừa đánh.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_def": 15,
+            "counter": 15
+        }
+    },
+    "tempered_rage": {
+        "name": "Cuồng Nộ Tôi Luyện",
+        "desc": "Tăng sức mạnh, phản đòn và chút máu – cực kỳ nguy hiểm khi bị ép góc.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 4,
+            "counter": 12,
+            "max_hp": 450
+        }
+    },
+    "stone_resilience": {
+        "name": "Bền Bỉ Đá Núi",
+        "desc": "Tăng phòng thủ phép và kháng phản đòn – trụ vững trước mọi loại sát thương.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 16,
+            "counter_resist": 10
+        }
+    },
+    "titanic_blow": {
+        "name": "Cú Đập Khổng Lồ",
+        "desc": "Tăng sức mạnh và tấn công vật lý – đòn phản công hủy diệt.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "str": 3,
+            "phys_atk": 32
+        }
+    },
+    "unyielding_counter": {
+        "name": "Phản Đòn Không Lay Chuyển",
+        "desc": "Tăng phản đòn và kháng phản đòn",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "counter": 10,
+            "counter_resist": 10
+        }
+    },
+    "blood_thirst": {
+        "name": "Khát Máu Chiến Trường",
+        "desc": "Hồi máu theo sát thương gây ra. Tăng tấn công vật lý và hút máu.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 30,
+            "lifesteal_percent": 0.5
+        }
+    },
+    "essence_drain": {
+        "name": "Rút Cạn Tinh Hoa",
+        "desc": "Hồi mana theo sát thương gây ra. Tăng tấn công phép và hút mana.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_atk": 52,
+            "manasteal_percent": 0.05
+        }
+    },
+    "predator_instinct": {
+        "name": "Bản Năng Thợ Săn",
+        "desc": "Tăng chí mạng và tốc độ – càng nhanh càng nguy hiểm. Có hút máu nhẹ.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "crit_rate": 0.5,
+            "speed": 3,
+            "lifesteal_percent": 0.5
+        }
+    },
+    "sensory_focus": {
+        "name": "Tập Trung Ngoại Cảm",
+        "desc": "Tăng độ chính xác, kháng hiệu ứng và sức mạnh tinh thần – giúp xử lý nhanh kẻ địch khó đoán.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "accuracy": 20,
+            "effect_res": 1.5,
+            "sen": 1
+        }
+    },
+    "mind_guard": {
+        "name": "Lá Chắn Tâm Trí",
+        "desc": "Tăng kháng phép, lá chắn phép và kháng phản đòn – phòng thủ tinh thần toàn diện.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 40,
+            "magic_barrier": 50,
+            "counter_resist": 50
+        }
+    },
+    "phantasm_stride": {
+        "name": "Bước Chân Ảo Ảnh",
+        "desc": "Tăng tốc độ, né tránh và một chút hút mana – khó đánh trúng, luôn chuyển động.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "speed": 3,
+            "evasion": 20,
+            "manasteal_percent": 0.05
+        }
+    },
+    "echoing_will": {
+        "name": "Ý Chí Vọng Âm",
+        "desc": "Phản ứng cực nhanh khi bị dồn ép.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_atk": 64,
+            "counter": 80
+        }
+    },
+    "arcane_bulwark": {
+        "name": "Thành Trì Ma Thuật",
+        "desc": "Tăng thủ phép và kháng hiệu ứng – lá chắn tinh thần vững chắc.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 32,
+            "effect_res": 1
+        }
+    },
+    "spirit_fortress": {
+        "name": "Pháo Đài Linh Hồn",
+        "desc": "Tăng thủ phép và lá chắn phép – cực kỳ hiệu quả khi chống lại phép mạnh.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 22,
+            "magic_barrier": 72
+        }
+    },
+    "mirror_skin": {
+        "name": "Da Gương",
+        "desc": "Giảm sát thương phép bằng cách phản chiếu năng lượng.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 25,
+            "counter_resist": 32
+        }
+    },
+    "arcane_filter": {
+        "name": "Lọc Năng Lượng",
+        "desc": "Tăng lá chắn phép và sức mạnh tinh thần.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_barrier": 82,
+            "sen": 4
+        }
+    },
+    "ether_veil": {
+        "name": "Màn Sương Phép",
+        "desc": "Bọc cơ thể bằng màn sương ma thuật – tăng thủ phép và né tránh.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 23,
+            "evasion": 30
+        }
+    },
+    "void_resonance": {
+        "name": "Cộng Hưởng Hư Không",
+        "desc": "Ma lực từ hư không giúp tăng kháng phép và kháng hiệu ứng.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 15,
+            "effect_res": 1
+        }
+    },
+    "psychic_shell": {
+        "name": "Vỏ Bọc Tâm Linh",
+        "desc": "Tăng thủ phép và giảm khả năng bị phản đòn.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 20,
+            "counter_resist": 21
+        }
+    },
+    "pure_sensation": {
+        "name": "Cảm Nhận Tuyệt Đối",
+        "desc": "Tăng mạnh sự cảm nhận xung quanh.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "sen": 6
+        }
+    },
+    "energy_disperse": {
+        "name": "Tản Năng Lượng",
+        "desc": "Phân tán luồng phép đến toàn thân – giảm thiểu sát thương phép.",
+        "class": "Guardian",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 18,
+            "vit": 1,
+            "sen": 4
+        }
+    },
+    "blessed_mind": {
+        "name": "Tâm Trí Được Ban Phước",
+        "desc": "Tinh thần vững chắc giúp giảm sát thương phép và tăng lá chắn phép.",
+        "class": "Sage",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_def": 25,
+            "magic_barrier": 31
+        }
+    },
+    "void_overload": {
+        "name": "Quá Tải Hư Không",
+        "desc": "Gia tăng sức mạnh của ma lực, khiến đòn tấn công phép trở nên hủy diệt hơn.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_atk": 62
+        }
+    },
+    "mind_pierce": {
+        "name": "Xuyên Tâm Trí",
+        "desc": "Tăng khả năng tấn công tinh thần.",
+        "class": "Sensate",
+        "max_level": 22,
+        "effects_per_level": {
+            "magic_atk": 34,
+            "magic_pen": 42
+        }
+    },
+    "piercing_combo": {
+        "name": "Chuỗi Đòn Xuyên Phá",
+        "desc": "Tăng sát thương vật lý và khả năng xuyên giáp.",
+        "class": "Striker",
+        "max_level": 22,
+        "effects_per_level": {
+            "phys_atk": 32,
+            "phys_pen": 42
+        }
+    }
+}
